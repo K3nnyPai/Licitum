@@ -1,0 +1,25 @@
+{
+  "_nota": "Perfiles de las empresas del piloto. Los correos NO van aquí (este repositorio es público): van en el secreto PERFILES_CORREOS de GitHub.",
+  "perfiles": [
+    {"id": "p1", "nombre": "Empresa piloto 1", "sector": "Suministros y dotación",
+     "descripcion": "Dotación de vestuario de trabajo, overoles, uniformes y ropa de labor para empresas y entidades.",
+     "palabras_clave": ["dotación", "vestuario", "overoles", "uniformes", "ropa de trabajo", "calzado de labor"],
+     "zonas": ["Bogotá", "Cundinamarca"], "valor_min": 20000000, "valor_max": 500000000},
+    {"id": "p2", "nombre": "Empresa piloto 2", "sector": "Suministros y dotación",
+     "descripcion": "Confección de uniformes institucionales, prendas de vestir y dotación para funcionarios.",
+     "palabras_clave": ["confección", "uniformes", "prendas", "dotación", "vestuario"],
+     "zonas": ["Antioquia"], "valor_min": 0, "valor_max": 500000000},
+    {"id": "p3", "nombre": "Empresa piloto 3", "sector": "Tecnología",
+     "descripcion": "Desarrollo de productos de software, aplicaciones web y móviles, licenciamiento y soporte de sistemas de información.",
+     "palabras_clave": ["software", "desarrollo", "aplicación", "sistema de información", "plataforma tecnológica", "licencias"],
+     "zonas": ["TODO"], "valor_min": 0, "valor_max": null},
+    {"id": "p4", "nombre": "Empresa piloto 4", "sector": "Tecnología",
+     "descripcion": "Inspección técnica con drones, sensores IoT y realidad virtual para infraestructura, topografía y monitoreo.",
+     "palabras_clave": ["drones", "sensores", "IoT", "inspección", "topografía", "monitoreo", "realidad virtual"],
+     "zonas": ["TODO"], "valor_min": 20000000, "valor_max": 500000000},
+    {"id": "p5", "nombre": "Empresa piloto 5", "sector": "Consultoría y servicios",
+     "descripcion": "Materiales sostenibles, economía circular, gestión de residuos, reciclaje y consultoría ambiental.",
+     "palabras_clave": ["sostenible", "economía circular", "residuos", "reciclaje", "ambiental", "aprovechamiento"],
+     "zonas": ["TODO"], "valor_min": 20000000, "valor_max": 500000000}
+  ]
+}

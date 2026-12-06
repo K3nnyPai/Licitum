@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Licitum Panel</title>
+<meta name="description" content="Panel del piloto de Licitum con procesos reales del SECOP II emparejados con empresas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: encabezado con indicadores del sistema, pestañas por empresa, lista de oportunidades y registro de ejecuciones */
+:root{
+  --bg:#EEF1F4; --surface:#FFFFFF; --ink:#16212E; --muted:#5B6878; --line:#D6DDE5;
+  --brand:#123B6D; --brand-soft:#E3ECF7; --seal:#0E7A55; --seal-soft:#DDF2E9; --warn:#B4610B; --warn-soft:#FBEBD6;
+  --display:"Manrope",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0F151C; --surface:#18212B; --ink:#E6ECF2; --muted:#9AA8B8; --line:#2C3946;
+  --brand:#7FB0EE; --brand-soft:#1C2E45; --seal:#4FC59A; --seal-soft:#143528; --warn:#F0A657; --warn-soft:#3A2812; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F151C; --surface:#18212B; --ink:#E6ECF2; --muted:#9AA8B8; --line:#2C3946;
+  --brand:#7FB0EE; --brand-soft:#1C2E45; --seal:#4FC59A; --seal-soft:#143528; --warn:#F0A657; --warn-soft:#3A2812; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-top:max(24px,env(safe-area-inset-top,0px));padding-bottom:max(40px,env(safe-area-inset-bottom,0px));
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+[hidden]{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between}
+.logo{font:800 26px var(--display);letter-spacing:-.02em;color:var(--brand)}
+.logo i{font-style:normal;color:var(--seal)}
+.sub{color:var(--muted);font-size:14px}
+.live{display:inline-flex;gap:6px;align-items:center;font:500 12px var(--mono);color:var(--seal);background:var(--seal-soft);padding:4px 8px;border-radius:6px}
+.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--seal)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:720px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font:800 26px var(--display);font-variant-numeric:tabular-nums}
+.kpi span{font-size:12.5px;color:var(--muted)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.tabs button,.fil button{cursor:pointer;white-space:nowrap;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 12px;font:inherit;font-size:13.5px}
+.tabs button[aria-selected="true"],.fil button[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft);color:var(--brand);font-weight:600}
+button:focus-visible,a:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.perf{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;align-items:center}
+.perf p{margin:0;min-width:0;flex:1 1 320px}
+.perf small{color:var(--muted)}
+.fil{display:flex;flex-wrap:wrap;gap:6px}
+.list{display:grid;gap:10px}
+.op{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px}
+.score{font:800 22px var(--display);text-align:center;border-radius:8px;padding:8px 0;background:var(--bg);color:var(--muted);font-variant-numeric:tabular-nums}
+.score.hi{background:var(--seal-soft);color:var(--seal)}
+.score small{display:block;font:500 10px var(--mono);letter-spacing:.04em}
+.op h3{margin:0 0 4px;font-size:15px;line-height:1.35}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
+.meta .num{font-family:var(--mono);color:var(--ink)}
+.soon{color:var(--warn);font-weight:600}
+.why{font-size:13px;color:var(--muted);margin:6px 0 0}
+.why b{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+.tag{font-size:11.5px;font-weight:600;padding:2px 7px;border-radius:5px;background:var(--brand-soft);color:var(--brand)}
+.tag.sent{background:var(--seal-soft);color:var(--seal)}
+.op a{font-size:13px;font-weight:600;color:var(--brand)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:24px;text-align:center;color:var(--muted)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+summary{cursor:pointer;font-weight:600}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+th{text-align:left;font:500 11px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);padding:6px}
+td{border-bottom:1px solid var(--line);padding:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+footer{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><span class="logo">Licit<i>um</i></span> <span class="sub">Panel del piloto · procesos reales del SECOP II</span></div>
+    <span class="live" id="upd">Cargando datos…</span>
+  </header>
+
+  <section class="kpis" aria-label="Indicadores del sistema">
+    <div class="kpi"><b id="kBase">—</b><span>Procesos en la base de datos</span></div>
+    <div class="kpi"><b id="kVig">—</b><span>Procesos vigentes revisados</span></div>
+    <div class="kpi"><b id="kNew">—</b><span>Nuevos en la última descarga</span></div>
+    <div class="kpi"><b id="kAl">—</b><span>Alertas enviadas por correo</span></div>
+  </section>
+
+  <nav class="tabs" role="tablist" id="tabs" aria-label="Empresas del piloto"></nav>
+  <section class="perf" id="perf"></section>
+  <div class="fil" role="group" aria-label="Ordenar y filtrar">
+    <button type="button" data-f="afinidad" aria-pressed="true">Por afinidad</button>
+    <button type="button" data-f="cierre" aria-pressed="false">Por cierre</button>
+    <button type="button" data-f="alerta" aria-pressed="false">Solo las que generan alerta</button>
+    <button type="button" data-f="mipyme" aria-pressed="false">Posibles para mipymes</button>
+  </div>
+  <section class="list" id="list" aria-live="polite"><p class="empty">Cargando oportunidades…</p></section>
+
+  <details>
+    <summary>Registro de ejecuciones automáticas</summary>
+    <div class="tbl"><table><thead><tr><th>Fecha (UTC)</th><th>Descargados</th><th>Nuevos</th><th>Vigentes</th><th>Para alertar</th><th>Alertas</th><th>Método</th><th>Segundos</th></tr></thead><tbody id="runs"></tbody></table></div>
+  </details>
+  <footer id="foot">Fuente: SECOP II – datos.gov.co (Colombia Compra Eficiente). Licitum, proyecto de práctica por emprendimiento – Corporación Universitaria Iberoamericana.</footer>
+</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  var D=null, cur=0, filtro='afinidad';
+  var fmt=function(n){return n==null?'—':Number(n).toLocaleString('es-CO');};
+  var pesos=function(v){return v==null?'Sin valor publicado':'$'+Math.round(v).toLocaleString('es-CO');};
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  function dias(f){ if(!f) return null; var d=new Date(f.slice(0,10)+'T00:00:00'); var h=new Date(); h.setHours(0,0,0,0); return Math.round((d-h)/864e5); }
+  function cierre(f){ var d=dias(f); if(d==null) return 'Cierre: revisar en el SECOP'; if(d<0) return 'Cerrado'; if(d===0) return 'Cierra hoy'; return 'Cierra en '+d+' día'+(d===1?'':'s'); }
+  function render(){
+    var p=D.perfiles[cur];
+    [].forEach.call($('tabs').children,function(b,i){b.setAttribute('aria-selected',i===cur?'true':'false');});
+    var z=(p.zonas||[]).map(function(x){return x==='TODO'?'Todo el país':x;}).join(', ');
+    $('perf').innerHTML='<p><b>'+esc(p.nombre)+'</b> · '+esc(p.sector)+'<br><small>Perfil: '+esc(p.descripcion)+'</small></p><small>Zona: '+esc(z)+'</small>';
+    var ops=p.oportunidades.slice();
+    if(filtro==='cierre') ops.sort(function(a,b){return (dias(a.fecha_cierre)??999)-(dias(b.fecha_cierre)??999);});
+    if(filtro==='alerta') ops=ops.filter(function(o){return o.afinidad>=D.umbral_alerta;});
+    if(filtro==='mipyme') ops=ops.filter(function(o){return o.mipyme;});
+    if(!ops.length){ $('list').innerHTML='<p class="empty">No hay oportunidades vigentes con este filtro. El sistema vuelve a revisar el SECOP todos los días.</p>'; return; }
+    $('list').innerHTML=ops.map(function(o){
+      var d=dias(o.fecha_cierre), hi=o.afinidad>=D.umbral_alerta;
+      return '<article class="op"><div class="score'+(hi?' hi':'')+'">'+o.afinidad+'<small>AFINIDAD</small></div><div>'+
+        '<h3>'+esc(o.nombre)+'</h3>'+
+        '<div class="meta"><span>'+esc(o.entidad||'—')+'</span><span>'+esc(o.departamento||'—')+'</span><span class="num">'+pesos(o.valor)+'</span><span'+(d!=null&&d<=5?' class="soon"':'')+'>'+cierre(o.fecha_cierre)+'</span><span>'+esc(o.modalidad||'')+'</span></div>'+
+        '<p class="why"><b>¿Por qué?</b> '+esc(o.porque)+'</p>'+
+        '<div class="tags">'+(hi?'<span class="tag sent">Genera alerta</span>':'')+(o.mipyme?'<span class="tag">★ Posible para mipymes</span>':'')+
+        (o.url?'<a href="'+esc(o.url)+'" target="_blank" rel="noopener">Ver en el SECOP →</a>':'')+'</div></div></article>';
+    }).join('');
+  }
+  fetch('data.json?t='+Date.now()).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }).then(function(d){
+    D=d;
+    var f=new Date(d.actualizado+'Z');
+    $('upd').textContent='Actualizado: '+f.toLocaleString('es-CO',{dateStyle:'medium',timeStyle:'short'});
+    $('kBase').textContent=fmt(d.resumen.procesos_en_base); $('kVig').textContent=fmt(d.resumen.vigentes);
+    $('kNew').textContent=fmt(d.resumen.nuevos_ultima); $('kAl').textContent=fmt(d.resumen.alertas_enviadas_total);
+    $('tabs').innerHTML=d.perfiles.map(function(p,i){ var n=p.oportunidades.filter(function(o){return o.afinidad>=d.umbral_alerta;}).length;
+      return '<button type="button" role="tab" data-i="'+i+'">'+esc(p.nombre)+' · '+esc(p.sector)+' ('+n+')</button>'; }).join('');
+    $('runs').innerHTML=d.corridas.map(function(c){ return '<tr><td>'+esc(c.fecha.replace('T',' '))+'</td><td>'+fmt(c.descargados)+'</td><td>'+fmt(c.nuevos)+'</td><td>'+fmt(c.vigentes)+'</td><td>'+fmt(c.coincidencias)+'</td><td>'+fmt(c.alertas)+'</td><td>'+esc(c.metodo)+'</td><td>'+c.segundos+'</td></tr>'; }).join('');
+    $('foot').textContent='Fuente: '+d.fuente+'. Método de emparejamiento: '+d.metodo+'. Una oportunidad genera alerta desde '+d.umbral_alerta+' de afinidad. Licitum, proyecto de práctica por emprendimiento – Corporación Universitaria Iberoamericana.';
+    render();
+  }).catch(function(){
+    $('upd').textContent='Sin datos todavía';
+    $('list').innerHTML='<p class="empty">Aún no hay datos. Se generan la primera vez que corre el proceso automático en GitHub Actions.</p>';
+  });
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('#tabs button'); if(t&&D){ cur=+t.dataset.i; render(); return; }
+    var f=e.target.closest('.fil button'); if(f&&D){ filtro=f.dataset.f; [].forEach.call(document.querySelectorAll('.fil button'),function(b){b.setAttribute('aria-pressed',b===f?'true':'false');}); render(); }
+  });
+})();
+</script>
+</body>
+</html>

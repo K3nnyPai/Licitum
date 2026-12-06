@@ -1,0 +1,15 @@
+{
+  "dataset_secop2": "p6dx-8zbt",
+  "dias_primera_carga": 14,
+  "dias_carga_diaria": 3,
+  "dias_vigencia_sin_fecha_cierre": 30,
+  "dias_conservar": 60,
+  "excluir_contratacion_directa": true,
+  "modelo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "umbral_alerta": 60,
+  "max_alertas_por_correo": 10,
+  "max_oportunidades_panel": 30,
+  "escala_embeddings": [0.20, 0.70],
+  "escala_tfidf": [0.03, 0.35],
+  "url_panel": "https://k3nnypai.github.io/Licitum/panel/"
+}

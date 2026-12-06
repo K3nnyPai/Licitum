@@ -1,0 +1,121 @@
+"""Licitum – Ejecución completa: descarga del SECOP → emparejamiento → alertas → panel.
+
+Uso:
+  python mvp/run.py                      # ejecución normal (la usa GitHub Actions)
+  python mvp/run.py --dias 14            # fuerza descargar los últimos 14 días
+  python mvp/run.py --fixture datos.json # prueba local con un archivo de ejemplo, sin internet
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import sys
+import time
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.dirname(AQUI)
+sys.path.insert(0, AQUI)
+
+import alertas  # noqa: E402
+import etl  # noqa: E402
+from motor import Motor, emparejar  # noqa: E402
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dias", type=int, default=None)
+    ap.add_argument("--fixture", default=None)
+    ap.add_argument("--db", default=os.path.join(RAIZ, "data", "licitum.db"))
+    ap.add_argument("--panel", default=os.path.join(RAIZ, "panel", "data.json"))
+    ap.add_argument("--salida", default=os.path.join(RAIZ, "salida"))
+    args = ap.parse_args()
+    t0 = time.time()
+
+    cfg = json.load(open(os.path.join(AQUI, "config.json"), encoding="utf-8"))
+    perfiles = json.load(open(os.path.join(AQUI, "perfiles.json"), encoding="utf-8"))["perfiles"]
+    correos = json.loads(os.environ.get("PERFILES_CORREOS") or "{}")
+    token = os.environ.get("SOCRATA_APP_TOKEN") or None
+
+    db = etl.conectar(args.db)
+    hay_datos = db.execute("SELECT COUNT(*) FROM procesos").fetchone()[0] > 0
+    dias = args.dias or (cfg["dias_carga_diaria"] if hay_datos else cfg["dias_primera_carga"])
+
+    # 1. Extracción
+    print(f"1) Descargando procesos del SECOP II publicados en los últimos {dias} días…")
+    if args.fixture:
+        filas = json.load(open(args.fixture, encoding="utf-8"))
+        cols = set().union(*[f.keys() for f in filas]) if filas else set()
+        mapa = {k: next((c for c in ops if c in cols), None) for k, ops in etl.CAMPOS.items()}
+    else:
+        mapa = etl.detectar_columnas(cfg["dataset_secop2"], token)
+        filas = etl.descargar(cfg["dataset_secop2"], mapa, dias, cfg["excluir_contratacion_directa"], token)
+    if not mapa.get("id") or not (mapa.get("nombre") or mapa.get("descripcion")):
+        raise SystemExit("No se encontraron las columnas mínimas (id y nombre/descripción). Revisa el registro de columnas.")
+
+    # 2. Limpieza y carga
+    procesos = etl.limpiar(filas, mapa, cfg["excluir_contratacion_directa"])
+    nuevos = etl.guardar(db, procesos)
+    borrados = etl.depurar(db, cfg["dias_conservar"])
+    vig = etl.vigentes(db, cfg["dias_vigencia_sin_fecha_cierre"])
+    total = db.execute("SELECT COUNT(*) FROM procesos").fetchone()[0]
+    print(f"2) {len(filas)} filas descargadas → {len(procesos)} procesos válidos ({nuevos} nuevos). "
+          f"En la base: {total}. Vigentes: {len(vig)}. Depurados: {borrados}.")
+
+    # 3. Emparejamiento
+    print("3) Emparejando procesos vigentes con los perfiles…")
+    motor = Motor(cfg["modelo"], cfg["escala_embeddings"], cfg["escala_tfidf"])
+    umbral = cfg["umbral_alerta"]
+    res = emparejar(motor, db, vig, perfiles, umbral=max(30, umbral - 20))
+    ahora = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds")
+    ya = {(a, b): e for a, b, e in db.execute("SELECT perfil_id, proceso_id, enviado FROM coincidencias")}
+    por_alertar = {}
+    for perf in perfiles:
+        lista = res[perf["id"]]
+        db.executemany(
+            "INSERT OR IGNORE INTO coincidencias (perfil_id, proceso_id, afinidad, porque, creado_en) VALUES (?,?,?,?,?)",
+            [(perf["id"], o["id"], o["afinidad"], o["porque"], ahora) for o in lista if o["afinidad"] >= umbral])
+        por_alertar[perf["id"]] = [o for o in lista if o["afinidad"] >= umbral and not ya.get((perf["id"], o["id"]))]
+        print(f"   {perf['id']}: {sum(1 for o in lista if o['afinidad'] >= umbral)} sobre el umbral, "
+              f"{len(por_alertar[perf['id']])} nuevas para alertar")
+    db.commit()
+
+    # 4. Alertas
+    print("4) Alertas por correo…")
+    enviados, prueba = alertas.enviar(perfiles, por_alertar, cfg, os.path.join(args.salida, "correos"), correos,
+                                      os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD"),
+                                      os.environ.get("FORM_FEEDBACK") or None)
+    for pid, ids in enviados:
+        db.executemany("UPDATE coincidencias SET enviado = 1 WHERE perfil_id = ? AND proceso_id = ?", [(pid, i) for i in ids])
+    db.commit()
+    n_alertas = sum(len(ids) for _, ids in enviados)
+
+    # 5. Registro de la corrida y datos del panel
+    seg = round(time.time() - t0, 1)
+    db.execute("INSERT INTO corridas (fecha, descargados, nuevos, vigentes, coincidencias, alertas_enviadas, metodo, segundos, detalle) VALUES (?,?,?,?,?,?,?,?,?)",
+               (ahora, len(filas), nuevos, len(vig), sum(len(v) for v in por_alertar.values()), n_alertas, motor.metodo, seg,
+                json.dumps({"modo_prueba_correo": prueba, "dias": dias}, ensure_ascii=False)))
+    db.commit()
+    corridas = [dict(zip(["fecha", "descargados", "nuevos", "vigentes", "coincidencias", "alertas", "metodo", "segundos"], r))
+                for r in db.execute("SELECT fecha, descargados, nuevos, vigentes, coincidencias, alertas_enviadas, metodo, segundos FROM corridas ORDER BY id DESC LIMIT 30")]
+    enviados_tot = db.execute("SELECT COUNT(*) FROM coincidencias WHERE enviado = 1").fetchone()[0]
+    campos = ["id", "nombre", "entidad", "departamento", "ciudad", "modalidad", "valor", "fecha_publicacion",
+              "fecha_cierre", "url", "mipyme", "afinidad", "porque"]
+    panel = {
+        "actualizado": ahora, "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
+        "metodo": motor.metodo, "umbral_alerta": umbral,
+        "resumen": {"procesos_en_base": total, "vigentes": len(vig), "descargados_ultima": len(filas),
+                    "nuevos_ultima": nuevos, "alertas_enviadas_total": enviados_tot, "modo_prueba_correo": prueba},
+        "corridas": corridas,
+        "perfiles": [{**{k: p[k] for k in ("id", "nombre", "sector", "descripcion", "zonas")},
+                      "oportunidades": [{k: o.get(k) for k in campos} for o in res[p["id"]][: cfg["max_oportunidades_panel"]]]}
+                     for p in perfiles],
+    }
+    os.makedirs(os.path.dirname(args.panel), exist_ok=True)
+    with open(args.panel, "w", encoding="utf-8") as fh:
+        json.dump(panel, fh, ensure_ascii=False, indent=1)
+    print(f"5) Panel actualizado. Método: {motor.metodo}. Alertas enviadas: {n_alertas}"
+          f"{' (modo prueba, no se envió nada)' if prueba else ''}. Tiempo: {seg} s.")
+
+
+if __name__ == "__main__":
+    main()
