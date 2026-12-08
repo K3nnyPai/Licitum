@@ -1,17 +1,27 @@
 {
- "actualizado": "2026-12-07T00:09:36",
+ "actualizado": "2026-12-08T00:09:19",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 30096,
-  "vigentes": 25520,
-  "descargados_ultima": 30100,
-  "nuevos_ultima": 30096,
+  "vigentes": 25143,
+  "descargados_ultima": 0,
+  "nuevos_ultima": 0,
   "alertas_enviadas_total": 0,
   "modo_prueba_correo": true
  },
  "corridas": [
+  {
+   "fecha": "2026-12-08T00:09:19",
+   "descargados": 0,
+   "nuevos": 0,
+   "vigentes": 25143,
+   "coincidencias": 438,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 6.7
+  },
   {
    "fecha": "2026-12-07T00:09:36",
    "descargados": 30100,
@@ -35,21 +45,6 @@
    ],
    "oportunidades": [
     {
-     "id": "CO1.REQ.11416271",
-     "nombre": "CONTRATAR LA PRESTACIÓN DEL SERVICIO INTEGRAL DE IMPRESIÓN; PRODUCCIÓN; INSTALACIÓN; MONTAJE; DESMONTAJE Y ENTREGA DE PIEZAS GRÁFICAS; MATERIAL IMPRESO; ELEMENTOS DE COMUNICACIÓN VISUAL; ESTRUCTURAS P",
-     "entidad": "ALCALDÍA MUNICIPAL COTA",
-     "departamento": "Cundinamarca",
-     "ciudad": "Cota",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 420000000.0,
-     "fecha_publicacion": "2026-11-23T22:23:21",
-     "fecha_cierre": "2026-12-07T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11270041",
-     "mipyme": 0,
-     "afinidad": 63,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11448397",
      "nombre": "COMPRA MATERIAL PARA BLINDAJES",
      "entidad": "CIAC S.A.",
@@ -63,21 +58,6 @@
      "mipyme": 0,
      "afinidad": 58,
      "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11434007",
-     "nombre": "Adquisición de elementos de seguridad y salud en el trabajo para la Secretaria Distrital de la mujer y sus distintas sedes. (Presentación de oferta)",
-     "entidad": "SECRETARIA DISTRITAL DE LA MUJER",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 95548410.0,
-     "fecha_publicacion": "2026-11-26T19:08:21",
-     "fecha_cierre": "2026-12-07T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288590",
-     "mipyme": 0,
-     "afinidad": 54,
-     "porque": "Coincide con «trabajo»; está en tu zona y está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11456817",
@@ -95,36 +75,6 @@
      "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11436856",
-     "nombre": "SUMINISTRAR ELEMENTOS; MATERIALES; MOBILIARIO Y EQUIPOS PARA LA DOTACIÓN DE UNA (1) UNIDAD OPERATIVA DESTINADA A LA ATENCIÓN DE LA PRIMERA INFANCIA (Presentación de oferta)",
-     "entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 235479000.0,
-     "fecha_publicacion": "2026-11-26T18:50:23",
-     "fecha_cierre": "2026-12-07T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288919",
-     "mipyme": 0,
-     "afinidad": 53,
-     "porque": "Coincide con «dotación»; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11442196",
-     "nombre": "ADQUISICIÓN DE DOTACIÓN (VESTUARIO Y CALZADO DE LABOR);  (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
-     "entidad": "MUNICIPIO DE LENGUAZAQUE",
-     "departamento": "Cundinamarca",
-     "ciudad": "Lenguazaque",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 52360000.0,
-     "fecha_publicacion": "2026-11-27T16:53:40",
-     "fecha_cierre": "2026-12-07T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294412",
-     "mipyme": 0,
-     "afinidad": 53,
-     "porque": "Coincide con «dotación», «vestuario», «calzado de labor»; está en tu zona y está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11423784",
      "nombre": "STC72- ADQUISICIÓN DE ELEMENTOS; MATERIALES E INSUMOS PARA EL APOYO; DESARROLLO Y FORTALECIMIENTO DE PROYECTOS PRODUCTIVOS DE EMPRENDIMIENTO; LAS ESCUELAS DE FORMACIÓN ARTÍSTICA Y CULTURAL Y LAS ACTIV",
      "entidad": "ALCALDIA MUNICIPIO DE RICAURTE",
@@ -138,36 +88,6 @@
      "mipyme": 0,
      "afinidad": 50,
      "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11459139",
-     "nombre": "suministro de elementos de ferretería",
-     "entidad": "AGENCIA NACIONAL DE TIERRAS - ANT",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 113449906.0,
-     "fecha_publicacion": "2026-12-02T07:42:34",
-     "fecha_cierre": "2026-12-07T18:58:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11314223",
-     "mipyme": 0,
-     "afinidad": 49,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11449792",
-     "nombre": "SUMINISTRO DE INSUMOS; MATERIALES; Y ELEMENTOS DE DOTACIÓN REQUERIDOS PARA EL DESARROLLO DE LAS ACTIVIDADES Y ESTRATEGIAS A CARGO DE LA DIRECCION DE MUJER Y GENERO; EN CUMPLIMIENTO DE LAS METAS ESTABL",
-     "entidad": "ALCALDIA MUNICIPIO DE CAJICA",
-     "departamento": "Cundinamarca",
-     "ciudad": "Cajicá",
-     "modalidad": "Mínima cuantía",
-     "valor": 31961698.0,
-     "fecha_publicacion": "2026-12-01T09:20:09",
-     "fecha_cierre": "2026-12-07T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11306762",
-     "mipyme": 0,
-     "afinidad": 47,
-     "porque": "Coincide con «dotación»; está en tu zona y está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11459116",
@@ -228,21 +148,6 @@
      "mipyme": 0,
      "afinidad": 47,
      "porque": "Coincide con «empresas»; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11452770",
-     "nombre": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE VEHÍCULOS (Manifestación de interés (Menor Cuantía))",
-     "entidad": "SIC SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 125702264.0,
-     "fecha_publicacion": "2026-12-01T15:08:21",
-     "fecha_cierre": "2026-12-07T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310007",
-     "mipyme": 0,
-     "afinidad": 46,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11460166",
@@ -333,21 +238,6 @@
      "mipyme": 0,
      "afinidad": 44,
      "porque": "Coincide con «dotación», «calzado de labor»; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11415374",
-     "nombre": "ADQUISICIÓN DE DOTACIÓN (VESTUARIO Y CALZADO DE LABOR);  (Manifestación de interés (Menor Cuantía))",
-     "entidad": "MUNICIPIO DE LENGUAZAQUE",
-     "departamento": "Cundinamarca",
-     "ciudad": "Lenguazaque",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 52360000.0,
-     "fecha_publicacion": "2026-11-23T19:06:29",
-     "fecha_cierre": "2026-12-07T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11269532",
-     "mipyme": 0,
-     "afinidad": 42,
-     "porque": "Coincide con «dotación», «vestuario», «calzado de labor»; está en tu zona y está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11458512",
@@ -483,6 +373,51 @@
      "mipyme": 0,
      "afinidad": 40,
      "porque": "Coincide con «trabajo»; está en tu zona y está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11449829",
+     "nombre": "SUMINISTRO DE MATERIALES E INSUMOS PARA LA CONSTRUCCIÓN Y OPTIMIZACIÓN DE REDES DE ALCANTARILLADO; A DESARROLLARSE BAJO EL ESQUEMA DE AUTOGESTIÓN Y PARTICIPACIÓN COMUNITARIA DEL MUNICIPIO DE GACHANCIP",
+     "entidad": "MUNICIPIO DE GACHANCIPA",
+     "departamento": "Cundinamarca",
+     "ciudad": "Gachancipá",
+     "modalidad": "Selección abreviada subasta inversa",
+     "valor": 286258607.0,
+     "fecha_publicacion": "2026-11-30T15:04:27",
+     "fecha_cierre": "2026-12-14T12:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11302172",
+     "mipyme": 0,
+     "afinidad": 40,
+     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11439021",
+     "nombre": "ORDEN CONTRACTUAL PARA REALIZAR EL SUMINISTRO DE COMBUSTIBLES; ACEITES; LUBRICANTES; FILTROS; Y DEMAS PRODUCTOS Y SERVICIOS CON DESTINO AL PARQUE AUTOMOTOR; LABORATORIOS; PLANTAS ELECTRICAS;GUADANADOR",
+     "entidad": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "No Definido",
+     "modalidad": "Contratación régimen especial",
+     "valor": 80000000.0,
+     "fecha_publicacion": "2026-11-27T10:03:22",
+     "fecha_cierre": null,
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11290854",
+     "mipyme": 0,
+     "afinidad": 40,
+     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11419118",
+     "nombre": "Suministro de consumibles; insumos; elementos; reactivos; estándares y materiales de referencia certificados y no certificados para uso en el laboratorio y elementos de papelería destinados a la ejecu",
+     "entidad": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "No Definido",
+     "modalidad": "Contratación régimen especial",
+     "valor": 20383748.0,
+     "fecha_publicacion": "2026-11-24T10:33:17",
+     "fecha_cierre": null,
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11271650",
+     "mipyme": 0,
+     "afinidad": 40,
+     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
     }
    ]
   },
@@ -2014,21 +1949,6 @@
      "porque": "Coincide con «materiales»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11416271",
-     "nombre": "CONTRATAR LA PRESTACIÓN DEL SERVICIO INTEGRAL DE IMPRESIÓN; PRODUCCIÓN; INSTALACIÓN; MONTAJE; DESMONTAJE Y ENTREGA DE PIEZAS GRÁFICAS; MATERIAL IMPRESO; ELEMENTOS DE COMUNICACIÓN VISUAL; ESTRUCTURAS P",
-     "entidad": "ALCALDÍA MUNICIPAL COTA",
-     "departamento": "Cundinamarca",
-     "ciudad": "Cota",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 420000000.0,
-     "fecha_publicacion": "2026-11-23T22:23:21",
-     "fecha_cierre": "2026-12-07T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11270041",
-     "mipyme": 0,
-     "afinidad": 79,
-     "porque": "Coincide con «materiales»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11419118",
      "nombre": "Suministro de consumibles; insumos; elementos; reactivos; estándares y materiales de referencia certificados y no certificados para uso en el laboratorio y elementos de papelería destinados a la ejecu",
      "entidad": "UNIVERSIDAD NACIONAL DE COLOMBIA",
@@ -2072,21 +1992,6 @@
      "mipyme": 0,
      "afinidad": 76,
      "porque": "Coincide con «materiales»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11424740",
-     "nombre": "INTERVENTORIA TÉCNICA; ECONÓMICA; FINANCIERA; CONTABLE; JURÍDICA; ADMINISTRATIVA; OPERATIVA; AMBIENTAL AL CONTRATO  OPTIMIZACIÓN Y PUESTA EN MARCHA DEL MÓDULO UNO DE LA PLANTA DE TRATAMIENTO DE AGUAS",
-     "entidad": "CORMACARENA",
-     "departamento": "Meta",
-     "ciudad": "Villavicencio",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 488400266.0,
-     "fecha_publicacion": "2026-11-24T23:20:34",
-     "fecha_cierre": "2026-12-07T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11276872",
-     "mipyme": 0,
-     "afinidad": 74,
-     "porque": "Coincide con «residuos», «ambiental», «economia»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11420672",
@@ -2327,6 +2232,36 @@
      "mipyme": 0,
      "afinidad": 70,
      "porque": "Coincide con «residuos», «ambiental»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11414856",
+     "nombre": "MAIRA YUDIANI RENTERIA MOSQUERA",
+     "entidad": "FEDERACION DE EMPRESAS DE DESARROLLO TERRITORIAL SOSTENIBLE S.A.S.",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "Bogotá",
+     "modalidad": "Contratación régimen especial",
+     "valor": 27386667.0,
+     "fecha_publicacion": "2026-11-26T17:45:17",
+     "fecha_cierre": null,
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288093",
+     "mipyme": 0,
+     "afinidad": 70,
+     "porque": "Coincide con «ambiental»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11431070",
+     "nombre": "CONTRATO DE PRESTACIÓN DE SERVICIOS 450 DE 2026",
+     "entidad": "INSTITUTO DE INVESTIGACIONES AMBIENTALES DEL PACIFICO",
+     "departamento": "Chocó",
+     "ciudad": "Quibdó",
+     "modalidad": "Contratación régimen especial",
+     "valor": 40000000.0,
+     "fecha_publicacion": "2026-11-26T00:57:19",
+     "fecha_cierre": null,
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11283179",
+     "mipyme": 0,
+     "afinidad": 70,
+     "porque": "Coincide con «sostenible»; está en tu rango de valor."
     }
    ]
   }
