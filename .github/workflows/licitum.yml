@@ -53,6 +53,8 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           FORM_FEEDBACK: ${{ secrets.FORM_FEEDBACK }}
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
+          REGISTROS_URL: ${{ secrets.REGISTROS_URL }}
+          REGISTROS_CLAVE: ${{ secrets.REGISTROS_CLAVE }}
         run: python mvp/run.py ${{ inputs.dias && format('--dias {0}', inputs.dias) || '' }}
 
       - name: Guardar la base de datos y el modelo para la próxima ejecución
@@ -68,7 +70,7 @@ jobs:
         run: |
           git config user.name "licitum-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add panel/data.json
+          git add -A panel
           git diff --cached --quiet || (git commit -m "Actualiza panel $(date -u +%F)" && git push)
 
       - name: Guardar evidencias (base de datos y correos generados)
