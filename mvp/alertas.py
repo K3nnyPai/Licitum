@@ -43,6 +43,9 @@ def _cierre(fecha):
 def armar_correo(perfil, oportunidades, cfg, form_feedback=None):
     n = len(oportunidades)
     asunto = f"Licitum: {n} nueva{'s' if n != 1 else ''} oportunidad{'es' if n != 1 else ''} del SECOP para tu empresa"
+    if perfil.get("bienvenida"):
+        asunto = "Bienvenido a Licitum" + (f": {n} oportunidad{'es' if n != 1 else ''} del SECOP para tu empresa" if n else "")
+    url_panel = perfil.get("panel_url") or cfg["url_panel"]
     tarjetas = []
     for o in oportunidades:
         urg = (_dias(o.get("fecha_cierre")) or 99) <= 5
@@ -69,14 +72,22 @@ def armar_correo(perfil, oportunidades, cfg, form_feedback=None):
           {f'<p style="margin:10px 0 0"><a href="{html.escape(o["url"])}" style="background:#123B6D;color:#fff;text-decoration:none;padding:8px 14px;border-radius:8px;font-size:13px;font-weight:bold">Ver proceso en el SECOP</a></p>' if o.get('url') else ''}
           {fb}
         </div>""")
+    nombre = html.escape(perfil["nombre"])
+    bienvenida = (f'<p style="background:#DDF2E9;color:#0E7A55;border-radius:8px;padding:10px 12px;font-size:14px;margin:12px 0 0">'
+                  f'<b>¡Bienvenido a Licitum!</b> Ya registramos a {nombre}. Cada mañana revisaremos el SECOP por ti y te escribiremos cuando aparezcan procesos que se parezcan a lo que vendes.</p>') if perfil.get("bienvenida") else ""
+    intro = (f"Hola, revisamos los procesos publicados en el SECOP y estos son los que más se parecen a lo que vende <b>{nombre}</b>:"
+             if n else f"Hoy no encontramos procesos abiertos con suficiente afinidad para <b>{nombre}</b>. Te avisaremos apenas aparezcan.")
+    pie = (f'Recibes este correo porque registraste tu empresa en Licitum. <a href="{html.escape(perfil["baja_url"])}" style="color:#5B6878">Darme de baja</a>.'
+           if perfil.get("baja_url") else "Recibes este correo porque participaste en el piloto. Si no quieres recibir más alertas, responde este correo con la palabra «SALIR».")
     cuerpo = f"""<!doctype html><html><body style="margin:0;background:#EEF1F4;font-family:Arial,Helvetica,sans-serif">
     <div style="max-width:600px;margin:0 auto;padding:20px 14px">
       <p style="font:800 22px Arial;color:#123B6D;margin:0 0 4px">Licit<span style="color:#0E7A55">um</span></p>
-      <p style="color:#16212E;font-size:15px;margin:10px 0 16px">Hola, revisamos los procesos publicados en el SECOP y estos son los que más se parecen a lo que vende <b>{html.escape(perfil['nombre'])}</b>:</p>
+      {bienvenida}
+      <p style="color:#16212E;font-size:15px;margin:10px 0 16px">{intro}</p>
       {''.join(tarjetas)}
-      <p style="margin:16px 0"><a href="{cfg['url_panel']}" style="color:#123B6D;font-weight:bold">Ver todas tus oportunidades en el panel →</a></p>
+      <p style="margin:16px 0"><a href="{url_panel}" style="color:#123B6D;font-weight:bold">Ver todas tus oportunidades en tu panel →</a></p>
       <p style="font-size:11px;color:#5B6878">Licitum · Proyecto de práctica por emprendimiento, Corporación Universitaria Iberoamericana. Datos: SECOP II – datos.gov.co.
-      Recibes este correo porque participaste en el piloto. Si no quieres recibir más alertas, responde este correo con la palabra «SALIR».</p>
+      {pie}</p>
     </div></body></html>"""
     return asunto, cuerpo
 
@@ -90,7 +101,7 @@ def enviar(perfiles, por_perfil, cfg, carpeta_salida, correos=None, usuario=None
     try:
         for perf in perfiles:
             ops = por_perfil.get(perf["id"], [])[: cfg["max_alertas_por_correo"]]
-            if not ops:
+            if not ops and not perf.get("bienvenida"):
                 continue
             asunto, cuerpo = armar_correo(perf, ops, cfg, form_feedback)
             destino = correos.get(perf["id"])

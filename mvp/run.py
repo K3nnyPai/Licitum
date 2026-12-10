@@ -17,6 +17,7 @@ RAIZ = os.path.dirname(AQUI)
 sys.path.insert(0, AQUI)
 
 import alertas  # noqa: E402
+import registros  # noqa: E402
 import etl  # noqa: E402
 from motor import Motor, emparejar  # noqa: E402
 
@@ -28,21 +29,46 @@ def main():
     ap.add_argument("--db", default=os.path.join(RAIZ, "data", "licitum.db"))
     ap.add_argument("--panel", default=os.path.join(RAIZ, "panel", "data.json"))
     ap.add_argument("--salida", default=os.path.join(RAIZ, "salida"))
+    ap.add_argument("--registros-fixture", default=None, help="archivo JSON con registros de prueba")
     args = ap.parse_args()
     t0 = time.time()
 
     cfg = json.load(open(os.path.join(AQUI, "config.json"), encoding="utf-8"))
-    perfiles = json.load(open(os.path.join(AQUI, "perfiles.json"), encoding="utf-8"))["perfiles"]
+    piloto = json.load(open(os.path.join(AQUI, "perfiles.json"), encoding="utf-8"))["perfiles"]
     correos = json.loads(os.environ.get("PERFILES_CORREOS") or "{}")
+    correo_prueba = correos.pop("prueba", None)
+
+    # Empresas registradas desde la página web (hoja privada leída con clave secreta)
+    reg_url, reg_clave = os.environ.get("REGISTROS_URL"), os.environ.get("REGISTROS_CLAVE")
+    crudos = []
+    if args.registros_fixture:
+        crudos = json.load(open(args.registros_fixture, encoding="utf-8"))
+    elif reg_url and reg_clave:
+        try:
+            crudos = registros.obtener(reg_url, reg_clave)
+        except Exception as e:
+            print(f"  aviso: no se pudieron leer las empresas registradas ({e}). Se sigue con el piloto.")
+    registrados = [r for r in (registros.a_perfil(c) for c in crudos) if r["token"] and len(r["descripcion"]) >= 10]
+    print(f"0) Empresas del piloto: {len(piloto)} · registradas en la web: {len(registrados)}")
+    for r in registrados:
+        r["panel_url"] = f"{cfg['url_panel']}?e={r['token']}"
+        if reg_url:
+            r["baja_url"] = f"{reg_url}?baja={r['token']}"
+        correos[r["id"]] = r["correo"]
+    perfiles = piloto + registrados
+
     # Modo de prueba de envío: si PERFILES_CORREOS trae la llave "prueba", todos los correos van a esa
     # dirección y las oportunidades NO se marcan como enviadas (las empresas las recibirán después).
-    correo_prueba = correos.pop("prueba", None)
     if correo_prueba:
         print(f"   modo prueba de envío: todos los correos irán a {correo_prueba}")
         correos = {p["id"]: correo_prueba for p in perfiles}
     token = os.environ.get("SOCRATA_APP_TOKEN") or None
 
     db = etl.conectar(args.db)
+    db.execute("CREATE TABLE IF NOT EXISTS bienvenidas (perfil_id TEXT PRIMARY KEY, fecha TEXT)")
+    ya_bienvenida = {r[0] for r in db.execute("SELECT perfil_id FROM bienvenidas")}
+    for r in registrados:
+        r["bienvenida"] = r["id"] not in ya_bienvenida
     hay_datos = db.execute("SELECT COUNT(*) FROM procesos").fetchone()[0] > 0
     dias = args.dias or (cfg["dias_carga_diaria"] if hay_datos else cfg["dias_primera_carga"])
 
@@ -107,6 +133,8 @@ def main():
                                       os.environ.get("FORM_FEEDBACK") or None)
     for pid, ids in ([] if correo_prueba else enviados):
         db.executemany("UPDATE coincidencias SET enviado = 1 WHERE perfil_id = ? AND proceso_id = ?", [(pid, i) for i in ids])
+        if pid.startswith("r_"):
+            db.execute("INSERT OR IGNORE INTO bienvenidas (perfil_id, fecha) VALUES (?, ?)", (pid, ahora))
     db.commit()
     n_alertas = 0 if correo_prueba else sum(len(ids) for _, ids in enviados)
 
@@ -125,15 +153,30 @@ def main():
         "actualizado": ahora, "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
         "metodo": motor.metodo, "umbral_alerta": umbral,
         "resumen": {"procesos_en_base": total, "vigentes": len(vig), "descargados_ultima": len(filas),
-                    "nuevos_ultima": nuevos, "alertas_enviadas_total": enviados_tot, "modo_prueba_correo": prueba},
+                    "nuevos_ultima": nuevos, "alertas_enviadas_total": enviados_tot, "modo_prueba_correo": prueba,
+                    "empresas_registradas": len(registrados)},
         "corridas": corridas,
         "perfiles": [{**{k: p[k] for k in ("id", "nombre", "sector", "descripcion", "zonas")},
                       "oportunidades": [{k: o.get(k) for k in campos} for o in res[p["id"]][: cfg["max_oportunidades_panel"]]]}
-                     for p in perfiles],
+                     for p in piloto],
     }
     os.makedirs(os.path.dirname(args.panel), exist_ok=True)
     with open(args.panel, "w", encoding="utf-8") as fh:
         json.dump(panel, fh, ensure_ascii=False, indent=1)
+    # Panel personal de cada empresa registrada: un archivo con nombre secreto (sin correos ni teléfonos)
+    carpeta = os.path.join(os.path.dirname(args.panel), "empresas")
+    os.makedirs(carpeta, exist_ok=True)
+    activos = set()
+    for r in registrados:
+        activos.add(r["token"] + ".json")
+        with open(os.path.join(carpeta, r["token"] + ".json"), "w", encoding="utf-8") as fh:
+            json.dump({"actualizado": ahora, "umbral_alerta": umbral, "fuente": panel["fuente"], "metodo": motor.metodo,
+                       "perfil": {**{k: r[k] for k in ("nombre", "sector", "descripcion", "zonas", "palabras_clave")},
+                                  "oportunidades": [{k: o.get(k) for k in campos} for o in res[r["id"]][: cfg["max_oportunidades_panel"]]]}},
+                      fh, ensure_ascii=False, indent=1)
+    for viejo in os.listdir(carpeta):  # empresas que se dieron de baja
+        if viejo.endswith(".json") and viejo not in activos:
+            os.remove(os.path.join(carpeta, viejo))
     print(f"5) Panel actualizado. Método: {motor.metodo}. Alertas enviadas: {n_alertas}"
           f"{' (modo prueba, no se envió nada)' if prueba else ''}. Tiempo: {seg} s.")
 

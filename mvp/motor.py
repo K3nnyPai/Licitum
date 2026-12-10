@@ -14,7 +14,8 @@ STOP = set("""a al algo ante antes como con contra cual cuando de del desde dond
 eso esta este esto estos la las le les lo los mas me mi muy no nos o otra otro para pero por que se ser si sin sobre
 su sus tal tambien te tiene todo tras tu un una uno unos y ya prestacion servicio servicios contratar contratacion
 contrato objeto proceso entidad municipio departamento suministro adquisicion apoyo gestion marco realizar necesarias
-necesarios desarrollo actividades bajo modalidad acuerdo segun cumplimiento demas requeridos requeridas""".split())
+necesarios desarrollo actividades bajo modalidad acuerdo segun cumplimiento demas requeridos requeridas
+prestamos ofrecemos realizamos vendemos comercializamos distribuimos empresa empresas nuestra nuestro nuestros nuestras""".split())
 
 
 def _raiz(palabra):

@@ -131,8 +131,18 @@ footer{font-size:12px;color:var(--muted)}
         (o.url?'<a href="'+esc(o.url)+'" target="_blank" rel="noopener">Ver en el SECOP →</a>':'')+'</div></div></article>';
     }).join('');
   }
-  fetch('data.json?t='+Date.now()).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }).then(function(d){
+  var TOKEN=(new URLSearchParams(location.search).get('e')||'').replace(/[^a-zA-Z0-9]/g,'');
+  var getJSON=function(u){ return fetch(u+(u.indexOf('?')>-1?'&':'?')+'t='+Date.now()).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); };
+  getJSON('data.json').then(function(d){
+    if(!TOKEN) return d;
+    return getJSON('empresas/'+TOKEN+'.json').then(function(e){
+      d.perfiles=[e.perfil]; d.umbral_alerta=e.umbral_alerta; d.personal=true; return d;
+    }, function(){ d.sinPanel=true; return d; });
+  }).then(function(d){
     D=d;
+    if(d.personal){ document.querySelector('.sub').textContent='Tu panel personal · procesos reales del SECOP II'; $('tabs').hidden=true; document.title='Licitum · '+d.perfiles[0].nombre; }
+    if(d.sinPanel){ $('upd').textContent='Panel en preparación'; $('tabs').hidden=true; $('perf').hidden=true; document.querySelector('.fil').hidden=true;
+      $('list').innerHTML='<p class="empty">Tu panel personal estará listo después de la próxima actualización automática (todos los días a las 6 a. m.). Si te registraste hace poco, vuelve más tarde con este mismo enlace.</p>'; }
     var f=new Date(d.actualizado+'Z');
     $('upd').textContent='Actualizado: '+f.toLocaleString('es-CO',{dateStyle:'medium',timeStyle:'short'});
     $('kBase').textContent=fmt(d.resumen.procesos_en_base); $('kVig').textContent=fmt(d.resumen.vigentes);
@@ -141,7 +151,7 @@ footer{font-size:12px;color:var(--muted)}
       return '<button type="button" role="tab" data-i="'+i+'">'+esc(p.nombre)+' · '+esc(p.sector)+' ('+n+')</button>'; }).join('');
     $('runs').innerHTML=d.corridas.map(function(c){ return '<tr><td>'+esc(c.fecha.replace('T',' '))+'</td><td>'+fmt(c.descargados)+'</td><td>'+fmt(c.nuevos)+'</td><td>'+fmt(c.vigentes)+'</td><td>'+fmt(c.coincidencias)+'</td><td>'+fmt(c.alertas)+'</td><td>'+esc(c.metodo)+'</td><td>'+c.segundos+'</td></tr>'; }).join('');
     $('foot').textContent='Fuente: '+d.fuente+'. Método de emparejamiento: '+d.metodo+'. Una oportunidad genera alerta desde '+d.umbral_alerta+' de afinidad. Licitum, proyecto de práctica por emprendimiento – Corporación Universitaria Iberoamericana.';
-    render();
+    if(!d.sinPanel) render();
   }).catch(function(){
     $('upd').textContent='Sin datos todavía';
     $('list').innerHTML='<p class="empty">Aún no hay datos. Se generan la primera vez que corre el proceso automático en GitHub Actions.</p>';
