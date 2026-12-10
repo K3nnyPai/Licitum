@@ -17,6 +17,7 @@ RAIZ = os.path.dirname(AQUI)
 sys.path.insert(0, AQUI)
 
 import alertas  # noqa: E402
+import firebase_db  # noqa: E402
 import registros  # noqa: E402
 import etl  # noqa: E402
 from motor import Motor, emparejar  # noqa: E402
@@ -30,6 +31,7 @@ def main():
     ap.add_argument("--panel", default=os.path.join(RAIZ, "panel", "data.json"))
     ap.add_argument("--salida", default=os.path.join(RAIZ, "salida"))
     ap.add_argument("--registros-fixture", default=None, help="archivo JSON con registros de prueba")
+    ap.add_argument("--firebase-fixture", default=None, help="JSON [[uid, datos], ...] para probar sin Firebase")
     args = ap.parse_args()
     t0 = time.time()
 
@@ -55,6 +57,27 @@ def main():
         if reg_url:
             r["baja_url"] = f"{reg_url}?baja={r['token']}"
         correos[r["id"]] = r["correo"]
+
+    # Empresas con cuenta en la app (Firebase)
+    cli_fb, app_users = None, []
+    url_app = cfg.get("url_app", cfg["url_panel"].replace("/panel/", "/app/"))
+    sa = os.environ.get("FIREBASE_SERVICE_ACCOUNT")
+    try:
+        if args.firebase_fixture:
+            crudos_fb = json.load(open(args.firebase_fixture, encoding="utf-8"))
+        elif sa:
+            cli_fb = firebase_db.conectar(sa)
+            crudos_fb = firebase_db.empresas(cli_fb)
+        else:
+            crudos_fb = []
+        app_users = [p for p in (firebase_db.a_perfil(uid, d, url_app) for uid, d in crudos_fb) if len(p["descripcion"]) >= 10]
+    except Exception as e:
+        print(f"  aviso: no se pudieron leer las empresas de la app ({e}). Se sigue sin ellas.")
+    for r in app_users:
+        if r["correo"] and not r["pausado"]:
+            correos[r["id"]] = r["correo"]
+    print(f"   empresas con cuenta en la app: {len(app_users)} ({sum(r['pausado'] for r in app_users)} con alertas en pausa)")
+    registrados = registrados + app_users
     perfiles = piloto + registrados
 
     # Modo de prueba de envío: si PERFILES_CORREOS trae la llave "prueba", todos los correos van a esa
@@ -133,7 +156,7 @@ def main():
                                       os.environ.get("FORM_FEEDBACK") or None)
     for pid, ids in ([] if correo_prueba else enviados):
         db.executemany("UPDATE coincidencias SET enviado = 1 WHERE perfil_id = ? AND proceso_id = ?", [(pid, i) for i in ids])
-        if pid.startswith("r_"):
+        if pid.startswith(("r_", "f_")):
             db.execute("INSERT OR IGNORE INTO bienvenidas (perfil_id, fecha) VALUES (?, ?)", (pid, ahora))
     db.commit()
     n_alertas = 0 if correo_prueba else sum(len(ids) for _, ids in enviados)
@@ -168,6 +191,8 @@ def main():
     os.makedirs(carpeta, exist_ok=True)
     activos = set()
     for r in registrados:
+        if not r.get("token"):
+            continue
         activos.add(r["token"] + ".json")
         with open(os.path.join(carpeta, r["token"] + ".json"), "w", encoding="utf-8") as fh:
             json.dump({"actualizado": ahora, "umbral_alerta": umbral, "fuente": panel["fuente"], "metodo": motor.metodo,
@@ -177,6 +202,26 @@ def main():
     for viejo in os.listdir(carpeta):  # empresas que se dieron de baja
         if viejo.endswith(".json") and viejo not in activos:
             os.remove(os.path.join(carpeta, viejo))
+    # Panel personal de las empresas con cuenta: se escribe en Firestore (solo su dueño puede leerlo)
+    plantilla_fb = os.environ.get("FORM_FEEDBACK") or None
+    escritos = 0
+    for r in app_users:
+        datos = {"actualizado": ahora + "Z", "umbral_alerta": umbral, "fuente": panel["fuente"], "metodo": motor.metodo,
+                 "perfil_id": r["id"], "perfil_actualizado": r.get("perfil_actualizado"), "feedback": plantilla_fb,
+                 "oportunidades": [{k: o.get(k) for k in campos} for o in res[r["id"]][: cfg["max_oportunidades_panel"]]]}
+        if cli_fb:
+            try:
+                firebase_db.guardar_panel(cli_fb, r["uid"], datos)
+                escritos += 1
+            except Exception as e:
+                print(f"  aviso: no se pudo guardar el panel de {r['id']} ({e})")
+        else:
+            os.makedirs(os.path.join(args.salida, "paneles"), exist_ok=True)
+            with open(os.path.join(args.salida, "paneles", r["uid"] + ".json"), "w", encoding="utf-8") as fh:
+                json.dump(datos, fh, ensure_ascii=False, indent=1)
+    if app_users:
+        print(f"   paneles de la app {'guardados en Firestore' if cli_fb else 'guardados en salida/paneles (prueba)'}: "
+              f"{escritos if cli_fb else len(app_users)}")
     print(f"5) Panel actualizado. Método: {motor.metodo}. Alertas enviadas: {n_alertas}"
           f"{' (modo prueba, no se envió nada)' if prueba else ''}. Tiempo: {seg} s.")
 

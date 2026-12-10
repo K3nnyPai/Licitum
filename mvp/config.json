@@ -19,5 +19,6 @@
   ],
   "url_panel": "https://k3nnypai.github.io/Licitum/panel/",
   "solo_con_fecha_cierre": true,
-  "peso_semantico": 0.55
+  "peso_semantico": 0.55,
+  "url_app": "https://k3nnypai.github.io/Licitum/app/"
 }

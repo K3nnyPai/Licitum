@@ -1,0 +1,33 @@
+rules_version = '2';
+// Reglas de seguridad de Licitum: cada empresa solo ve y edita lo suyo.
+// Pégalas en Firebase → Firestore Database → Reglas → Publicar.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function duenio(uid) { return request.auth != null && request.auth.uid == uid; }
+
+    function empresaValida() {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['empresa','nit','contacto','correo','whatsapp','sector','descripcion','palabras_clave',
+                               'zonas','valor_min','valor_max','acepto_datos','activo','origen','creado','actualizado','auth_correo'])
+        && d.empresa is string && d.empresa.size() <= 120
+        && d.correo is string && d.correo.size() <= 120
+        && d.descripcion is string && d.descripcion.size() <= 1000
+        && d.palabras_clave is list && d.palabras_clave.size() <= 20
+        && d.zonas is list && d.zonas.size() <= 40
+        && d.activo is bool;
+    }
+
+    // Perfil de la empresa: lo crea y edita su dueño
+    match /empresas/{uid} {
+      allow read, delete: if duenio(uid);
+      allow create, update: if duenio(uid) && empresaValida();
+    }
+
+    // Resultados del panel: los escribe solo el sistema diario (GitHub Actions)
+    match /paneles/{uid} {
+      allow read, delete: if duenio(uid);
+      allow write: if false;
+    }
+  }
+}
