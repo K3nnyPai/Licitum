@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-10T06:06:39",
+ "actualizado": "2026-12-10T18:30:58",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 48611,
-  "vigentes": 1785,
+  "vigentes": 1350,
   "descargados_ultima": 48615,
   "nuevos_ultima": 0,
-  "alertas_enviadas_total": 34,
+  "alertas_enviadas_total": 39,
   "modo_prueba_correo": false,
-  "empresas_registradas": 2
+  "empresas_registradas": 3
  },
  "corridas": [
+  {
+   "fecha": "2026-12-10T18:30:58",
+   "descargados": 48615,
+   "nuevos": 0,
+   "vigentes": 1350,
+   "coincidencias": 5,
+   "alertas": 5,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 83.0
+  },
   {
    "fecha": "2026-12-10T06:06:39",
    "descargados": 48615,
@@ -315,21 +325,6 @@
      "mipyme": 0,
      "afinidad": 59,
      "porque": "Coincide con «uniformes», «dotación»; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11469630",
-     "nombre": "Suministro de Vestido de Labor para los Empleados públicos del municipio de Necoclí",
-     "entidad": "ALCALDIA MUNICIPIO DE NECOCLI",
-     "departamento": "Antioquia",
-     "ciudad": "Necoclí",
-     "modalidad": "Mínima cuantía",
-     "valor": 13000000.0,
-     "fecha_publicacion": "2026-12-03T11:38:27",
-     "fecha_cierre": "2026-12-10T11:50:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11322445",
-     "mipyme": 0,
-     "afinidad": 42,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
     }
    ]
   },
@@ -342,21 +337,6 @@
     "TODO"
    ],
    "oportunidades": [
-    {
-     "id": "CO1.REQ.11466131",
-     "nombre": "COMPRAVENTA DE EQUIPOS INFORMÁTICOS Y LICENCIAMIENTOS DE SOFTWARE (Presentación de oferta)",
-     "entidad": "GOBERNACION DEL AMAZONAS",
-     "departamento": "Amazonas",
-     "ciudad": "Leticia",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 122177000.0,
-     "fecha_publicacion": "2026-12-02T17:39:24",
-     "fecha_cierre": "2026-12-10T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11318270",
-     "mipyme": 0,
-     "afinidad": 92,
-     "porque": "Coincide con «software», «sistema de información», «licencias»; está en tu rango de valor."
-    },
     {
      "id": "CO1.REQ.11418055",
      "nombre": "SOPORTE TÉCNICO DEL SISTEMA DE INFORMACIÓN GESTOR DOCUMENTAL (SESUITE)",
@@ -403,21 +383,6 @@
      "porque": "Coincide con «software», «licencias», «moviles»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11432021",
-     "nombre": "ADQUISICIÓN Y USO DE LICENCIAS ATLASSIAN JIRA SOFTWARE STANDARD CLOUD PARA LA DIRECCIÓN GENERAL MARÍTIMA; CONFORME CON LAS ESPECIFICACIONES TÉCNICAS ESTABLECIDAS.",
-     "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Mínima cuantía",
-     "valor": 38047100.0,
-     "fecha_publicacion": "2026-12-02T17:35:52",
-     "fecha_cierre": "2026-12-10T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11317983",
-     "mipyme": 0,
-     "afinidad": 79,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11474937",
      "nombre": "AULAS DIGITALES (Presentación de oferta)",
      "entidad": "ALCALDIA MUNICIPIO DE QUIBDO",
@@ -448,21 +413,6 @@
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11429541",
-     "nombre": "CONTRATAR EL SUMINISTRO Y RENOVACIÓN DE LICENCIAS Y SUSCRIPCIONES DE SOFTWARE DE SEGURIDAD INFORMÁTICA Y CONECTIVIDAD; LOS DERECHOS DE SOPORTE DEL FABRICANTE Y LOS SERVICIOS TÉCNICOS DE ACTIVACIÓN; IN",
-     "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DIRECCION NACIONAL DE BOMBEROS",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 529903887.0,
-     "fecha_publicacion": "2026-11-25T17:39:04",
-     "fecha_cierre": "2026-12-10T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11281652",
-     "mipyme": 0,
-     "afinidad": 77,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11469848",
      "nombre": "RENOVACIÓN; SOPORTE Y MANTENIMIENTO LICENCIAS SOFTWARE DE VIRTUALIZACIÓN",
      "entidad": "MUNICIPIO DE MANIZALES",
@@ -490,21 +440,6 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11270509",
      "mipyme": 0,
      "afinidad": 76,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11463278",
-     "nombre": "ADQUISICIÓN DEL SOFTWARE SAP-2000 VERSIÓN 27 PLUS CON LICENCIA PERPETUA PARA LA OFICINA DE PROYECTOS Y COOPERACION INTERNACIONAL",
-     "entidad": "ALCALDIA MUNICIPAL FUSAGASUGA",
-     "departamento": "Cundinamarca",
-     "ciudad": "Fusagasugá",
-     "modalidad": "Mínima cuantía",
-     "valor": 44065000.0,
-     "fecha_publicacion": "2026-12-02T15:46:17",
-     "fecha_cierre": "2026-12-10T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11316962",
-     "mipyme": 0,
-     "afinidad": 75,
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
@@ -568,21 +503,6 @@
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11473699",
-     "nombre": "LICENCIA ANTIVIRUS – Renovar el licenciamiento del software de antivirus para la protección de los equipos y sistemas de información de la Unidad Administrativa Especial de Organizaciones Solidarias.",
-     "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE ORGANIZACIONES SOLIDARIAS",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "No Definido",
-     "valor": 45466386.0,
-     "fecha_publicacion": "2026-12-03T20:44:42",
-     "fecha_cierre": "2026-12-10T17:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 68,
-     "porque": "Coincide con «software», «sistema de información», «licencias»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11440468",
      "nombre": "SERVIDORES DE INFRAESTRUCTURA TECNOLÓGICA",
      "entidad": "SECRETARÍA GENERAL DE LA ALCALDÍA MAYOR DE BOGOTÁ",
@@ -596,36 +516,6 @@
      "mipyme": 0,
      "afinidad": 66,
      "porque": "Coincide con «plataforma tecnológica», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11471310",
-     "nombre": "COMPRAVENTA DE LICENCIAS DE SOFTWARE ANTIVIRUS CON TECNOLOGÍA EDR (ENDPOINT DETECTION AND RESPONSE)",
-     "entidad": "CONTRALORIA GENERAL DE BOYACA",
-     "departamento": "Boyacá",
-     "ciudad": "Tunja",
-     "modalidad": "Mínima cuantía",
-     "valor": 3430000.0,
-     "fecha_publicacion": "2026-12-04T07:43:30",
-     "fecha_cierre": "2026-12-10T14:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 62,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11473706",
-     "nombre": "CONTRATAR EL LICENCIAMIENTO DE LA PLATAFORMA DE SEGURIDAD PERIMETRAL CHECKPOINT PARA GARANTIZAR LA SEGURIDAD EN LA OPERACIÓN DE LAS PLATAFORMAS EDUCATIVAS Y SISTEMAS DE INFORMACIÓN QUE HACEN PARTE DEL",
-     "entidad": "GOBIERNO DEPARTAMENTAL",
-     "departamento": "Tolima",
-     "ciudad": "No Definido",
-     "modalidad": "Mínima cuantía",
-     "valor": 148800000.0,
-     "fecha_publicacion": "2026-12-03T19:15:24",
-     "fecha_cierre": "2026-12-10T10:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 60,
-     "porque": "Coincide con «sistema de información», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11460643",
@@ -688,16 +578,16 @@
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.10541394",
+     "id": "CO1.REQ.11453025",
      "nombre": "Contratar la renovación del licenciamiento; implementación; configuración; soporte y actualización de la solución integral de ciberseguridad para la protección; detección; investigación y respuesta fr",
      "entidad": "DAPRE",
      "departamento": "Distrito Capital de Bogotá",
      "ciudad": "Bogotá",
      "modalidad": "Selección abreviada subasta inversa",
      "valor": 767432425.0,
-     "fecha_publicacion": "2026-11-19T17:19:07",
-     "fecha_cierre": "2026-12-10T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11252601",
+     "fecha_publicacion": "2026-12-02T21:27:35",
+     "fecha_cierre": "2026-12-11T09:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11319902",
      "mipyme": 0,
      "afinidad": 55,
      "porque": "Coincide con «licencias», «licenciamiento», «soporte»; está en tu rango de valor."
@@ -733,51 +623,6 @@
      "porque": "Coincide con «software», «sistemas»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11462678",
-     "nombre": "DLP – Adquirir el licenciamiento por suscripción, soporte y mantenimiento de un (Data Loss Prevention - DLP), para la Prevención de Fuga de la Información.",
-     "entidad": "UNP",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Solicitud de información a los Proveedores",
-     "valor": 0.0,
-     "fecha_publicacion": "2026-12-02T11:22:04",
-     "fecha_cierre": "2026-12-10T17:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11315177",
-     "mipyme": 0,
-     "afinidad": 52,
-     "porque": "Coincide con «licencias», «licenciamiento», «soporte»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11439673",
-     "nombre": "Mensajeria fisica y electronica certificada",
-     "entidad": "IDARTES",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Solicitud de información a los Proveedores",
-     "valor": 0.0,
-     "fecha_publicacion": "2026-11-27T11:57:48",
-     "fecha_cierre": "2026-12-10T17:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11292027",
-     "mipyme": 0,
-     "afinidad": 50,
-     "porque": "Coincide con «plataforma tecnológica»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11469625",
-     "nombre": "RENOVACIÓN DEL LICENCIAMIENTO DE MICROSOFT CON QUE CUENTA LA INSTITUCIÓN UNIVERSITARIA DE ENVIGADO. (Presentación de oferta)",
-     "entidad": "INSTITUCION UNIVERSITARIA DE ENVIGADO",
-     "departamento": "Antioquia",
-     "ciudad": "Envigado",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 354992861.0,
-     "fecha_publicacion": "2026-12-03T18:09:42",
-     "fecha_cierre": "2026-12-10T10:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 49,
-     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11458027",
      "nombre": "CONTRATO DE COMPRAVENTA  PARA EL FORTALECIMIENTO DEL PROGRAMA DE SEGURIDAD Y CONVIVENCIA CIUDADANA Y DE LA INFRAESTRUCTURA TECNOLÓGICA DEL COMANDO DE POLICÍA PUTUMAYO; MEDIANTE LA ADQUISICIÓN DE EQUIP",
      "entidad": "GOBERNACIÓN DEPARTAMENTO DEL PUTUMAYO",
@@ -791,6 +636,156 @@
      "mipyme": 0,
      "afinidad": 49,
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11435874",
+     "nombre": "LICENCIAS – CONTRATAR LA ADQUISICIÓN DE LICENCIAS DE ANTIVIRUS CORPORATIVO, ADOBE CREATIVE CLOUD LICENSE, AUTOCAD, OFFICE 365 EMPRESA EN VIRTUD DEL CONTRATO INTERADMINISTRATIVO DE COMODATO NO. 2628 DE 17 DE MAYO DE 2024, SUSCRITO ENTRE EL MINISTERIO DE LAS CULTURAS, LAS ARTES Y LOS SABERES Y LA ESCU",
+     "entidad": "ESCUELA TALLER CARTAGENA DE INDIAS",
+     "departamento": "No Definido",
+     "ciudad": "No Definido",
+     "modalidad": "Selección abreviada subasta inversa",
+     "valor": 58115000.0,
+     "fecha_publicacion": "2026-12-03T10:09:24",
+     "fecha_cierre": "2026-12-16T09:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11321488",
+     "mipyme": 0,
+     "afinidad": 45,
+     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11435318",
+     "nombre": "RENOVAR EL LICENCIAMIENTO; CONFIGURACIÓN; AFINAMIENTO Y SOPORTE DE LA PLATAFORMA DE BACKUP",
+     "entidad": "INSTITUTO PARA LA ECONOMIA SOCIAL- IPES",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "Bogotá",
+     "modalidad": "Selección abreviada subasta inversa",
+     "valor": 132813541.0,
+     "fecha_publicacion": "2026-11-27T18:36:55",
+     "fecha_cierre": "2026-12-17T10:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295092",
+     "mipyme": 0,
+     "afinidad": 45,
+     "porque": "Coincide con «plataforma tecnológica», «licencias», «licenciamiento»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11464180",
+     "nombre": "Adquirir soporte y mantenimiento para la Licencia TOAD para la administración de bases de datos de la secretaria Distrital de la Mujer.",
+     "entidad": "SECRETARIA DISTRITAL DE LA MUJER",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "Bogotá",
+     "modalidad": "Mínima cuantía",
+     "valor": 12167946.0,
+     "fecha_publicacion": "2026-12-02T19:19:49",
+     "fecha_cierre": "2026-12-11T10:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11318893",
+     "mipyme": 0,
+     "afinidad": 44,
+     "porque": "Coincide con «licencias», «licenciamiento», «soporte»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11459796",
+     "nombre": "TI - 44-37 Contratar la renovación del licenciamiento de la herramienta QLIK para la solución de inteligencia de negocios y analítica de datos de la Auditoría General de la República (AGR); con el fin",
+     "entidad": "AUDITORIA GENERAL DE LA REPUBLICA",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "No Definido",
+     "modalidad": "Selección abreviada subasta inversa",
+     "valor": 76000000.0,
+     "fecha_publicacion": "2026-12-01T22:18:21",
+     "fecha_cierre": "2026-12-17T10:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11313237",
+     "mipyme": 0,
+     "afinidad": 44,
+     "porque": "Coincide con «licencias», «licenciamiento», «soporte»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11442472",
+     "nombre": "ADQUISICION DE EQUIPOS DE CÓMPUTO; SOFTWARE; ACCESORIOS; PERIFÉRICOS Y CÁMARA DE VIDEO CONCEJO MUNICIPAL DE ZIPAQUIRÁ",
+     "entidad": "CONCEJO DE ZIPAQUIRA**",
+     "departamento": "Cundinamarca",
+     "ciudad": "Zipaquirá",
+     "modalidad": "Selección abreviada subasta inversa",
+     "valor": 115000000.0,
+     "fecha_publicacion": "2026-11-27T17:34:59",
+     "fecha_cierre": "2026-12-14T09:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294397",
+     "mipyme": 0,
+     "afinidad": 43,
+     "porque": "Coincide con «software»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11441977",
+     "nombre": "Renovación del licenciamiento por suscripción de la plataforma de transferencia segura de archivos entre entidades GOANYWHERE del ICETEX y soporte técnico especializado.",
+     "entidad": "INSTITUTO COLOMBIANO DE CREDITO EDUCATIVO Y ESTUDIO TÉCNICOS EN EL EXTERIOR MARIANO OSPINA PEREZ.",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "Bogotá",
+     "modalidad": "Contratación régimen especial (con ofertas)",
+     "valor": 105679000.0,
+     "fecha_publicacion": "2026-11-27T19:29:58",
+     "fecha_cierre": "2026-12-11T10:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295576",
+     "mipyme": 0,
+     "afinidad": 42,
+     "porque": "Coincide con «licencias», «licenciamiento», «soporte»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11441971",
+     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; LEGAL; AMBIENTAL; SOCIAL Y SST DEL CONTRATO DE ESTUDIOS; DISEÑOS; LICENCIAMIENTO Y CONSTRUCCIÓN DE PARQUES Y ESPACIO PÚBLICO DEL MUNICIPIO DE FUNZA",
+     "entidad": "MUNICIPIO DE FUNZA - ALCALDÍA DE FUNZA",
+     "departamento": "Cundinamarca",
+     "ciudad": "Funza",
+     "modalidad": "Concurso de méritos abierto",
+     "valor": 722091126.0,
+     "fecha_publicacion": "2026-11-27T19:09:12",
+     "fecha_cierre": "2026-12-15T09:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295432",
+     "mipyme": 0,
+     "afinidad": 42,
+     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11435322",
+     "nombre": "CONSULTORÍA PARA IMPLEMENTAR MEJORAS TÉCNICAS; FUNCIONALES; DESARROLLO DE MANUALES TÉCNICO-FUNCIONALES Y SOPORTE SOBRE EL MODELO DE INGRESOS DIMAR Y DEMÁS APLICACIONES EXTERNAS PARTICIPES DEL PROCESO",
+     "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "No Definido",
+     "modalidad": "Concurso de méritos abierto",
+     "valor": 352286895.0,
+     "fecha_publicacion": "2026-11-27T19:13:49",
+     "fecha_cierre": "2026-12-15T10:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295556",
+     "mipyme": 0,
+     "afinidad": 42,
+     "porque": "Coincide con «aplicación», «soporte»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11469561",
+     "nombre": "Servicio de alojamiento en la nube mediante VPS para aplicaciones y bases de datos de CORPOCESAR",
+     "entidad": "CORPOCESAR",
+     "departamento": "Cesar",
+     "ciudad": "No Definido",
+     "modalidad": "Mínima cuantía",
+     "valor": 40000000.0,
+     "fecha_publicacion": "2026-12-03T14:10:34",
+     "fecha_cierre": "2026-12-11T08:30:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11323511",
+     "mipyme": 0,
+     "afinidad": 41,
+     "porque": "Coincide con «aplicación», «soporte», «informacion»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11390829",
+     "nombre": "LICENCIAS POR SUSCRIPCIÓN – Adquirir la suscripción de las licencias para la interacción digital y la divulgación del conocimiento Geocientífico del Servicio Geológico Colombiano.",
+     "entidad": "SERVICIO GEOLOGICO COLOMBIANO**",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "Bogotá",
+     "modalidad": "Selección abreviada subasta inversa",
+     "valor": 117182278.0,
+     "fecha_publicacion": "2026-11-26T21:12:01",
+     "fecha_cierre": "2026-12-11T10:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11289284",
+     "mipyme": 0,
+     "afinidad": 41,
+     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
     }
    ]
   },
@@ -802,53 +797,7 @@
    "zonas": [
     "TODO"
    ],
-   "oportunidades": [
-    {
-     "id": "CO1.REQ.11477586",
-     "nombre": "CONSULTARIA PARA LA REALIZACIÓN DE LEVANTAMIENTOS TOPOGRÁFICOS (Presentación de oferta)",
-     "entidad": "MUNICIPIO DE PUERTO GAITAN",
-     "departamento": "Meta",
-     "ciudad": "Puerto Gaitán",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 466958350.0,
-     "fecha_publicacion": "2026-12-04T10:55:03",
-     "fecha_cierre": "2026-12-10T08:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 50,
-     "porque": "Coincide con «levantamiento topográfico», «topografía», «tecnica»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11436596",
-     "nombre": "CONSULTARIA PARA LA REALIZACIÓN DE LEVANTAMIENTOS TOPOGRÁFICOS",
-     "entidad": "MUNICIPIO DE PUERTO GAITAN",
-     "departamento": "Meta",
-     "ciudad": "Puerto Gaitán",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 466958350.0,
-     "fecha_publicacion": "2026-11-27T17:25:07",
-     "fecha_cierre": "2026-12-10T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294479",
-     "mipyme": 0,
-     "afinidad": 49,
-     "porque": "Coincide con «levantamiento topográfico», «topografía», «tecnica»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11442666",
-     "nombre": "CONSULTORÍA RÍO TEJO 2026 – REALIZAR EL LEVANTAMIENTO TOPOGRÁFICO, BATIMÉTRICO Y FOTOGRAMÉTRICO DE ALTA PRECISIÓN DEL RÍO TEJO EN SU RECORRIDO POR EL SUELO URBANO DEL MUNICIPIO DE OCAÑA, NORTE DE SANTANDER, COMO INSUMO TÉCNICO PARA EL PROCESO DE ACOTAMIENTO DE LA RONDA HÍDRICA, DE CONFORMIDAD CON LA",
-     "entidad": "CORPORACION AUTONOMA REGIONAL DE LA FRONTERA NORORIENTAL+",
-     "departamento": "Norte de Santander",
-     "ciudad": "Cúcuta",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 152000000.0,
-     "fecha_publicacion": "2026-11-27T18:47:56",
-     "fecha_cierre": "2026-12-10T18:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295406",
-     "mipyme": 0,
-     "afinidad": 45,
-     "porque": "Coincide con «fotogrametría», «levantamiento topográfico», «topografía»; está en tu rango de valor."
-    }
-   ]
+   "oportunidades": []
   },
   {
    "id": "p5",
@@ -1025,21 +974,6 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11449850",
-     "nombre": "CONTRATAR EL SERVICIO DE RECOLECCIÓN; TRANSPORTE; TRATAMIENTO Y APROVECHAMIENTO DE RESIDUOS PELIGROSOS PARA LA SECCIONAL CHOCO DE LA REGIONAL NOROCCIDENTE",
-     "entidad": "INSTITUTO NACIONAL DE MEDICINA LEGAL Y CIENCIAS FORENSES",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Mínima cuantía",
-     "valor": 48185528.0,
-     "fecha_publicacion": "2026-12-01T08:47:18",
-     "fecha_cierre": "2026-12-10T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11306715",
-     "mipyme": 0,
-     "afinidad": 57,
-     "porque": "Coincide con «residuos», «aprovechamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11413137",
      "nombre": "INTERVENTORÍA A LOS ESTUDIOS Y DISEÑOS PARA EL DESARROLLO E IMPLEMENTACIÓN DE UN SISTEMA INTEGRAL PARA EL APROVECHAMIENTO Y TRATAMIENTO DE RESIDUOS SÓLIDOS CON ENFOQUE EN INCLUSIÓN SOCIAL DE RECUPERAD",
      "entidad": "GOBERNACION DEL QUINDIO ARMENIA",
@@ -1085,21 +1019,6 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11442496",
-     "nombre": "INTER DETERMINANTES (Presentación de oferta)",
-     "entidad": "CORPORACION AUTONOMA REGIONAL DE SANTANDER+",
-     "departamento": "Santander",
-     "ciudad": "San Gil",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 372959878.0,
-     "fecha_publicacion": "2026-12-03T14:54:34",
-     "fecha_cierre": "2026-12-10T10:30:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11323723",
-     "mipyme": 0,
-     "afinidad": 54,
-     "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11470514",
      "nombre": "CONTRATAR; BAJO LA MODALIDAD DE MONTO AGOTABLE; LA PRESTACIÓN DE SERVICIOS DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO; INCLUIDO EL SUMINISTRO DE REPUESTOS; COMPONENTES; MATERIALES E INSUMOS; PARA LA CON",
      "entidad": "SENA REGIONAL CUNDINAMARCA Grupo Administrativo CAE",
@@ -1128,21 +1047,6 @@
      "mipyme": 0,
      "afinidad": 54,
      "porque": "Coincide con «residuos»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11473070",
-     "nombre": "Suministro materiales forestales",
-     "entidad": "ALCALDIA MUNICIPAL DE RESTREPO VALLE DEL CAUCA",
-     "departamento": "Valle del Cauca",
-     "ciudad": "Restrepo",
-     "modalidad": "Mínima cuantía",
-     "valor": 21084722.0,
-     "fecha_publicacion": "2026-12-03T21:20:08",
-     "fecha_cierre": "2026-12-10T14:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 52,
-     "porque": "Coincide con «residuos», «materiales»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11427189",
@@ -1250,36 +1154,6 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11449741",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; CONTABLE; LEGAL; AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO; AL CONTRATO DE OBRA RESULTANTE DEL PROCESO LICITATORIO QUE TIENE POR OBJETO:  REALIZ",
-     "entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 255728543.0,
-     "fecha_publicacion": "2026-11-30T15:48:07",
-     "fecha_cierre": "2026-12-10T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11302662",
-     "mipyme": 0,
-     "afinidad": 45,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11472073",
-     "nombre": "INTERVENTORÍA TECNICA; ADMINISTRATIVA; FINANCIERA; CONTABLE; JURIDICA; AMBIENTAL DE SALUD OCUPACIONAL Y SEGURIDAD INDUSTRIAL DE LA PRESTACION DEL SERVICIO Y EL MANTENIMIENTO DEL ALUMBRADO PÚBLICO DEL",
-     "entidad": "MUNICIPIO DE BUCARAMANGA",
-     "departamento": "Santander",
-     "ciudad": "Bucaramanga",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 358496295.0,
-     "fecha_publicacion": "2026-11-26T09:21:02",
-     "fecha_cierre": "2026-12-10T09:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 45,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11415446",
      "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA; AMBIENTAL; SOCIAL Y DE SEGURIDAD Y  SALUD EN EL TRABAJO AL CONTRATO DE OBRA QUE TIENE POR OBJETO: EJECUTAR A PRECIOS UNITARIOS FIJOS Y A MO",
      "entidad": "ALCALDIA LOCAL DE KENNEDY",
@@ -1307,6 +1181,81 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311106",
      "mipyme": 0,
      "afinidad": 44,
+     "porque": "Coincide con «sostenible»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11463320",
+     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN Y ADECUACIÓN DE LA INFRAESTRUCTURA DEL CENTRO DE BIENESTAR DEL ADULTO MAYOR HOGAR VIDA; ÁREA URBANA DEL MUNICIPIO DE ARA",
+     "entidad": "DEPARTAMENTO DEL ARAUCA",
+     "departamento": "Arauca",
+     "ciudad": "Arauca",
+     "modalidad": "Concurso de méritos abierto",
+     "valor": 166979748.0,
+     "fecha_publicacion": "2026-12-03T20:03:11",
+     "fecha_cierre": "2026-12-17T07:00:00",
+     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+     "mipyme": 0,
+     "afinidad": 44,
+     "porque": "Coincide con «ambiental»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11452917",
+     "nombre": "INTERVENTORÍA ADMINISTRATIVA;  TÉCNICA;  FINANCIERA  Y  AMBIENTAL  AL CONTRATO  DE  OBRA;  QUE  TIENE  COMO  OBJETO CONSTRUCCIÓN  EN  PAVIMENTO  RÍGIDO E INTERVENCIÓN DE  ANDENES  EN  LA  CALLE  4",
+     "entidad": "MUNICIPIO DE MARIQUTA",
+     "departamento": "Tolima",
+     "ciudad": "Mariquita",
+     "modalidad": "Concurso de méritos abierto",
+     "valor": 80134139.0,
+     "fecha_publicacion": "2026-12-01T16:52:29",
+     "fecha_cierre": "2026-12-17T07:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311113",
+     "mipyme": 0,
+     "afinidad": 44,
+     "porque": "Coincide con «ambiental»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11446774",
+     "nombre": "REALIZACIÓN DE ACUERDOS DE CUIDADO; EMBELLECIMIENTO; SOSTENIBILIDAD Y APROPIACIÓN DE ESPACIOS PÚBLICOS",
+     "entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+     "departamento": "Distrito Capital de Bogotá",
+     "ciudad": "Bogotá",
+     "modalidad": "Selección Abreviada de Menor Cuantía",
+     "valor": 456858334.0,
+     "fecha_publicacion": "2026-11-30T19:42:55",
+     "fecha_cierre": "2026-12-17T09:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304640",
+     "mipyme": 0,
+     "afinidad": 44,
+     "porque": "Coincide con «sostenible»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11470990",
+     "nombre": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LOS DISTINTOS VEHICULOS DE PROPIEDAD DEL ESTABLECIMIENTO PUBLICO AMBIENTAL EPA CARTAGENA; CONSISTENTE EN SUMINISTRO DE INSUMOS; REPUESTOS Y CAMBIO DE LOS MISM",
+     "entidad": "ESTABLECIMIENTO PUBLICO AMBIENTAL DE CARTAGENA",
+     "departamento": "Bolívar",
+     "ciudad": "No Definido",
+     "modalidad": "Selección Abreviada de Menor Cuantía",
+     "valor": 151321887.0,
+     "fecha_publicacion": "2026-12-03T15:23:43",
+     "fecha_cierre": "2026-12-14T09:00:00",
+     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+     "mipyme": 0,
+     "afinidad": 43,
+     "porque": "Coincide con «ambiental»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11478296",
+     "nombre": "PRESTAR LOS SERVICIOS ESPECIALIZADOS PARA LA IMPLEMENTACIÓN DE ACCIONES DE RECUPERACIÓN DE DIEZ (10) HECTÁREAS DE SUELOS DEGRADADOS EN LA CUENCA HIDROGRÁFICA DEL RÍO PIEDRAS; RÍO MANZANARES Y OTROS DI",
+     "entidad": "CORPORACION AUTONOMA REGIONAL DEL MAGDALENA",
+     "departamento": "Magdalena",
+     "ciudad": "Santa Marta",
+     "modalidad": "Selección Abreviada de Menor Cuantía",
+     "valor": 490000000.0,
+     "fecha_publicacion": "2026-12-04T12:05:04",
+     "fecha_cierre": "2026-12-14T10:00:00",
+     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+     "mipyme": 0,
+     "afinidad": 43,
      "porque": "Coincide con «sostenible»; está en tu rango de valor."
     }
    ]
