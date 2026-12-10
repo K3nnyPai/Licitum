@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-10T18:30:58",
+ "actualizado": "2026-12-10T21:48:51",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 48611,
-  "vigentes": 1350,
-  "descargados_ultima": 48615,
+  "vigentes": 1335,
+  "descargados_ultima": 0,
   "nuevos_ultima": 0,
   "alertas_enviadas_total": 39,
   "modo_prueba_correo": false,
-  "empresas_registradas": 3
+  "empresas_registradas": 4
  },
  "corridas": [
+  {
+   "fecha": "2026-12-10T21:48:51",
+   "descargados": 0,
+   "nuevos": 0,
+   "vigentes": 1335,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 13.0
+  },
   {
    "fecha": "2026-12-10T18:30:58",
    "descargados": 48615,
