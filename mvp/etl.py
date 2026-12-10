@@ -199,20 +199,22 @@ def depurar(db, dias_conservar):
     return len(viejos)
 
 
-def vigentes(db, dias_sin_cierre):
-    """Procesos abiertos: con fecha de cierre futura o, si no la tienen, publicados hace poco."""
+def vigentes(db, dias_sin_cierre, solo_con_cierre=True):
+    """Procesos abiertos: con fecha de cierre futura (y, si se permite, los sin fecha publicados hace poco)."""
     ahora = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%dT%H:%M:%S")
     limite_pub = (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=dias_sin_cierre)).strftime("%Y-%m-%dT%H:%M:%S")
     filas = db.execute(
         """SELECT * FROM procesos WHERE
              (fecha_cierre IS NOT NULL AND fecha_cierre >= ?)
-          OR (fecha_cierre IS NULL AND fecha_publicacion >= ?)""", (ahora, limite_pub)).fetchall()
+          OR (? = 0 AND fecha_cierre IS NULL AND fecha_publicacion >= ?)""", (ahora, 1 if solo_con_cierre else 0, limite_pub)).fetchall()
     cols = [d[0] for d in db.execute("SELECT * FROM procesos LIMIT 0").description]
     salida = []
     for f in filas:
         p = dict(zip(cols, f))
         est = normalizar(p.get("estado"))
         if any(x in est for x in ("cerrado", "cancelado", "adjudicado", "desierto", "terminado", "suspendido")):
+            continue
+        if "prueba" in normalizar(p.get("modalidad")) or re.search(r"\bprueba\b", normalizar(p.get("nombre"))):
             continue
         salida.append(p)
     return salida

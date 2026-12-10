@@ -56,7 +56,7 @@ def main():
     procesos = etl.limpiar(filas, mapa, cfg["excluir_contratacion_directa"])
     nuevos = etl.guardar(db, procesos)
     borrados = etl.depurar(db, cfg["dias_conservar"])
-    vig = etl.vigentes(db, cfg["dias_vigencia_sin_fecha_cierre"])
+    vig = etl.vigentes(db, cfg["dias_vigencia_sin_fecha_cierre"], cfg.get("solo_con_fecha_cierre", True))
     total = db.execute("SELECT COUNT(*) FROM procesos").fetchone()[0]
     print(f"2) {len(filas)} filas descargadas → {len(procesos)} procesos válidos ({nuevos} nuevos). "
           f"En la base: {total}. Vigentes: {len(vig)}. Depurados: {borrados}.")
@@ -65,7 +65,15 @@ def main():
     print("3) Emparejando procesos vigentes con los perfiles…")
     motor = Motor(cfg["modelo"], cfg["escala_embeddings"], cfg["escala_tfidf"])
     umbral = cfg["umbral_alerta"]
-    res = emparejar(motor, db, vig, perfiles, umbral=max(30, umbral - 20))
+    res = emparejar(motor, db, vig, perfiles, umbral=max(30, umbral - 20), peso_semantico=cfg.get("peso_semantico", 0.55))
+    for pid, lista in res.items():  # un mismo proceso publicado por lotes aparece varias veces
+        vistos, unicos = set(), []
+        for o in lista:
+            llave = (etl.normalizar(o["nombre"])[:120], etl.normalizar(o.get("entidad")), o.get("valor"))
+            if llave not in vistos:
+                vistos.add(llave)
+                unicos.append(o)
+        res[pid] = unicos
     ahora = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds")
     ya = {(a, b): e for a, b, e in db.execute("SELECT perfil_id, proceso_id, enviado FROM coincidencias")}
     por_alertar = {}

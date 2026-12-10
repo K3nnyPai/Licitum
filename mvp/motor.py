@@ -115,7 +115,13 @@ def porque(proceso, perfil):
     return frase + ("; " + " y ".join(extras) if extras else "") + "."
 
 
-def emparejar(motor, db, procesos, perfiles, umbral):
+def claves_presentes(proceso, perfil):
+    """Palabras clave del perfil que aparecen en el texto del proceso."""
+    t_proc = {_raiz(w) for w in terminos(proceso["texto"])}
+    return [c for c in perfil.get("palabras_clave", []) if terminos(c) and all(_raiz(w) in t_proc for w in terminos(c))]
+
+
+def emparejar(motor, db, procesos, perfiles, umbral, peso_semantico=0.55):
     """Devuelve {perfil_id: [ {proceso..., afinidad, porque} ordenados ]}."""
     resultado = {p["id"]: [] for p in perfiles}
     if not procesos:
@@ -125,7 +131,11 @@ def emparejar(motor, db, procesos, perfiles, umbral):
         for j, proc in enumerate(procesos):
             if not (en_zona(proc, perf) and en_valor(proc, perf)):
                 continue
-            a = motor.afinidad(float(sims[i, j]))
+            # Afinidad híbrida: significado (embeddings) + evidencia de palabras clave del perfil.
+            # Sin ninguna palabra clave, la afinidad no supera 55 y por lo tanto no genera alerta.
+            sem = motor.afinidad(float(sims[i, j])) / 100
+            kw = min(1.0, len(claves_presentes(proc, perf)) / 2)
+            a = int(round(100 * (peso_semantico * sem + (1 - peso_semantico) * kw)))
             if a >= umbral:
                 resultado[perf["id"]].append({**proc, "afinidad": a, "porque": porque(proc, perf)})
         resultado[perf["id"]].sort(key=lambda x: (-x["afinidad"], x.get("fecha_cierre") or "9999"))

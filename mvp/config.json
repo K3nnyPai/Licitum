@@ -9,7 +9,15 @@
   "umbral_alerta": 60,
   "max_alertas_por_correo": 10,
   "max_oportunidades_panel": 30,
-  "escala_embeddings": [0.20, 0.70],
-  "escala_tfidf": [0.03, 0.35],
-  "url_panel": "https://k3nnypai.github.io/Licitum/panel/"
+  "escala_embeddings": [
+    0.25,
+    0.75
+  ],
+  "escala_tfidf": [
+    0.03,
+    0.35
+  ],
+  "url_panel": "https://k3nnypai.github.io/Licitum/panel/",
+  "solo_con_fecha_cierre": true,
+  "peso_semantico": 0.55
 }
