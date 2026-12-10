@@ -201,8 +201,21 @@ var REGISTRO_URL = "https://script.google.com/macros/s/AKfycbxylbSKgyArRka2h-T6z
       try{ localStorage.setItem('licitum_panel', panel); }catch(_){}
     };
     if(!conectado){ fin(false); return; }
-    fetch(REGISTRO_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(datos)}).then(function(){fin(true);})
-      .catch(function(){ btn.disabled=false; btn.textContent='Registrar mi empresa'; $('err').textContent='No se pudo enviar el registro. Revisa tu conexión e inténtalo de nuevo.'; $('err').hidden=false; });
+    // Envío con confirmación: Google responde llamando a una función de esta página (JSONP)
+    var cb='licitumOk'+Date.now(), tag=document.createElement('script'), listo=false;
+    var falla=function(msg){
+      if(listo) return; listo=true; btn.disabled=false; btn.textContent='Registrar mi empresa';
+      $('err').textContent=msg; $('err').hidden=false; try{ delete window[cb]; }catch(_){} if(tag.parentNode) tag.parentNode.removeChild(tag);
+    };
+    window[cb]=function(res){
+      if(listo) return; listo=true; try{ delete window[cb]; }catch(_){} if(tag.parentNode) tag.parentNode.removeChild(tag);
+      if(res && res.ok){ fin(true); } else { listo=false; falla('No se pudo registrar: '+((res&&res.error)||'error desconocido')); }
+    };
+    var q=new URLSearchParams(datos); q.set('accion','registrar'); q.set('callback',cb);
+    tag.src=REGISTRO_URL+(REGISTRO_URL.indexOf('?')>-1?'&':'?')+q.toString();
+    tag.onerror=function(){ falla('No pudimos conectarnos con el servidor de registro. Inténtalo de nuevo en unos minutos.'); };
+    setTimeout(function(){ falla('El servidor de registro no respondió. Inténtalo de nuevo en unos minutos.'); }, 20000);
+    document.body.appendChild(tag);
   });
   window.__test={DEPS:DEPS};
 })();
