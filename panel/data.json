@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T03:34:35",
+ "actualizado": "2026-12-10T03:48:44",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
@@ -8,10 +8,20 @@
   "vigentes": 1786,
   "descargados_ultima": 48615,
   "nuevos_ultima": 0,
-  "alertas_enviadas_total": 22,
+  "alertas_enviadas_total": 32,
   "modo_prueba_correo": false
  },
  "corridas": [
+  {
+   "fecha": "2026-12-10T03:48:44",
+   "descargados": 48615,
+   "nuevos": 0,
+   "vigentes": 1786,
+   "coincidencias": 10,
+   "alertas": 10,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 99.3
+  },
   {
    "fecha": "2026-12-10T03:34:35",
    "descargados": 48615,
@@ -737,11 +747,57 @@
    "id": "p4",
    "nombre": "Empresa piloto 4",
    "sector": "Tecnología",
-   "descripcion": "Inspección técnica con drones, sensores IoT y realidad virtual para infraestructura, topografía y monitoreo.",
+   "descripcion": "Inspección técnica con drones (aeronaves no tripuladas), sensores IoT y realidad virtual para infraestructura, topografía, fotogrametría y monitoreo.",
    "zonas": [
     "TODO"
    ],
-   "oportunidades": []
+   "oportunidades": [
+    {
+     "id": "CO1.REQ.11477586",
+     "nombre": "CONSULTARIA PARA LA REALIZACIÓN DE LEVANTAMIENTOS TOPOGRÁFICOS (Presentación de oferta)",
+     "entidad": "MUNICIPIO DE PUERTO GAITAN",
+     "departamento": "Meta",
+     "ciudad": "Puerto Gaitán",
+     "modalidad": "Concurso de méritos abierto",
+     "valor": 466958350.0,
+     "fecha_publicacion": "2026-12-04T10:55:03",
+     "fecha_cierre": "2026-12-10T08:00:00",
+     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+     "mipyme": 0,
+     "afinidad": 50,
+     "porque": "Coincide con «levantamiento topográfico», «topografía», «tecnica»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11436596",
+     "nombre": "CONSULTARIA PARA LA REALIZACIÓN DE LEVANTAMIENTOS TOPOGRÁFICOS",
+     "entidad": "MUNICIPIO DE PUERTO GAITAN",
+     "departamento": "Meta",
+     "ciudad": "Puerto Gaitán",
+     "modalidad": "Concurso de méritos abierto",
+     "valor": 466958350.0,
+     "fecha_publicacion": "2026-11-27T17:25:07",
+     "fecha_cierre": "2026-12-10T08:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294479",
+     "mipyme": 0,
+     "afinidad": 49,
+     "porque": "Coincide con «levantamiento topográfico», «topografía», «tecnica»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11442666",
+     "nombre": "CONSULTORÍA RÍO TEJO 2026 – REALIZAR EL LEVANTAMIENTO TOPOGRÁFICO, BATIMÉTRICO Y FOTOGRAMÉTRICO DE ALTA PRECISIÓN DEL RÍO TEJO EN SU RECORRIDO POR EL SUELO URBANO DEL MUNICIPIO DE OCAÑA, NORTE DE SANTANDER, COMO INSUMO TÉCNICO PARA EL PROCESO DE ACOTAMIENTO DE LA RONDA HÍDRICA, DE CONFORMIDAD CON LA",
+     "entidad": "CORPORACION AUTONOMA REGIONAL DE LA FRONTERA NORORIENTAL+",
+     "departamento": "Norte de Santander",
+     "ciudad": "Cúcuta",
+     "modalidad": "Concurso de méritos abierto",
+     "valor": 152000000.0,
+     "fecha_publicacion": "2026-11-27T18:47:56",
+     "fecha_cierre": "2026-12-10T18:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295406",
+     "mipyme": 0,
+     "afinidad": 45,
+     "porque": "Coincide con «fotogrametría», «levantamiento topográfico», «topografía»; está en tu rango de valor."
+    }
+   ]
   },
   {
    "id": "p5",
