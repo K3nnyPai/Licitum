@@ -55,6 +55,7 @@ jobs:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
           REGISTROS_URL: ${{ secrets.REGISTROS_URL }}
           REGISTROS_CLAVE: ${{ secrets.REGISTROS_CLAVE }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: python mvp/run.py ${{ inputs.dias && format('--dias {0}', inputs.dias) || '' }}
 
       - name: Guardar la base de datos y el modelo para la próxima ejecución
