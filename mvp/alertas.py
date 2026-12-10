@@ -75,8 +75,11 @@ def armar_correo(perfil, oportunidades, cfg, form_feedback=None):
         </div>""")
     nombre = html.escape(perfil["nombre"])
     bienvenida = (f'<p style="background:#DDF2E9;color:#0E7A55;border-radius:8px;padding:10px 12px;font-size:14px;margin:12px 0 0">'
-                  f'<b>Primera revisión lista.</b> Ya analizamos el SECOP para {nombre}. Desde mañana lo revisaremos cada día a las 6:00 a. m. y te escribiremos cuando aparezcan procesos que se parezcan a lo que vendes.</p>') if perfil.get("bienvenida") else ""
-    intro = (f"Hola, revisamos los procesos publicados en el SECOP y estos son los que más se parecen a lo que vende <b>{nombre}</b>:"
+                  f'<b>Primera revisión lista.</b> Ya analizamos el SECOP para {nombre}. Desde mañana lo revisaremos cada día a las 6:00 a. m. y te escribiremos cuando aparezcan procesos muy afines a lo que vendes.</p>') if perfil.get("bienvenida") else ""
+    intro = (f"Todavía no hay procesos con afinidad alta (60 o más) para <b>{nombre}</b>, pero estos son los más cercanos a tu perfil. "
+             f"Para afinar los resultados, agrega en tu panel (<i>Mi empresa</i>) las palabras con que las entidades llaman a lo que vendes:"
+             if perfil.get("cercanas") and n else
+             f"Hola, revisamos los procesos publicados en el SECOP y estos son los que más se parecen a lo que vende <b>{nombre}</b>:"
              if n else f"Hoy no encontramos procesos abiertos con suficiente afinidad para <b>{nombre}</b>. Te avisaremos apenas aparezcan.")
     pie = (f'Recibes este correo porque registraste tu empresa en Licitum. <a href="{html.escape(perfil["baja_url"])}" style="color:#5B6878">Darme de baja</a>.'
            if perfil.get("baja_url") else "Recibes este correo porque participaste en el piloto. Si no quieres recibir más alertas, responde este correo con la palabra «SALIR».")

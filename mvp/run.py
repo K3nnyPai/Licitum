@@ -147,6 +147,14 @@ def main():
         por_alertar[perf["id"]] = [o for o in lista if o["afinidad"] >= umbral and not ya.get((perf["id"], o["id"]))]
         print(f"   {perf['id']}: {sum(1 for o in lista if o['afinidad'] >= umbral)} sobre el umbral, "
               f"{len(por_alertar[perf['id']])} nuevas para alertar")
+    # Primer correo de una empresa nueva: si aún no hay procesos muy afines, se le envían los más cercanos
+    # (los mismos que ya ve en su panel), para que el primer correo nunca llegue vacío.
+    for perf in registrados:
+        if perf.get("bienvenida") and not por_alertar.get(perf["id"]):
+            cercanas = res[perf["id"]][:5]
+            if cercanas:
+                por_alertar[perf["id"]] = cercanas
+                perf["cercanas"] = True
     db.commit()
 
     # 4. Alertas
