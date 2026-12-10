@@ -1,17 +1,27 @@
 {
- "actualizado": "2026-12-08T22:09:22",
+ "actualizado": "2026-12-10T01:12:32",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
-  "procesos_en_base": 30096,
-  "vigentes": 25133,
-  "descargados_ultima": 0,
-  "nuevos_ultima": 0,
+  "procesos_en_base": 30214,
+  "vigentes": 24990,
+  "descargados_ultima": 118,
+  "nuevos_ultima": 118,
   "alertas_enviadas_total": 0,
   "modo_prueba_correo": true
  },
  "corridas": [
+  {
+   "fecha": "2026-12-10T01:12:32",
+   "descargados": 118,
+   "nuevos": 118,
+   "vigentes": 24990,
+   "coincidencias": 431,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 20.7
+  },
   {
    "fecha": "2026-12-08T22:09:22",
    "descargados": 0,
@@ -82,21 +92,6 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11309311",
      "mipyme": 0,
      "afinidad": 54,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11423784",
-     "nombre": "STC72- ADQUISICIÓN DE ELEMENTOS; MATERIALES E INSUMOS PARA EL APOYO; DESARROLLO Y FORTALECIMIENTO DE PROYECTOS PRODUCTIVOS DE EMPRENDIMIENTO; LAS ESCUELAS DE FORMACIÓN ARTÍSTICA Y CULTURAL Y LAS ACTIV",
-     "entidad": "ALCALDIA MUNICIPIO DE RICAURTE",
-     "departamento": "Cundinamarca",
-     "ciudad": "Ricaurte",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 261167293.0,
-     "fecha_publicacion": "2026-11-24T20:12:31",
-     "fecha_cierre": "2026-12-09T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11276530",
-     "mipyme": 0,
-     "afinidad": 50,
      "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
     },
     {
@@ -205,36 +200,6 @@
      "porque": "Coincide con «trabajo»; está en tu zona y está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11447709",
-     "nombre": "PRESTACIÓN DEL SERVICIO DE TRANSPORTE ESPECIAL TERRESTRE PARA FUNCIONARIOS QUE LABORAN EN LAS DIFERENTES DEPENDENCIAS; ALUMNOS DE LA ESCUELA DE SUBOFICIALES; Y PERSONAL TRANSEÚNTE Y/O ORGÁNICO FAC (Ma",
-     "entidad": "ESCUELA DE SUBOFICIALES  FAC CT ANDRES M DIAZ",
-     "departamento": "Cundinamarca",
-     "ciudad": "No Definido",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 208500000.0,
-     "fecha_publicacion": "2026-11-30T06:26:30",
-     "fecha_cierre": "2026-12-09T18:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11300204",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11432030",
-     "nombre": "PRESTACIÓN DEL SERVICIO DE TRANSPORTE ESPECIAL TERRESTRE PARA FUNCIONARIOS QUE LABORAN EN LAS DIFERENTES DEPENDENCIAS; ALUMNOS DE LA ESCUELA DE SUBOFICIALES; Y PERSONAL TRANSEÚNTE Y/O ORGÁNICO FAC (Ma",
-     "entidad": "ESCUELA DE SUBOFICIALES  FAC CT ANDRES M DIAZ",
-     "departamento": "Cundinamarca",
-     "ciudad": "No Definido",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 208500000.0,
-     "fecha_publicacion": "2026-11-26T18:30:30",
-     "fecha_cierre": "2026-12-09T18:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288559",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11425708",
      "nombre": "SUMINISTRAR A TRAVÉS DE BONOS REDIMIBLES; DOTACIÓN LEGAL (CALZADO Y VESTIDO DE LABOR) PARA LOS SERVIDORES PÚBLICOS DE UNISALUD SEDE BOGOTÁ.",
      "entidad": "UNIVERSIDAD NACIONAL DE COLOMBIA",
@@ -248,36 +213,6 @@
      "mipyme": 0,
      "afinidad": 44,
      "porque": "Coincide con «dotación», «calzado de labor»; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11458512",
-     "nombre": "CONTRATAR EL SERVICIO PARA LA TOMA FÍSICA; VERIFICACIÓN; CLASIFICACIÓN; Y ACTUALIZACIÓN DE LA INFORMACIÓN DE BIENES MUEBLES E INMUEBLES DE PROPIEDAD Y/O A CARGO DEL FONDO DE DESARROLO LOCAL RAFAEL URI",
-     "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 62753000.0,
-     "fecha_publicacion": "2026-12-01T16:05:23",
-     "fecha_cierre": "2026-12-09T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310169",
-     "mipyme": 0,
-     "afinidad": 42,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11443204",
-     "nombre": "CONTRATAR EL SERVICIO PARA LA TOMA FÍSICA; VERIFICACIÓN; CLASIFICACIÓN; Y ACTUALIZACIÓN DE LA INFORMACIÓN DE BIENES MUEBLES E INMUEBLES DE PROPIEDAD Y/O A CARGO DEL FONDO DE DESARROLO LOCAL RAFAEL URI",
-     "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 62753000.0,
-     "fecha_publicacion": "2026-11-27T19:07:27",
-     "fecha_cierre": "2026-12-09T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295277",
-     "mipyme": 0,
-     "afinidad": 42,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu zona y está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11431650",
@@ -756,6 +691,21 @@
      "porque": "Coincide con «institucionales»; está en tu zona y está en tu rango de valor."
     },
     {
+     "id": "CO1.REQ.11490607",
+     "nombre": "Servicio de organización; logística; producción y suministro de elementos para el desarrollo de las ceremonias de clausura y proclamación de bachilleres 2026 de la Institución Educativa Hernán Villa B",
+     "entidad": "NSTITUCION EDUCATIVA HERNAN VILLA BAENA",
+     "departamento": "Antioquia",
+     "ciudad": "Bello",
+     "modalidad": "Contratación régimen especial",
+     "valor": 28800000.0,
+     "fecha_publicacion": "2026-12-08T07:23:29",
+     "fecha_cierre": null,
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11342907",
+     "mipyme": 0,
+     "afinidad": 64,
+     "porque": "Coincide con «institucionales»; está en tu zona y está en tu rango de valor."
+    },
+    {
      "id": "CO1.REQ.11460853",
      "nombre": "Mundial 86 Uniformes y Deportes S.A.S",
      "entidad": "INSTITUCION EDUCATIVA LICEO CONCEJO MUNICIPAL",
@@ -874,21 +824,6 @@
      "mipyme": 0,
      "afinidad": 58,
      "porque": "Coincide con «institucionales»; está en tu zona y está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11412583",
-     "nombre": "Actividades pedagógicas; culturales y cientificas",
-     "entidad": "INSTITUCION EDUCATIVA LA INDEPENDENCIA",
-     "departamento": "Antioquia",
-     "ciudad": "Medellín",
-     "modalidad": "Contratación régimen especial",
-     "valor": 1432000.0,
-     "fecha_publicacion": "2026-11-23T11:54:28",
-     "fecha_cierre": null,
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11265659",
-     "mipyme": 0,
-     "afinidad": 58,
-     "porque": "Coincide con «institucionales»; está en tu zona y está en tu rango de valor."
     }
    ]
   },
@@ -914,21 +849,6 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11269505",
      "mipyme": 0,
      "afinidad": 93,
-     "porque": "Coincide con «software», «sistema de información», «licencias»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11422146",
-     "nombre": "COMPRAVENTA DE EQUIPOS INFORMÁTICOS Y LICENCIAMIENTOS DE SOFTWARE",
-     "entidad": "GOBERNACION DEL AMAZONAS",
-     "departamento": "Amazonas",
-     "ciudad": "Leticia",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 122177000.0,
-     "fecha_publicacion": "2026-11-24T16:37:28",
-     "fecha_cierre": "2026-12-09T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11275020",
-     "mipyme": 0,
-     "afinidad": 89,
      "porque": "Coincide con «software», «sistema de información», «licencias»; está en tu rango de valor."
     },
     {
@@ -1350,6 +1270,21 @@
      "mipyme": 0,
      "afinidad": 78,
      "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11448268",
+     "nombre": "UNIVERSO ONLINE S.A.S",
+     "entidad": "CAUCA FUTURA S.A.",
+     "departamento": "Cauca",
+     "ciudad": "Popayán",
+     "modalidad": "Contratación régimen especial",
+     "valor": 19000000.0,
+     "fecha_publicacion": "2026-11-30T12:21:33",
+     "fecha_cierre": null,
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11301297",
+     "mipyme": 0,
+     "afinidad": 77,
+     "porque": "Coincide con «software», «soporte», «informacion»; está en tu rango de valor."
     }
    ]
   },
@@ -1974,21 +1909,6 @@
      "porque": "Coincide con «ambiental», «materiales»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11414261",
-     "nombre": "MANTENIMIENTO INTEGRAL PREVENTIVO Y CORRECTIVO CON SUMINISTRO DE REPUESTOS DE LA INFRAESTRUCTURA Y SISTEMAS DE LOS INMUEBLES DEL FDLM - MONTO AGOTABLE",
-     "entidad": "ALCALDIA LOCAL DE MARTIRES",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 470781999.0,
-     "fecha_publicacion": "2026-11-24T20:56:14",
-     "fecha_cierre": "2026-12-09T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11276563",
-     "mipyme": 0,
-     "afinidad": 76,
-     "porque": "El objeto del proceso tiene un significado parecido a lo que vende tu empresa; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11441030",
      "nombre": "Suministro de materiales; herramientas; accesorios; insumos y prestación de servicios propios de la rama de ferretería; requeridos por la Institución Educativa para la ejecución de actividades de mant",
      "entidad": "INSTITUTO JOSE ANTONIO GALAN",
@@ -2272,6 +2192,21 @@
      "mipyme": 0,
      "afinidad": 70,
      "porque": "Coincide con «sostenible»; está en tu rango de valor."
+    },
+    {
+     "id": "CO1.REQ.11417712",
+     "nombre": "MANTENIMIENTO PLANTA FISICA",
+     "entidad": "INSTITUCION EDUCATIVA MARIA MANCILLA SANCHEZ",
+     "departamento": "Atlántico",
+     "ciudad": "Puerto Colombia",
+     "modalidad": "Contratación régimen especial",
+     "valor": 31164549.0,
+     "fecha_publicacion": "2026-11-24T06:30:36",
+     "fecha_cierre": null,
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11270708",
+     "mipyme": 0,
+     "afinidad": 70,
+     "porque": "Coincide con «residuos»; está en tu rango de valor."
     }
    ]
   }
