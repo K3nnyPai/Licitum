@@ -34,6 +34,12 @@ def main():
     cfg = json.load(open(os.path.join(AQUI, "config.json"), encoding="utf-8"))
     perfiles = json.load(open(os.path.join(AQUI, "perfiles.json"), encoding="utf-8"))["perfiles"]
     correos = json.loads(os.environ.get("PERFILES_CORREOS") or "{}")
+    # Modo de prueba de envío: si PERFILES_CORREOS trae la llave "prueba", todos los correos van a esa
+    # dirección y las oportunidades NO se marcan como enviadas (las empresas las recibirán después).
+    correo_prueba = correos.pop("prueba", None)
+    if correo_prueba:
+        print(f"   modo prueba de envío: todos los correos irán a {correo_prueba}")
+        correos = {p["id"]: correo_prueba for p in perfiles}
     token = os.environ.get("SOCRATA_APP_TOKEN") or None
 
     db = etl.conectar(args.db)
@@ -48,7 +54,14 @@ def main():
         mapa = {k: next((c for c in ops if c in cols), None) for k, ops in etl.CAMPOS.items()}
     else:
         mapa = etl.detectar_columnas(cfg["dataset_secop2"], token)
-        filas = etl.descargar(cfg["dataset_secop2"], mapa, dias, cfg["excluir_contratacion_directa"], token)
+        desde = None
+        if hay_datos and not args.dias:
+            ultima = db.execute("SELECT MAX(fecha) FROM corridas WHERE descargados > 0").fetchone()[0]
+            if ultima:  # todo lo actualizado desde un día antes de la última descarga exitosa
+                desde = (dt.datetime.fromisoformat(ultima) - dt.timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%S")
+                print(f"   descarga incremental: registros actualizados desde {desde} (UTC)")
+        filas = etl.descargar(cfg["dataset_secop2"], mapa, dias, cfg["excluir_contratacion_directa"], token,
+                              actualizados_desde=desde)
     if not mapa.get("id") or not (mapa.get("nombre") or mapa.get("descripcion")):
         raise SystemExit("No se encontraron las columnas mínimas (id y nombre/descripción). Revisa el registro de columnas.")
 
@@ -92,10 +105,10 @@ def main():
     enviados, prueba = alertas.enviar(perfiles, por_alertar, cfg, os.path.join(args.salida, "correos"), correos,
                                       os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD"),
                                       os.environ.get("FORM_FEEDBACK") or None)
-    for pid, ids in enviados:
+    for pid, ids in ([] if correo_prueba else enviados):
         db.executemany("UPDATE coincidencias SET enviado = 1 WHERE perfil_id = ? AND proceso_id = ?", [(pid, i) for i in ids])
     db.commit()
-    n_alertas = sum(len(ids) for _, ids in enviados)
+    n_alertas = 0 if correo_prueba else sum(len(ids) for _, ids in enviados)
 
     # 5. Registro de la corrida y datos del panel
     seg = round(time.time() - t0, 1)

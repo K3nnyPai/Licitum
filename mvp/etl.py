@@ -91,18 +91,26 @@ def detectar_columnas(dataset, token=None):
     return mapa
 
 
-def descargar(dataset, mapa, dias, excluir_directa=True, token=None, pagina=10000, tope=60000):
-    """Descarga los procesos publicados en los últimos `dias` días."""
+def descargar(dataset, mapa, dias, excluir_directa=True, token=None, pagina=10000, tope=80000, actualizados_desde=None):
+    """Descarga los procesos publicados en los últimos `dias` días.
+
+    Si se indica `actualizados_desde`, descarga en cambio todos los registros que el SECOP
+    actualizó desde esa fecha (campo de sistema :updated_at). Así no se pierden procesos
+    que datos.gov.co publica con algunos días de retraso.
+    """
     desde = (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=dias)).strftime("%Y-%m-%dT00:00:00")
     fpub, fmod = mapa.get("fecha_pub"), mapa.get("modalidad")
-    filtros = []
-    if fpub:
-        filtros.append(f"{fpub} >= '{desde}'")
-    if excluir_directa and fmod:
-        filtros.append(f"NOT (upper({fmod}) like '%DIRECTA%')")
-    intentos_where = [" AND ".join(filtros)] if filtros else [""]
-    if len(filtros) == 2:
-        intentos_where.append(filtros[0])  # si falla el filtro de modalidad, se filtra después
+    filtro_mod = f"NOT (upper({fmod}) like '%DIRECTA%')" if excluir_directa and fmod else None
+    intentos_where = []
+    if actualizados_desde:
+        # Se limita a lo publicado en las últimas 3 semanas por si el portal recarga todo el conjunto de datos.
+        reciente = (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=21)).strftime("%Y-%m-%dT00:00:00")
+        partes = [f":updated_at >= '{actualizados_desde}'", f"{fpub} >= '{reciente}'" if fpub else None, filtro_mod]
+        intentos_where.append(" AND ".join(x for x in partes if x))
+    f_pub = f"{fpub} >= '{desde}'" if fpub else None
+    intentos_where.append(" AND ".join(x for x in [f_pub, filtro_mod] if x))
+    if f_pub and filtro_mod:
+        intentos_where.append(f_pub)  # si falla el filtro de modalidad, se filtra después
     url = BASE.format(ds=dataset)
     for where in intentos_where:
         try:
@@ -111,14 +119,14 @@ def descargar(dataset, mapa, dias, excluir_directa=True, token=None, pagina=1000
                 params = {"$limit": pagina, "$offset": offset}
                 if where:
                     params["$where"] = where
-                if fpub:
-                    params["$order"] = f"{fpub} DESC"
+                params["$order"] = ":id"
                 lote = _get(url, params, token)
                 filas.extend(lote)
                 print(f"  descargadas {len(filas)} filas…")
                 if len(lote) < pagina:
                     break
                 offset += pagina
+            print(f"  consulta usada: {where or '(sin filtro)'}")
             return filas
         except ValueError as e:
             print("  aviso:", e, "→ se intenta una consulta más simple")
@@ -162,9 +170,11 @@ def limpiar(filas, mapa, excluir_directa=True):
             continue
         vistos.add(pid)
         texto = nombre if normalizar(desc) in normalizar(nombre) else f"{nombre}. {desc}"
+        if len(nombre) < 30 and desc and normalizar(desc) not in normalizar(nombre):
+            nombre = f"{nombre} – {desc}" if nombre else desc
         unspsc = str(_valor(f, "unspsc", mapa) or "")
         salida.append({
-            "id": str(pid), "referencia": _valor(f, "referencia", mapa), "nombre": nombre or desc[:160],
+            "id": str(pid), "referencia": _valor(f, "referencia", mapa), "nombre": nombre[:300],
             "descripcion": desc, "entidad": _valor(f, "entidad", mapa),
             "departamento": _valor(f, "departamento", mapa), "ciudad": _valor(f, "ciudad", mapa),
             "modalidad": modalidad, "valor": _num(_valor(f, "valor", mapa)),
