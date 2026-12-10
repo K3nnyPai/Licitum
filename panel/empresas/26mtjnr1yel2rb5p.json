@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T05:18:03",
+ "actualizado": "2026-12-10T05:59:01",
  "umbral_alerta": 60,
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
