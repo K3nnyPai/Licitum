@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T04:00:00",
+ "actualizado": "2026-12-12T03:53:22",
  "umbral_alerta": 60,
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
@@ -17,36 +17,6 @@
   ],
   "oportunidades": [
    {
-    "id": "CO1.REQ.11463434",
-    "nombre": "RS-05 Prestación del servicio de mantenimiento integral; preventivo y correctivo a los vehículos de la AGR (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
-    "entidad": "AUDITORIA GENERAL DE LA REPUBLICA",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "No Definido",
-    "modalidad": "Selección Abreviada de Menor Cuantía",
-    "valor": 75924572.0,
-    "fecha_publicacion": "2026-12-02T12:03:59",
-    "fecha_cierre": "2026-12-11T10:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11315731",
-    "mipyme": 0,
-    "afinidad": 76,
-    "porque": "Coincide con «mantenimiento», «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11431848",
-    "nombre": "RENOVACIÓN DE LICENCIAS Y SOPORTE DEL SOFTWARE CITRIX PARA LA DIRECCIÓN GENERAL MARÍTIMA; DE ACUERDO CON LAS ESPECIFICACIONES TÉCNICAS ESTABLECIDAS",
-    "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "No Definido",
-    "modalidad": "Mínima cuantía",
-    "valor": 40849540.0,
-    "fecha_publicacion": "2026-12-02T17:35:44",
-    "fecha_cierre": "2026-12-11T09:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11318163",
-    "mipyme": 0,
-    "afinidad": 56,
-    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
-   {
     "id": "CO1.REQ.11460512",
     "nombre": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ABOGADO PARA EL ÁREA DE ACUERDOS INTERINSTITUCIONALES Y ASUNTOS CONTRACTUALES DE LA SECRETARÍA GENERAL DE LA POLICÍA NACIONAL; ORIENTADA A BRINDAR ACOMPAÑAMI",
     "entidad": "DILOF",
@@ -60,36 +30,6 @@
     "mipyme": 0,
     "afinidad": 54,
     "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11423963",
-    "nombre": "Proactivanet 2026 - FCM – RENOVACIÓN DEL SERVICIO DE MANTENIMIENTO, SOPORTE, SUSCRIPCIÓN Y MEJORAS EN LOS MÓDULOS DE LA MESA DE SERVICIOS PROACTIVANET ENFOCADO EN LAS BUENAS PRÁCTICAS DE ITIL 4 PARA LA FEDERACIÓN COLOMBIANA DE MUNICIPIOS EN CUMPLIMIENTO DE LA FUNCIÓN PÚBLICA ASIGNADA - SIMIT.",
-    "entidad": "FEDERACION COLOMBIANA DE MUNICIPIOS",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Selección abreviada subasta inversa",
-    "valor": 136240000.0,
-    "fecha_publicacion": "2026-11-24T20:21:17",
-    "fecha_cierre": "2026-12-11T09:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11276632",
-    "mipyme": 0,
-    "afinidad": 49,
-    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11440581",
-    "nombre": "Prestar el servicio de mantenimiento preventivo y correctivo incluyendo mano de obra y repuestos para el parque automotor del Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA.",
-    "entidad": "INSTITUTO NACIONAL DE VIGILANCIA DE MEDICAMENTOS Y ALIMENTOS //",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Solicitud de información a los Proveedores",
-    "valor": 0.0,
-    "fecha_publicacion": "2026-11-27T14:11:53",
-    "fecha_cierre": "2026-12-11T23:59:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11292649",
-    "mipyme": 0,
-    "afinidad": 48,
-    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
    },
    {
     "id": "CO1.REQ.11464521",
@@ -107,21 +47,6 @@
     "porque": "Coincide con «aseo»; está en tu zona y está en tu rango de valor."
    },
    {
-    "id": "CO1.REQ.11464180",
-    "nombre": "Adquirir soporte y mantenimiento para la Licencia TOAD para la administración de bases de datos de la secretaria Distrital de la Mujer.",
-    "entidad": "SECRETARIA DISTRITAL DE LA MUJER",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Mínima cuantía",
-    "valor": 12167946.0,
-    "fecha_publicacion": "2026-12-02T19:19:49",
-    "fecha_cierre": "2026-12-11T10:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11318893",
-    "mipyme": 0,
-    "afinidad": 46,
-    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
-   },
-   {
     "id": "CO1.REQ.11434119",
     "nombre": "A_02_SERVICIOS_MANTENIMIENTO_2026 3000502726 Prestación de servicios de mantenimiento para los equipos del taller de ediciones del DANE; con el propósito de asegurar su disponibilidad operativa; optim",
     "entidad": "DEPARTAMENTO ADMINISTRATIVO NACIONAL DE ESTADISTICA (DANE)",
@@ -135,21 +60,6 @@
     "mipyme": 0,
     "afinidad": 45,
     "porque": "Coincide con «mantenimiento», «relacionado»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11461604",
-    "nombre": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DEL SISTEMA DE AIRE ACONDICIONADO",
-    "entidad": "TRANSMILENIO S.A.",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Mínima cuantía",
-    "valor": 23696933.0,
-    "fecha_publicacion": "2026-12-02T17:50:10",
-    "fecha_cierre": "2026-12-11T09:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11318185",
-    "mipyme": 0,
-    "afinidad": 44,
-    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
    },
    {
     "id": "CO1.REQ.11470552",
@@ -167,21 +77,6 @@
     "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
    },
    {
-    "id": "CO1.REQ.11474811",
-    "nombre": "Renovación de la garantía de fábrica y soporte técnico (mantenimiento preventivo y correctivo) de los equipos Switches para la sede Chapinero del Ministerio de Justicia y del Derecho (Presentación de",
-    "entidad": "MINISTERIO DE JUSTICIA Y DEL DERECHO..",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "No Definido",
-    "modalidad": "Selección abreviada subasta inversa",
-    "valor": 167970398.0,
-    "fecha_publicacion": "2026-12-04T11:55:52",
-    "fecha_cierre": "2026-12-11T12:00:00",
-    "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-    "mipyme": 0,
-    "afinidad": 43,
-    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
-   },
-   {
     "id": "CO1.REQ.11346696",
     "nombre": "Prestar el servicio de mantenimiento preventivo y correctivo incluido repuestos; para el aire acondicionado instalado en el Centro de Cómputo de la Sede Central de la Secretaría Distrital de la Mujer",
     "entidad": "SECRETARIA DISTRITAL DE LA MUJER",
@@ -197,33 +92,18 @@
     "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
    },
    {
-    "id": "CO1.REQ.11472284",
-    "nombre": "MANTENIMIENTO Y RECARGA DE EXTINTORES",
-    "entidad": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+    "id": "CO1.REQ.11492146",
+    "nombre": "Cotización Mantenimiento Plantas",
+    "entidad": "FONDO FINANCIERO DISTRITAL DE SALUD..",
     "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Mínima cuantía",
-    "valor": 2465468.0,
-    "fecha_publicacion": "2026-12-03T19:31:42",
-    "fecha_cierre": "2026-12-11T14:00:00",
+    "ciudad": "No Definido",
+    "modalidad": "Solicitud de información a los Proveedores",
+    "valor": 0.0,
+    "fecha_publicacion": "2026-12-09T10:46:19",
+    "fecha_cierre": "2026-12-18T12:00:00",
     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
     "mipyme": 0,
     "afinidad": 42,
-    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11453153",
-    "nombre": "REALIZAR LA INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; LEGAL; FINANCIERA; SOCIAL; AMBIENTAL; SISO Y CONTABLE PARA EL CONTRATO DE OBRA PÚBLICA QUE RESULTE DE LA LICITACIÓN FDLSUBA-LP-010-2026 (166765) CUYO",
-    "entidad": "ALCALDÍA LOCAL DE SUBA",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Concurso de méritos abierto",
-    "valor": 120000000.0,
-    "fecha_publicacion": "2026-11-30T22:44:17",
-    "fecha_cierre": "2026-12-11T10:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11305629",
-    "mipyme": 0,
-    "afinidad": 41,
     "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
    }
   ]
