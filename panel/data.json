@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-12T03:53:22",
+ "actualizado": "2026-12-13T02:30:00",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
-  "procesos_en_base": 50247,
-  "vigentes": 1060,
-  "descargados_ultima": 42887,
-  "nuevos_ultima": 1636,
+  "procesos_en_base": 50289,
+  "vigentes": 1051,
+  "descargados_ultima": 42161,
+  "nuevos_ultima": 42,
   "alertas_enviadas_total": 43,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-13T02:30:00",
+   "descargados": 42161,
+   "nuevos": 42,
+   "vigentes": 1051,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 37.9
+  },
   {
    "fecha": "2026-12-12T03:53:22",
    "descargados": 42887,
@@ -799,6 +809,21 @@
      "porque": "Coincide con «residuos», «aprovechamiento»; está en tu rango de valor."
     },
     {
+     "id": "CO1.REQ.11443242",
+     "nombre": "CONSTRUCCIÓN DE UN CENTRO DE ACOPIO DE RESIDUOS APROVECHABLES EN EL SECTOR EL INVERNADERO DEL MUNICIPIO DE SAN ANTONIO DEL TEQUENDAMA; CUNDINAMARCA",
+     "entidad": "MUNICIPIO DE SAN ANTONIO DEL TEQUENDAMA",
+     "departamento": "Cundinamarca",
+     "ciudad": "San Antonio Del Tequendama",
+     "modalidad": "Selección Abreviada de Menor Cuantía",
+     "valor": 62000000.0,
+     "fecha_publicacion": "2026-11-27T22:05:12",
+     "fecha_cierre": "2026-12-14T09:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295949",
+     "mipyme": 0,
+     "afinidad": 57,
+     "porque": "Coincide con «residuos», «aprovechamiento»; está en tu rango de valor."
+    },
+    {
      "id": "CO1.REQ.11442927",
      "nombre": "CONSTRUCCION DEL CERRAMIENTO PERIMETRAL Y OBRAS Y ACTIVIDADES COMPLEMENTARIAS DEL PREDIO DESTINADO A LA CULTURA DEL ÁRBOL Y AL AULA AMBIENTAL FORESTAL TIPO 1 EN EL MARCO DEL PROYECTO  FORTALECIMIENTO",
      "entidad": "ALCALDIA MUNICIPAL DE PUERTO SALGAR",
@@ -1111,21 +1136,6 @@
      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
      "mipyme": 0,
      "afinidad": 41,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11455751",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA Y AMBIENTAL AL PROYECTO CONSTRUCCIÓN DE VIVIENDA DE INTERÉS SOCIAL EN LA MODALIDAD DE SITIO PROPIO URBANO DEL MUNICIPIO DE ARAUCA; DEPARTAME",
-     "entidad": "ALCALDIA MUNICIPIO DE ARAUCA",
-     "departamento": "Arauca",
-     "ciudad": "Arauca",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 90193500.0,
-     "fecha_publicacion": "2026-12-01T20:09:59",
-     "fecha_cierre": "2026-12-14T18:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312902",
-     "mipyme": 0,
-     "afinidad": 40,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     }
    ]
