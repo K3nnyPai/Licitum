@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T02:16:57",
+ "actualizado": "2026-12-15T08:10:36",
  "umbral_alerta": 60,
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
@@ -75,21 +75,6 @@
     "mipyme": 0,
     "afinidad": 44,
     "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11346696",
-    "nombre": "Prestar el servicio de mantenimiento preventivo y correctivo incluido repuestos; para el aire acondicionado instalado en el Centro de Cómputo de la Sede Central de la Secretaría Distrital de la Mujer",
-    "entidad": "SECRETARIA DISTRITAL DE LA MUJER",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Mínima cuantía",
-    "valor": 20330000.0,
-    "fecha_publicacion": "2026-12-04T11:15:44",
-    "fecha_cierre": "2026-12-14T10:00:00",
-    "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-    "mipyme": 0,
-    "afinidad": 43,
-    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
    },
    {
     "id": "CO1.REQ.11492146",
