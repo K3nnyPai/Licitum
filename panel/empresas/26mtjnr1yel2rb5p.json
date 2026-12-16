@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:10:36",
+ "actualizado": "2026-12-16T04:54:43",
  "umbral_alerta": 60,
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
@@ -60,21 +60,6 @@
     "mipyme": 0,
     "afinidad": 45,
     "porque": "Coincide con «mantenimiento», «relacionado»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11470552",
-    "nombre": "VIGILANCIA Y SEGURIDAD PRIVADA DIRECCION GENERAL DE SANIDAD MILITAR",
-    "entidad": "DIRECCIÓN GENERAL DE SANIDAD MILITAR+",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "No Definido",
-    "modalidad": "Mínima cuantía",
-    "valor": 158042780.0,
-    "fecha_publicacion": "2026-12-04T13:24:38",
-    "fecha_cierre": "2026-12-15T14:00:00",
-    "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-    "mipyme": 0,
-    "afinidad": 44,
-    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
    },
    {
     "id": "CO1.REQ.11492146",
