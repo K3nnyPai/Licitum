@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-16T04:54:43",
+ "actualizado": "2026-12-16T20:07:04",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 50289,
-  "vigentes": 557,
+  "vigentes": 392,
   "descargados_ultima": 33497,
   "nuevos_ultima": 0,
-  "alertas_enviadas_total": 43,
+  "alertas_enviadas_total": 44,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-16T20:07:04",
+   "descargados": 33497,
+   "nuevos": 0,
+   "vigentes": 392,
+   "coincidencias": 1,
+   "alertas": 1,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 34.1
+  },
   {
    "fecha": "2026-12-16T04:54:43",
    "descargados": 33497,
@@ -256,21 +266,6 @@
    ],
    "oportunidades": [
     {
-     "id": "CO1.REQ.11454091",
-     "nombre": "SG-TH-6 COMPRA DE VESTUARIO Y CALZADO DE LABOR CORRESPONDIENTE A LA VIGENCIA 2026 CON DESTINO A LOS SERVIDORES PÚBLICOS (EMPLEADOS PÚBLICOS Y TRABAJADORES OFICIALES) DE LA PLANTA DE PERSONAL DEL MUNIC",
-     "entidad": "ALCALDIA MUNICIPIO DE RICAURTE",
-     "departamento": "Cundinamarca",
-     "ciudad": "Ricaurte",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 160000000.0,
-     "fecha_publicacion": "2026-12-01T15:36:19",
-     "fecha_cierre": "2026-12-16T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310358",
-     "mipyme": 0,
-     "afinidad": 62,
-     "porque": "Coincide con «vestuario», «calzado de labor», «trabajo»; está en tu zona y está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11462325",
      "nombre": "015-CUL CONTRATAR; A MONTO AGOTABLE; EL SUMINISTRO DE INSTRUMENTOS MUSICALES; EQUIPOS TECNOLÓGICOS; ELEMENTOS PEDAGÓGICOS; ARTÍSTICOS; DE SONIDO; ILUMINACIÓN; VESTUARIO Y DEMÁS BIENES DE CARACTERÍSTIC",
      "entidad": "ALCALDIA LOCAL DE FONTIBON",
@@ -307,21 +302,6 @@
    ],
    "oportunidades": [
     {
-     "id": "CO1.REQ.11485974",
-     "nombre": "ADQUISICIÓN DE LICENCIAMIENTO DE SOFTWARE AUTODESK PARA LA  EMPRESA FÉRREA REGIONAL S.A.S.",
-     "entidad": "EFR SAS",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Mínima cuantía",
-     "valor": 43518500.0,
-     "fecha_publicacion": "2026-12-09T15:00:39",
-     "fecha_cierre": "2026-12-16T09:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 86,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11446321",
      "nombre": "ADQUISICION DE MENAJE; EQUIPOS DE COCINA; EQUIPOS DE CÓMPUTO; LICENCIAS DE SOFTWARE Y ESCÁNERES PARA LA DOTACIÓN DE INSTITUCIONES EDUCATIVAS OFICIALES Y LA RENOVACIÓN DE LA INFRAESTRUCTURA TECNOLÓGICA",
      "entidad": "MUNICIPIO DE FUNZA - ALCALDÍA DE FUNZA",
@@ -335,51 +315,6 @@
      "mipyme": 0,
      "afinidad": 69,
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11468831",
-     "nombre": "ADQUISICION DE MUEBLES DE OFICINA Y HERRAMIENTAS TECNOLÓGICAS CON SU RESPECTIVA INSTALACION DE SOFTWARE Y LICENCIAS CON DESTINO A LAS DIFERENTES DEPENDENCIAS DE LA ALCALDÍA MUNICIPAL DE SAN AGUSTÍN HU",
-     "entidad": "MUNICIPIO DE SAN AGUSTIN",
-     "departamento": "Huila",
-     "ciudad": "San Agustín",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 100900000.0,
-     "fecha_publicacion": "2026-12-03T10:58:30",
-     "fecha_cierre": "2026-12-16T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11321589",
-     "mipyme": 0,
-     "afinidad": 57,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11458027",
-     "nombre": "CONTRATO DE COMPRAVENTA  PARA EL FORTALECIMIENTO DEL PROGRAMA DE SEGURIDAD Y CONVIVENCIA CIUDADANA Y DE LA INFRAESTRUCTURA TECNOLÓGICA DEL COMANDO DE POLICÍA PUTUMAYO; MEDIANTE LA ADQUISICIÓN DE EQUIP",
-     "entidad": "GOBERNACIÓN DEPARTAMENTO DEL PUTUMAYO",
-     "departamento": "Putumayo",
-     "ciudad": "Mocoa",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 351587333.0,
-     "fecha_publicacion": "2026-12-01T19:46:29",
-     "fecha_cierre": "2026-12-16T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312586",
-     "mipyme": 0,
-     "afinidad": 49,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11435874",
-     "nombre": "LICENCIAS – CONTRATAR LA ADQUISICIÓN DE LICENCIAS DE ANTIVIRUS CORPORATIVO, ADOBE CREATIVE CLOUD LICENSE, AUTOCAD, OFFICE 365 EMPRESA EN VIRTUD DEL CONTRATO INTERADMINISTRATIVO DE COMODATO NO. 2628 DE 17 DE MAYO DE 2024, SUSCRITO ENTRE EL MINISTERIO DE LAS CULTURAS, LAS ARTES Y LOS SABERES Y LA ESCU",
-     "entidad": "ESCUELA TALLER CARTAGENA DE INDIAS",
-     "departamento": "No Definido",
-     "ciudad": "No Definido",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 58115000.0,
-     "fecha_publicacion": "2026-12-03T10:09:24",
-     "fecha_cierre": "2026-12-16T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11321488",
-     "mipyme": 0,
-     "afinidad": 45,
-     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11435318",
@@ -410,36 +345,6 @@
      "mipyme": 0,
      "afinidad": 44,
      "porque": "Coincide con «licencias», «licenciamiento», «soporte»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11435322",
-     "nombre": "CONSULTORÍA PARA IMPLEMENTAR MEJORAS TÉCNICAS; FUNCIONALES; DESARROLLO DE MANUALES TÉCNICO-FUNCIONALES Y SOPORTE SOBRE EL MODELO DE INGRESOS DIMAR Y DEMÁS APLICACIONES EXTERNAS PARTICIPES DEL PROCESO",
-     "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 352286895.0,
-     "fecha_publicacion": "2026-11-27T19:13:49",
-     "fecha_cierre": "2026-12-16T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295556",
-     "mipyme": 0,
-     "afinidad": 42,
-     "porque": "Coincide con «aplicación», «soporte»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11399712",
-     "nombre": "Estudio y Diseños Técnicos a nivel de detalle y licenciamiento y construcción de Salones Comunales y Áreas Deportivas; conforme los Proyectos determinados para Presupuestos Participativos del Municipi",
-     "entidad": "ALCALDIA MUNICIPAL DE CHIA",
-     "departamento": "Cundinamarca",
-     "ciudad": "Chía",
-     "modalidad": "Licitación pública Obra Publica",
-     "valor": 3855333104.0,
-     "fecha_publicacion": "2026-11-20T16:45:10",
-     "fecha_cierre": "2026-12-16T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11258950",
-     "mipyme": 0,
-     "afinidad": 40,
-     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
     }
    ]
   },
@@ -462,21 +367,6 @@
     "TODO"
    ],
    "oportunidades": [
-    {
-     "id": "CO1.REQ.11466864",
-     "nombre": "INTERVENTORIA MINGUILLO – INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL PARA EL CONTRATO CUYO OBJETO ES  IMPLEMENTACIÓN DE ACCIONES DE RESTAURACIÓN, CONSERVACIÓN Y USO SOSTENIBLE DE LA BIODIVERSIDAD EN ÁREAS DE ALTO VALOR AMBIENTAL Y ESTRATÉGICO PARA LA GESTIÓN INTEGRAL DEL RECURSO H",
-     "entidad": "CORPOCESAR",
-     "departamento": "Cesar",
-     "ciudad": "No Definido",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 245162129.0,
-     "fecha_publicacion": "2026-12-02T20:07:15",
-     "fecha_cierre": "2026-12-16T11:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11319602",
-     "mipyme": 0,
-     "afinidad": 80,
-     "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
-    },
     {
      "id": "CO1.REQ.11464727",
      "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; LEGAL; SOCIAL Y AMBIENTAL PARA LA CONSTRUCCIÓN DEL SISTEMA DE RECOLECCIÓN DE AGUAS RESIDUALES COLECTOR ETAPA III; MUNICIPIO CAREPA - ANTIOQUIA.",
@@ -508,49 +398,19 @@
      "porque": "Coincide con «ambiental», «aprovechamiento»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11448693",
+     "id": "CO1.REQ.11491964",
      "nombre": "Prestación de servicios de apoyo a la gestión del servicio público de aseo por medio de la provisión de personal a cargo de la recolección de residuos sólidos ordinarios domiciliarios; institucionales",
      "entidad": "ALCALDIA MUNICIPIO DE TITIRIBI++",
      "departamento": "Antioquia",
      "ciudad": "Titiribí",
      "modalidad": "Selección Abreviada de Menor Cuantía",
      "valor": 280000000.0,
-     "fecha_publicacion": "2026-11-30T15:20:44",
+     "fecha_publicacion": "2026-12-09T12:35:08",
      "fecha_cierre": "2026-12-18T17:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11302286",
+     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
      "mipyme": 0,
      "afinidad": 62,
      "porque": "Coincide con «residuos»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11427540",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA; AMBIENTAL Y SST A LOS CONTRATOS DE OBRA PÚBLICA QUE TIENEN POR OBJETO  REHABILITACIÓN ECOLÓGICA E IMPLEMENTACIÓN DE SISTEMAS SILVOPASTORILE",
-     "entidad": "CORPORACIÓN AUTÓNOMA REGIONAL DEL CANAL DEL DIQUE",
-     "departamento": "Bolívar",
-     "ciudad": "Cartagena",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 220938498.0,
-     "fecha_publicacion": "2026-11-26T17:32:17",
-     "fecha_cierre": "2026-12-16T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288131",
-     "mipyme": 0,
-     "afinidad": 57,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11439072",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL PARA EL PROYECTO: CONSTRUCCIÓN Y/O OPTIMIZACIÓN DEL SISTEMA DE ACUEDUCTO Y ALCANTARILLADO SANITARIO EN EL BARRIO LIBERTADORES DEL MUNICIPI",
-     "entidad": "MUNICIPIO DE SARAVENA",
-     "departamento": "Arauca",
-     "ciudad": "Saravena",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 109094837.0,
-     "fecha_publicacion": "2026-11-27T17:30:18",
-     "fecha_cierre": "2026-12-16T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294382",
-     "mipyme": 0,
-     "afinidad": 51,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11466093",
@@ -565,21 +425,6 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11320209",
      "mipyme": 0,
      "afinidad": 46,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11463320",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN Y ADECUACIÓN DE LA INFRAESTRUCTURA DEL CENTRO DE BIENESTAR DEL ADULTO MAYOR HOGAR VIDA; ÁREA URBANA DEL MUNICIPIO DE ARA",
-     "entidad": "DEPARTAMENTO DEL ARAUCA",
-     "departamento": "Arauca",
-     "ciudad": "Arauca",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 166979748.0,
-     "fecha_publicacion": "2026-12-03T20:03:11",
-     "fecha_cierre": "2026-12-17T07:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 44,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
@@ -598,6 +443,21 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
+     "id": "CO1.REQ.11463320",
+     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN Y ADECUACIÓN DE LA INFRAESTRUCTURA DEL CENTRO DE BIENESTAR DEL ADULTO MAYOR HOGAR VIDA; ÁREA URBANA DEL MUNICIPIO DE ARA",
+     "entidad": "DEPARTAMENTO DEL ARAUCA",
+     "departamento": "Arauca",
+     "ciudad": "Arauca",
+     "modalidad": "Concurso de méritos abierto",
+     "valor": 166979748.0,
+     "fecha_publicacion": "2026-12-03T20:03:11",
+     "fecha_cierre": "2026-12-17T07:00:00",
+     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+     "mipyme": 0,
+     "afinidad": 44,
+     "porque": "Coincide con «ambiental»; está en tu rango de valor."
+    },
+    {
      "id": "CO1.REQ.11446774",
      "nombre": "REALIZACIÓN DE ACUERDOS DE CUIDADO; EMBELLECIMIENTO; SOSTENIBILIDAD Y APROPIACIÓN DE ESPACIOS PÚBLICOS",
      "entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
@@ -611,36 +471,6 @@
      "mipyme": 0,
      "afinidad": 44,
      "porque": "Coincide con «sostenible»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11452397",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN DE UN ESCENARIO DEPORTIVO PERTENECIENTE A LA INSTITUCIÓN EDUCATIVA ERNESTO RINCON DUCON; UBICADA EN EL CENTRO POBLADO EL",
-     "entidad": "MUNICIPIO DE TAME",
-     "departamento": "Arauca",
-     "ciudad": "Tame",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 191520630.0,
-     "fecha_publicacion": "2026-12-01T18:49:55",
-     "fecha_cierre": "2026-12-16T07:30:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312180",
-     "mipyme": 0,
-     "afinidad": 41,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11427857",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA; AMBIENTAL Y SST AL CONTRATO DE OBRA PÚBLICA QUE TIENE POR OBJETO   RESTAURACION DE COBERTURAS FORESTALES - SIEMBRA Y MANTENIMIENTO DE ESPEC",
-     "entidad": "CORPORACIÓN AUTÓNOMA REGIONAL DEL CANAL DEL DIQUE",
-     "departamento": "Bolívar",
-     "ciudad": "Cartagena",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 120199342.0,
-     "fecha_publicacion": "2026-11-26T17:31:26",
-     "fecha_cierre": "2026-12-16T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288272",
-     "mipyme": 0,
-     "afinidad": 41,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11480238",
@@ -670,21 +500,6 @@
      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
      "mipyme": 0,
      "afinidad": 41,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11459044",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; JURÍDICA; FINANCIERA; AMBIENTAL Y SST PARA EL MEJORAMIENTO DE VIVIENDAS; MEDIANTE LA EJECUCIÓN DE OBRAS DE INFRAESTRUCTURA MENOR PARA LA POBLACIÓN VULNERABLE DE",
-     "entidad": "Alcaldía Municipal de Gachalá",
-     "departamento": "Cundinamarca",
-     "ciudad": "Gachala",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 60999999.0,
-     "fecha_publicacion": "2026-12-02T12:08:16",
-     "fecha_cierre": "2026-12-16T08:10:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11315739",
-     "mipyme": 0,
-     "afinidad": 40,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     }
    ]

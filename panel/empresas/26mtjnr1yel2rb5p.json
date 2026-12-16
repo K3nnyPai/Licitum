@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T04:54:43",
+ "actualizado": "2026-12-16T20:07:04",
  "umbral_alerta": 60,
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
@@ -16,21 +16,6 @@
    "servicios generales"
   ],
   "oportunidades": [
-   {
-    "id": "CO1.REQ.11460512",
-    "nombre": "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ABOGADO PARA EL ÁREA DE ACUERDOS INTERINSTITUCIONALES Y ASUNTOS CONTRACTUALES DE LA SECRETARÍA GENERAL DE LA POLICÍA NACIONAL; ORIENTADA A BRINDAR ACOMPAÑAMI",
-    "entidad": "DILOF",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Solicitud de información a los Proveedores",
-    "valor": 0.0,
-    "fecha_publicacion": "2026-12-01T20:00:26",
-    "fecha_cierre": "2026-12-16T19:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312723",
-    "mipyme": 0,
-    "afinidad": 54,
-    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
    {
     "id": "CO1.REQ.11464521",
     "nombre": "ASEO BAÑOS – SUMINISTRAR INSUMOS DE ASEO PARA EL DESARROLLO DE LAS ACTIVIDADES DERIVADAS DE LOS CONVENIOS QUE SE SUSCRIBAN AL PROYECTO DE INVERSIÓN 7967.",
