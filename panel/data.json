@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-16T20:07:04",
+ "actualizado": "2026-12-17T17:01:31",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 50289,
-  "vigentes": 392,
-  "descargados_ultima": 33497,
+  "vigentes": 273,
+  "descargados_ultima": 29697,
   "nuevos_ultima": 0,
   "alertas_enviadas_total": 44,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-17T17:01:31",
+   "descargados": 29697,
+   "nuevos": 0,
+   "vigentes": 273,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 38.4
+  },
   {
    "fecha": "2026-12-16T20:07:04",
    "descargados": 33497,
@@ -264,23 +274,7 @@
     "Bogotá",
     "Cundinamarca"
    ],
-   "oportunidades": [
-    {
-     "id": "CO1.REQ.11462325",
-     "nombre": "015-CUL CONTRATAR; A MONTO AGOTABLE; EL SUMINISTRO DE INSTRUMENTOS MUSICALES; EQUIPOS TECNOLÓGICOS; ELEMENTOS PEDAGÓGICOS; ARTÍSTICOS; DE SONIDO; ILUMINACIÓN; VESTUARIO Y DEMÁS BIENES DE CARACTERÍSTIC",
-     "entidad": "ALCALDIA LOCAL DE FONTIBON",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 385000000.0,
-     "fecha_publicacion": "2026-12-02T18:37:22",
-     "fecha_cierre": "2026-12-17T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11318961",
-     "mipyme": 0,
-     "afinidad": 45,
-     "porque": "Coincide con «vestuario», «uniformes»; está en tu zona y está en tu rango de valor."
-    }
-   ]
+   "oportunidades": []
   },
   {
    "id": "p2",
@@ -300,53 +294,7 @@
    "zonas": [
     "TODO"
    ],
-   "oportunidades": [
-    {
-     "id": "CO1.REQ.11446321",
-     "nombre": "ADQUISICION DE MENAJE; EQUIPOS DE COCINA; EQUIPOS DE CÓMPUTO; LICENCIAS DE SOFTWARE Y ESCÁNERES PARA LA DOTACIÓN DE INSTITUCIONES EDUCATIVAS OFICIALES Y LA RENOVACIÓN DE LA INFRAESTRUCTURA TECNOLÓGICA",
-     "entidad": "MUNICIPIO DE FUNZA - ALCALDÍA DE FUNZA",
-     "departamento": "Cundinamarca",
-     "ciudad": "Funza",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 2748661805.0,
-     "fecha_publicacion": "2026-12-03T16:09:00",
-     "fecha_cierre": "2026-12-17T08:30:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 69,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11435318",
-     "nombre": "RENOVAR EL LICENCIAMIENTO; CONFIGURACIÓN; AFINAMIENTO Y SOPORTE DE LA PLATAFORMA DE BACKUP",
-     "entidad": "INSTITUTO PARA LA ECONOMIA SOCIAL- IPES",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 132813541.0,
-     "fecha_publicacion": "2026-11-27T18:36:55",
-     "fecha_cierre": "2026-12-17T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295092",
-     "mipyme": 0,
-     "afinidad": 45,
-     "porque": "Coincide con «plataforma tecnológica», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11459796",
-     "nombre": "TI - 44-37 Contratar la renovación del licenciamiento de la herramienta QLIK para la solución de inteligencia de negocios y analítica de datos de la Auditoría General de la República (AGR); con el fin",
-     "entidad": "AUDITORIA GENERAL DE LA REPUBLICA",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 76000000.0,
-     "fecha_publicacion": "2026-12-01T22:18:21",
-     "fecha_cierre": "2026-12-17T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11313237",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "Coincide con «licencias», «licenciamiento», «soporte»; está en tu rango de valor."
-    }
-   ]
+   "oportunidades": []
   },
   {
    "id": "p4",
@@ -383,21 +331,6 @@
      "porque": "Coincide con «residuos», «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11416493",
-     "nombre": "REALIZAR LA INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; LEGAL; FINANCIERA; SOCIAL; AMBIENTAL; SISO Y CONTABLE PARA EL CONTRATO DE ESTUDIOS; DISEÑOS Y OBRA PÚBLICA QUE RESULTE DE LA LICITACIÓN FDLSUBA-LP-02",
-     "entidad": "ALCALDÍA LOCAL DE SUBA",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 220072632.0,
-     "fecha_publicacion": "2026-11-23T23:50:33",
-     "fecha_cierre": "2026-12-17T11:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11270080",
-     "mipyme": 0,
-     "afinidad": 62,
-     "porque": "Coincide con «ambiental», «aprovechamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11491964",
      "nombre": "Prestación de servicios de apoyo a la gestión del servicio público de aseo por medio de la provisión de personal a cargo de la recolección de residuos sólidos ordinarios domiciliarios; institucionales",
      "entidad": "ALCALDIA MUNICIPIO DE TITIRIBI++",
@@ -426,51 +359,6 @@
      "mipyme": 0,
      "afinidad": 46,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11452917",
-     "nombre": "INTERVENTORÍA ADMINISTRATIVA;  TÉCNICA;  FINANCIERA  Y  AMBIENTAL  AL CONTRATO  DE  OBRA;  QUE  TIENE  COMO  OBJETO CONSTRUCCIÓN  EN  PAVIMENTO  RÍGIDO E INTERVENCIÓN DE  ANDENES  EN  LA  CALLE  4",
-     "entidad": "MUNICIPIO DE MARIQUTA",
-     "departamento": "Tolima",
-     "ciudad": "Mariquita",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 80134139.0,
-     "fecha_publicacion": "2026-12-01T16:52:29",
-     "fecha_cierre": "2026-12-17T07:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311113",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11463320",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN Y ADECUACIÓN DE LA INFRAESTRUCTURA DEL CENTRO DE BIENESTAR DEL ADULTO MAYOR HOGAR VIDA; ÁREA URBANA DEL MUNICIPIO DE ARA",
-     "entidad": "DEPARTAMENTO DEL ARAUCA",
-     "departamento": "Arauca",
-     "ciudad": "Arauca",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 166979748.0,
-     "fecha_publicacion": "2026-12-03T20:03:11",
-     "fecha_cierre": "2026-12-17T07:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11446774",
-     "nombre": "REALIZACIÓN DE ACUERDOS DE CUIDADO; EMBELLECIMIENTO; SOSTENIBILIDAD Y APROPIACIÓN DE ESPACIOS PÚBLICOS",
-     "entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 456858334.0,
-     "fecha_publicacion": "2026-11-30T19:42:55",
-     "fecha_cierre": "2026-12-17T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304640",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "Coincide con «sostenible»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11480238",
