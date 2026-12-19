@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-18T16:34:30",
+ "actualizado": "2026-12-19T15:39:42",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 77115,
-  "vigentes": 1070,
-  "descargados_ultima": 52679,
-  "nuevos_ultima": 26826,
+  "vigentes": 926,
+  "descargados_ultima": 49032,
+  "nuevos_ultima": 0,
   "alertas_enviadas_total": 69,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-19T15:39:42",
+   "descargados": 49032,
+   "nuevos": 0,
+   "vigentes": 926,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 29.3
+  },
   {
    "fecha": "2026-12-18T16:34:30",
    "descargados": 52679,
@@ -296,21 +306,6 @@
    ],
    "oportunidades": [
     {
-     "id": "CO1.REQ.11519829",
-     "nombre": "MINIMA CUANTIA DOTACION UNIFORMES",
-     "entidad": "MUNICIPIO DE YONDO",
-     "departamento": "Antioquia",
-     "ciudad": "Yondó",
-     "modalidad": "Mínima cuantía",
-     "valor": 35000000.0,
-     "fecha_publicacion": "2026-12-15T18:31:23",
-     "fecha_cierre": "2026-12-18T18:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 54,
-     "porque": "Coincide con «uniformes», «dotación»; está en tu zona y está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11513404",
      "nombre": "PRESTACIÓN DE SERVICIOS DE BIENESTAR PARA EL DESPLIEGUE DEL SISTEMA DE ATENCIÓN INTEGRAL PARA LA FAMILIA POLICIAL (SAFAP); DIRIGIDO AL PERSONAL UNIFORMADO; NO UNIFORMADO; ESTUDIANTES; NÚCLEOS FAMILIAR",
      "entidad": "ESCUELA DE POLICIA CARLOS EUGENIO RESTREPO",
@@ -397,21 +392,6 @@
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11507505",
-     "nombre": "LICENCIAS IBM - SOA – RENOVAR EL LICENCIAMIENTO, SOPORTE Y MANTENIMIENTO TÉCNICO INTEGRAL ESPECIALIZADO DEL SOFTWARE QUE CONFORMA LA PLATAFORMA SOA E INFRAESTRUCTURA BASE DEL FONDO NACIONAL DEL AHORRO S.A.",
-     "entidad": "FONDO NACIONAL DEL AHORRO S.A.",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Contratación régimen especial (con ofertas)",
-     "valor": 13661815188.0,
-     "fecha_publicacion": "2026-12-11T21:46:14",
-     "fecha_cierre": "2026-12-18T17:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11360012",
-     "mipyme": 0,
-     "afinidad": 71,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11478473",
      "nombre": "Plataforma SAAS – ADQUISICIÓN DE LICENCIA DE USO DE UNA PLATAFORMA TECNOLÓGICA BAJO EL MODELO DE SOFTWARE COMO SERVICIO (SAAS) PARA LA GESTIÓN DE LA INFORMACIÓN DEL CICLO DE VIDA DE LOS ESTUDIANTES (CVE) Y EGRESADOS DE UNIESPINAL, CON FUNCIONALIDADES DE ATENCIÓN OMNICANAL Y SERVICIOS DE IMPLEMENTACI",
      "entidad": "INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL - UNIESPINAL",
@@ -487,21 +467,6 @@
      "porque": "Coincide con «software»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11520709",
-     "nombre": "Prestación de servicios de soporte especializado; mantenimientos preventivos y/o correctivos de la plataforma de telecomunicaciones marca Avaya del Ministerio de Ciencia; Tecnología e Innovación.",
-     "entidad": "MINCIENCIAS",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 47994236.0,
-     "fecha_publicacion": "2026-12-15T22:15:36",
-     "fecha_cierre": "2026-12-18T18:58:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 55,
-     "porque": "Coincide con «plataforma tecnológica», «soporte»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11514904",
      "nombre": "CONTRATAR EL SUMINISTRO; IMPLEMENTACIÓN; PARAMETRIZACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA SOLUCIÓN TECNOLÓGICA INTEGRADA BAJO LA MODALIDAD DE SOFTWARE AS A SERVICE (SAAS); PARA FORTALECER LAS CAPACID",
      "entidad": "INSTITUTO NACIONAL DE FORMACION TECNICA PROFESIONAL DE SAN ANDRES Y PROVIDENCIA ISLAS",
@@ -547,36 +512,6 @@
      "porque": "Coincide con «licencias», «licenciamiento», «soporte»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11519118",
-     "nombre": "Contratar la prestación de servicios para atender novedades como vacaciones; incapacidades; permisos; licencias y demás situaciones administrativas del personal de planta permanente y temporal; como d",
-     "entidad": "HOSPITAL UNIVERSITARIO DEPARTAMENTAL DE NARIÑO",
-     "departamento": "Nariño",
-     "ciudad": "No Definido",
-     "modalidad": "Solicitud de información a los Proveedores",
-     "valor": 0.0,
-     "fecha_publicacion": "2026-12-15T15:30:56",
-     "fecha_cierre": "2026-12-18T18:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 49,
-     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11505514",
-     "nombre": "ADQUISICIÓN DE UN SISTEMA ELECTRÓNICO DE CONTROL DE ACCESO PEATONAL PARA LA SEDE DE LA GOBERNACIÓN DE NORTE DE SANTANDER; INTEGRADO POR PASILLOS MOTORIZADOS; DISPOSITIVOS DE IDENTIFICACIÓN BIOMÉTRICA;",
-     "entidad": "Gobernación Norte de Santander*",
-     "departamento": "Norte de Santander",
-     "ciudad": "Cúcuta",
-     "modalidad": "Solicitud de información a los Proveedores",
-     "valor": 0.0,
-     "fecha_publicacion": "2026-12-11T15:20:51",
-     "fecha_cierre": "2026-12-19T12:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11357917",
-     "mipyme": 0,
-     "afinidad": 45,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11518655",
      "nombre": "Proceso - Conectividad – PRESTAR LOS SERVICIOS DE CONECTIVIDAD INSTITUCIONAL, QUE INCLUYEN TELEFONÍA, ENLACES DE DATOS MEDIANTE TECNOLOGÍA MPLS O EQUIVALENTE, SUMINISTRO DE CANALES DE INTERNET DEDICADO, SERVICIOS DE HOSTING Y CÓMPUTO EN LA NUBE, ASÍ COMO LA RENOVACIÓN DEL LICENCIAMIENTO, SOPORTE TÉC",
      "entidad": "IDARTES",
@@ -590,21 +525,6 @@
      "mipyme": 0,
      "afinidad": 43,
      "porque": "Coincide con «licencias», «productos», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11498333",
-     "nombre": "Suministrar a la Agencia Nacional de Contratación Pública - Colombia Compra Eficiente los certificados digitales según los requerimientos y cantidades establecidos en el anexo técnico con el fin de ap",
-     "entidad": "COLOMBIA COMPRA EFICIENTE",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Solicitud de información a los Proveedores",
-     "valor": 0.0,
-     "fecha_publicacion": "2026-12-10T11:35:43",
-     "fecha_cierre": "2026-12-18T17:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11350386",
-     "mipyme": 0,
-     "afinidad": 42,
-     "porque": "Coincide con «licencias», «licenciamiento», «informacion»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11447816",
@@ -749,21 +669,6 @@
      "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11516757",
-     "nombre": "Prestación de servicios de apoyo a la gestión del servicio público de aseo por medio de la provisión de personal a cargo de la recolección de residuos sólidos ordinarios domiciliarios; institucionales",
-     "entidad": "ALCALDIA MUNICIPIO DE TITIRIBI++",
-     "departamento": "Antioquia",
-     "ciudad": "Titiribí",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 280000000.0,
-     "fecha_publicacion": "2026-12-15T08:34:28",
-     "fecha_cierre": "2026-12-18T17:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 62,
-     "porque": "Coincide con «residuos»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11494663",
      "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; AMBIENTAL Y SOCIAL AL PROYECTO DE RESTAURACIÓN ECOLÓGICA PARTICIPATIVA EN ÁREAS ESTRATÉGICAS DEL MUNICIPIO DE AGUACHICA; DEPARTAMENTO DEL CESAR",
      "entidad": "ALCALDIA DE AGUACHICA",
@@ -807,21 +712,6 @@
      "mipyme": 0,
      "afinidad": 52,
      "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11501164",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL PARA EL PROYECTO: CONSTRUCCIÓN Y/O OPTIMIZACIÓN DEL SISTEMA DE ACUEDUCTO Y ALCANTARILLADO SANITARIO EN EL BARRIO LIBERTADORES DEL MUNICIPI",
-     "entidad": "MUNICIPIO DE SARAVENA",
-     "departamento": "Arauca",
-     "ciudad": "Saravena",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 109094837.0,
-     "fecha_publicacion": "2026-12-10T18:15:23",
-     "fecha_cierre": "2026-12-18T18:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11353526",
-     "mipyme": 0,
-     "afinidad": 51,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11519334",
@@ -1004,21 +894,6 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11520618",
-     "nombre": "CONTRATAR LA ADQUISICIÓN DE SISTEMAS DE BIODIGESTORES; COMO ESTRATEGIA PARA FORTALECER Y ACOMPAÑAR AL SECTOR PRODUCTIVO EN LA TRANSICIÓN HACIA UN SISTEMAS DE PRODUCCIÓN SOSTENIBLES EN LOS DIFERENTES S",
-     "entidad": "CORPORACION AUTONOMA REGIONAL DEL CAUCA  12",
-     "departamento": "Cauca",
-     "ciudad": "Popayán",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 56784000.0,
-     "fecha_publicacion": "2026-12-15T22:56:02",
-     "fecha_cierre": "2026-12-18T19:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 41,
-     "porque": "Coincide con «sostenible»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11472679",
      "nombre": "INTERVENTORIA TÉCNICA; ADMINISTRATIVA; CONTABLE; LEGAL; AMBIENTAL Y FINANCIERA PARA EL MEJORAMIENTO Y/O MANTENIMIENTO Y/O ADECUACIÓN DE LA INFRAESTRUCTURA FÍSICA DE LAS PLACAS POLIDEPORTIVAS Y ESCENAR",
      "entidad": "INSTITUTO DE DEPORTES Y RECREACION DE MEDELLIN",
@@ -1032,21 +907,6 @@
      "mipyme": 0,
      "afinidad": 41,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11505524",
-     "nombre": "MANTENIMIENTO Y MEJORAMIENTO DE LA INFRAESTRUCTURA DEL SISTEMA DE ACUEDUCTO (PLANTA DE TRATAMIENTO DE AGUA POTABLE Y REDES DE DISTRIBUCIÓN) Y DE LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES DEL ÁREA U",
-     "entidad": "ALCALDIA MUNICIPAL DE NORCASIA CALDAS",
-     "departamento": "Caldas",
-     "ciudad": "Norcasia",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 469746073.0,
-     "fecha_publicacion": "2026-12-11T15:21:46",
-     "fecha_cierre": "2026-12-18T19:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11357577",
-     "mipyme": 0,
-     "afinidad": 40,
-     "porque": "Coincide con «residuos»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11520235",

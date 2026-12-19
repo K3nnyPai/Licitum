@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T16:34:30",
+ "actualizado": "2026-12-19T15:39:42",
  "umbral_alerta": 60,
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
@@ -77,21 +77,6 @@
     "porque": "Coincide con «mantenimiento», «servicios generales»; está en tu zona y está en tu rango de valor."
    },
    {
-    "id": "CO1.REQ.11523117",
-    "nombre": "PRESTACIÓN DE SERVICIOS PROFESIONALES DE APOYO A LA GESTIÓN PARA LA PROGRAMACIÓN; MANTENIMIENTO; SOPORTE TÉCNICO; IMPLEMENTACIÓN; MIGRACIÓN Y REQUERIMIENTOS NECESARIOS PARA LA OPERACIONALIZACIÓ DE PRO",
-    "entidad": "Escuela de Postgrados de Policía",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Solicitud de información a los Proveedores",
-    "valor": 0.0,
-    "fecha_publicacion": "2026-12-16T11:00:47",
-    "fecha_cierre": "2026-12-18T17:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11375455",
-    "mipyme": 0,
-    "afinidad": 61,
-    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
-   },
-   {
     "id": "CO1.REQ.11517004",
     "nombre": "SOLICITUD DE COTIZACION DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO CON SUMINISTRO DE REPUESTOS; INSUMOS Y MANO DE OBRA PARA LAS MOTOCICLETAS DE LA PROCURADURÍA GENERAL DE LA NACIÓN",
     "entidad": "PROCURADURIA GENERAL DE LA NACION",
@@ -105,21 +90,6 @@
     "mipyme": 0,
     "afinidad": 58,
     "porque": "Coincide con «mantenimiento», «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11520709",
-    "nombre": "Prestación de servicios de soporte especializado; mantenimientos preventivos y/o correctivos de la plataforma de telecomunicaciones marca Avaya del Ministerio de Ciencia; Tecnología e Innovación.",
-    "entidad": "MINCIENCIAS",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Mínima cuantía",
-    "valor": 47994236.0,
-    "fecha_publicacion": "2026-12-15T22:15:36",
-    "fecha_cierre": "2026-12-18T18:58:00",
-    "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-    "mipyme": 0,
-    "afinidad": 52,
-    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
    },
    {
     "id": "CO1.REQ.11520412",
@@ -254,36 +224,6 @@
     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
     "mipyme": 0,
     "afinidad": 47,
-    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11502659",
-    "nombre": "SISTEMA DE MONITOREO CIBERNÉTICO DISTRITAL",
-    "entidad": "SECRETARÍA GENERAL DE LA ALCALDÍA MAYOR DE BOGOTÁ",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Solicitud de información a los Proveedores",
-    "valor": 0.0,
-    "fecha_publicacion": "2026-12-11T08:53:42",
-    "fecha_cierre": "2026-12-18T17:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11355263",
-    "mipyme": 0,
-    "afinidad": 46,
-    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11512238",
-    "nombre": "Entregar en arrendamiento espacios en la Sede de la Dirección General del Instituto Colombiano de Bienestar Familiar para la instalación de máquinas dispensadoras de alimentos y bebidas.",
-    "entidad": "ICBF SEDE NACIONAL",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "No Definido",
-    "modalidad": "Solicitud de información a los Proveedores",
-    "valor": 0.0,
-    "fecha_publicacion": "2026-12-14T21:41:17",
-    "fecha_cierre": "2026-12-18T23:59:00",
-    "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-    "mipyme": 0,
-    "afinidad": 46,
     "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
    },
    {
@@ -465,6 +405,21 @@
     "mipyme": 0,
     "afinidad": 41,
     "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
+   },
+   {
+    "id": "CO1.REQ.11523366",
+    "nombre": "ARRENDAMIENTO DE VEHÍCULOS BLINDADOS PARA SER UTILIZADOS A NIVEL NACIONAL; DE CONFORMIDAD CON LAS CONDICIONES Y ESPECIFICACIONES TÉCNICAS ESTABLECIDAS POR LA PROCURADURIA GENERAL DE LA NACIÓN.",
+    "entidad": "PROCURADURIA GENERAL DE LA NACION",
+    "departamento": "Distrito Capital de Bogotá",
+    "ciudad": "Bogotá",
+    "modalidad": "Solicitud de información a los Proveedores",
+    "valor": 0.0,
+    "fecha_publicacion": "2026-12-16T11:57:43",
+    "fecha_cierre": "2026-12-23T17:00:00",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11375680",
+    "mipyme": 0,
+    "afinidad": 41,
+    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
    }
   ]
  }
