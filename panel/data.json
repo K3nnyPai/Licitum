@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-20T15:55:54",
+ "actualizado": "2026-12-21T20:01:24",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 77115,
-  "vigentes": 918,
-  "descargados_ultima": 48121,
+  "vigentes": 624,
+  "descargados_ultima": 47083,
   "nuevos_ultima": 0,
   "alertas_enviadas_total": 69,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-21T20:01:24",
+   "descargados": 47083,
+   "nuevos": 0,
+   "vigentes": 624,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 53.5
+  },
   {
    "fecha": "2026-12-20T15:55:54",
    "descargados": 48121,
@@ -342,51 +352,6 @@
    ],
    "oportunidades": [
     {
-     "id": "CO1.REQ.11520119",
-     "nombre": "COMPRAVENTA DE EQUIPOS INFORMÁTICOS Y LICENCIAMIENTOS DE SOFTWARE",
-     "entidad": "GOBERNACION DEL AMAZONAS",
-     "departamento": "Amazonas",
-     "ciudad": "Leticia",
-     "modalidad": "Mínima cuantía",
-     "valor": 73982000.0,
-     "fecha_publicacion": "2026-12-15T18:12:26",
-     "fecha_cierre": "2026-12-21T08:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 88,
-     "porque": "Coincide con «software», «sistema de información», «licencias»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11518636",
-     "nombre": "Adquirir licenciamiento de herramientas especializadas para el desarrollo de software - GitHub Copilot Business; JetBrains IntelliJ IDEA Ultimate y DBeaver Enterprise Edition; con destino a la Rama Ju",
-     "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 50528012.0,
-     "fecha_publicacion": "2026-12-15T21:24:21",
-     "fecha_cierre": "2026-12-21T10:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 86,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11505092",
-     "nombre": "Renovación del licenciamiento y suscripción de los servicios de soporte y mantenimiento para la plataforma tecnológica de seguridad digital de la Empresa Metro de Bogotá.",
-     "entidad": "METRO DE BOGOTA SA",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 62000000.0,
-     "fecha_publicacion": "2026-12-14T12:04:44",
-     "fecha_cierre": "2026-12-21T15:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11364918",
-     "mipyme": 0,
-     "afinidad": 76,
-     "porque": "Coincide con «plataforma tecnológica», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11520764",
      "nombre": "ADQUISICIÓN; INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE EQUIPOS DE CÓMPUTO; LICENCIAS DE SOFTWARE Y SOLUCIONES AUDIOVISUALES Y DE SONIDO PROFESIONAL; REQUERIDOS PARA EL FORTALECIMIENTO TECNOLÓGICO DE L",
      "entidad": "POLICIA METROPOLITANA DE VILLAVICENCIO",
@@ -400,36 +365,6 @@
      "mipyme": 0,
      "afinidad": 76,
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11478473",
-     "nombre": "Plataforma SAAS – ADQUISICIÓN DE LICENCIA DE USO DE UNA PLATAFORMA TECNOLÓGICA BAJO EL MODELO DE SOFTWARE COMO SERVICIO (SAAS) PARA LA GESTIÓN DE LA INFORMACIÓN DEL CICLO DE VIDA DE LOS ESTUDIANTES (CVE) Y EGRESADOS DE UNIESPINAL, CON FUNCIONALIDADES DE ATENCIÓN OMNICANAL Y SERVICIOS DE IMPLEMENTACI",
-     "entidad": "INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL - UNIESPINAL",
-     "departamento": "Tolima",
-     "ciudad": "Espinal",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 882247078.0,
-     "fecha_publicacion": "2026-12-04T13:08:32",
-     "fecha_cierre": "2026-12-21T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11331508",
-     "mipyme": 0,
-     "afinidad": 66,
-     "porque": "Coincide con «software», «plataforma tecnológica», «licencias»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11521305",
-     "nombre": "Plataforma SAAS (Presentación de oferta)",
-     "entidad": "INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL - UNIESPINAL",
-     "departamento": "Tolima",
-     "ciudad": "Espinal",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 882247078.0,
-     "fecha_publicacion": "2026-12-15T22:04:21",
-     "fecha_cierre": "2026-12-21T09:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 64,
-     "porque": "Coincide con «software», «plataforma tecnológica», «licencias»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11514849",
@@ -462,21 +397,6 @@
      "porque": "Coincide con «licencias», «productos», «licenciamiento»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11520412",
-     "nombre": "ADQUIRIR EL SOFTWARE DE DLP INCLUYENDO INSTALACIÓN Y DESPLIEGUE PARA LA DIRECCIÓN GENERAL MARÍTIMA  DIMAR; CONFORME CON LAS ESPECIFICACIONES TÉCNICAS ESTABLECIDAS EN EL ANEXO A",
-     "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Mínima cuantía",
-     "valor": 114420200.0,
-     "fecha_publicacion": "2026-12-15T19:44:29",
-     "fecha_cierre": "2026-12-21T09:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 56,
-     "porque": "Coincide con «software»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11514904",
      "nombre": "CONTRATAR EL SUMINISTRO; IMPLEMENTACIÓN; PARAMETRIZACIÓN Y PUESTA EN FUNCIONAMIENTO DE UNA SOLUCIÓN TECNOLÓGICA INTEGRADA BAJO LA MODALIDAD DE SOFTWARE AS A SERVICE (SAAS); PARA FORTALECER LAS CAPACID",
      "entidad": "INSTITUTO NACIONAL DE FORMACION TECNICA PROFESIONAL DE SAN ANDRES Y PROVIDENCIA ISLAS",
@@ -489,21 +409,6 @@
      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
      "mipyme": 0,
      "afinidad": 55,
-     "porque": "Coincide con «software»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11520218",
-     "nombre": "ADQUIRIR EL SOFTWARE DE ENCRIPTACIÓN PARA LA DIRECCIÓN GENERAL MARÍTIMA  DIMAR; CONFORME CON LAS ESPECIFICACIONES TÉCNICAS ESTABLECIDAS EN EL ANEXO A",
-     "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Mínima cuantía",
-     "valor": 97079208.0,
-     "fecha_publicacion": "2026-12-15T19:44:39",
-     "fecha_cierre": "2026-12-21T09:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 54,
      "porque": "Coincide con «software»; está en tu rango de valor."
     },
     {
@@ -535,21 +440,6 @@
      "mipyme": 0,
      "afinidad": 43,
      "porque": "Coincide con «licencias», «productos», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11447816",
-     "nombre": "Licenciamiento ADOBE – TIC-017 Renovar la suscripción del licenciamiento Adobe para la gestión requerimientos gráficos de las áreas misionales de la Unidad Administrativa Especial de Servicios Públicos -UAESP.",
-     "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 29606088.0,
-     "fecha_publicacion": "2026-12-15T19:50:31",
-     "fecha_cierre": "2026-12-21T10:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 42,
-     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11495087",
@@ -591,21 +481,6 @@
      "mipyme": 0,
      "afinidad": 68,
      "porque": "Coincide con «drones», «fotogrametría»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11526214",
-     "nombre": "CONTRATAR CON UNA COMPAÑÍA DE SEGUROS; LA PÓLIZA DE CASCO AVIACIÓN AERONAVES NO TRIPULADAS (DRONES); PARA AMPARAR LAS PÉRDIDAS O DAÑOS Y LA RESPONSABILIDAD CIVIL FRENTE A TERCEROS Y LAS PÉRDIDAS O DAÑ",
-     "entidad": "CORMACARENA",
-     "departamento": "Meta",
-     "ciudad": "Villavicencio",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 50663202.0,
-     "fecha_publicacion": "2026-12-16T18:52:31",
-     "fecha_cierre": "2026-12-21T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378713",
-     "mipyme": 0,
-     "afinidad": 61,
-     "porque": "Coincide con «drones», «aeronave no tripulada», «no tripulado»; está en tu rango de valor."
     }
    ]
   },
@@ -709,51 +584,6 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11518279",
-     "nombre": "Prestar los Servicios de Conectividad al Ministerio de Ambiente y Desarrollo Sostenible",
-     "entidad": "MINISTERIO DE AMBIENTE Y DESARROLLO SOSTENIBLE",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 54104276.0,
-     "fecha_publicacion": "2026-12-15T20:15:52",
-     "fecha_cierre": "2026-12-21T09:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 52,
-     "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11519334",
-     "nombre": "SUMINISTRO DE MOBILIARIO; MATERIAL PEDAGÓGICO; DIDÁCTICO; LÚDICO; RECREATIVO Y DEMÁS ELEMENTOS DE DOTACIÓN PARA EL FORTALECIMIENTO DE LOS AMBIENTES DE APRENDIZAJE; DESARROLLO INTEGRAL Y ATENCIÓN A LA",
-     "entidad": "ALCALDIA DE GIRARDOTA",
-     "departamento": "Antioquia",
-     "ciudad": "Girardota",
-     "modalidad": "Mínima cuantía",
-     "valor": 34999580.0,
-     "fecha_publicacion": "2026-12-16T08:35:40",
-     "fecha_cierre": "2026-12-21T17:30:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 51,
-     "porque": "Coincide con «ambiental», «materiales»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11496009",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA Y AMBIENTAL PARA LA CONSTRUCCIÓN DE PROYECTOS DE EFICIENCIA ENERGÉTICA EN EL MUNICIPIO SAMACÁ BOYACÁ",
-     "entidad": "MUNICIPIO DE SAMACA",
-     "departamento": "Boyacá",
-     "ciudad": "Samacá",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 377826974.0,
-     "fecha_publicacion": "2026-12-09T19:32:26",
-     "fecha_cierre": "2026-12-21T17:30:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11348305",
-     "mipyme": 0,
-     "afinidad": 49,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11511220",
      "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; AMBIENTAL; SST; LEGAL Y CONTABLE PARA LA CONSTRUCCIÓN; ADECUACIÓN Y MANTENIMIENTO DE CERRAMIENTOS Y OBRAS COMPLEMENTARIAS EN LOS PREDIOS DE IMPORTANCIA ESTRATÉGI",
      "entidad": "IDUVI",
@@ -812,21 +642,6 @@
      "mipyme": 0,
      "afinidad": 46,
      "porque": "Coincide con «residuos», «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11514556",
-     "nombre": "REALIZAR LA INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA; AMBIENTAL Y SOCIAL A LA ELABORACIÓN DE LOS ESTUDIOS Y DISEÑOS DE LA MALLA VIAL; ESPACIO PÚBLICO Y OBRAS COMPLEMENTARIAS DE LA L",
-     "entidad": "ALCALDIA LOCAL DE KENNEDY",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 439417159.0,
-     "fecha_publicacion": "2026-12-04T22:57:14",
-     "fecha_cierre": "2026-12-21T08:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11496353",
@@ -916,36 +731,6 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11325637",
      "mipyme": 0,
      "afinidad": 41,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11520235",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; JURÍDICA; FINANCIERA; AMBIENTAL Y SST PARA EL MEJORAMIENTO DE VIVIENDAS; MEDIANTE LA EJECUCIÓN DE OBRAS DE INFRAESTRUCTURA MENOR PARA LA POBLACIÓN VULNERABLE DE",
-     "entidad": "Alcaldía Municipal de Gachalá",
-     "departamento": "Cundinamarca",
-     "ciudad": "Gachala",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 60999999.0,
-     "fecha_publicacion": "2026-12-15T18:47:36",
-     "fecha_cierre": "2026-12-21T08:10:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 40,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11521163",
-     "nombre": "INTERVENTORÍA ADMINISTRATIVA;  TÉCNICA;  FINANCIERA  Y  AMBIENTAL  AL CONTRATO  DE  OBRA;  QUE  TIENE  COMO  OBJETO CONSTRUCCIÓN  EN  PAVIMENTO  RÍGIDO E INTERVENCIÓN DE  ANDENES  EN  LA  CALLE  4  (P",
-     "entidad": "MUNICIPIO DE MARIQUTA",
-     "departamento": "Tolima",
-     "ciudad": "Mariquita",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 80134139.0,
-     "fecha_publicacion": "2026-12-15T22:19:55",
-     "fecha_cierre": "2026-12-21T09:00:00",
-     "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-     "mipyme": 0,
-     "afinidad": 40,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
