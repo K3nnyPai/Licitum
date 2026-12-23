@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-22T17:48:27",
+ "actualizado": "2026-12-23T17:41:09",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 85157,
-  "vigentes": 915,
-  "descargados_ultima": 51023,
-  "nuevos_ultima": 8042,
+  "vigentes": 625,
+  "descargados_ultima": 46927,
+  "nuevos_ultima": 0,
   "alertas_enviadas_total": 78,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-23T17:41:09",
+   "descargados": 46927,
+   "nuevos": 0,
+   "vigentes": 625,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 45.9
+  },
   {
    "fecha": "2026-12-22T17:48:27",
    "descargados": 51023,
@@ -302,16 +312,6 @@
    "alertas": 0,
    "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
    "segundos": 6.7
-  },
-  {
-   "fecha": "2026-12-07T00:09:36",
-   "descargados": 30100,
-   "nuevos": 30096,
-   "vigentes": 25520,
-   "coincidencias": 454,
-   "alertas": 0,
-   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
-   "segundos": 571.6
   }
  ],
  "perfiles": [
@@ -408,51 +408,6 @@
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11529338",
-     "nombre": "CONTRATAR LA COMPRA DE MATERIALES DE FORMACIÓN Y EQUIPOS DE CAPTURA DE IMAGEN Y VIDEO DE ALTA RESOLUCIÓN PARA LOS APRENDICES DE LOS PROGRAMAS PERTENECIENTES A LA RED DE TECNOLOGÍAS DE LA INFORMACIÓN:",
-     "entidad": "SENA REGIONAL BOLIVAR Grupo de Apoyo Administrativo Mixto",
-     "departamento": "Bolívar",
-     "ciudad": "Cartagena",
-     "modalidad": "Mínima cuantía",
-     "valor": 30900000.0,
-     "fecha_publicacion": "2026-12-17T17:39:11",
-     "fecha_cierre": "2026-12-23T16:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383252",
-     "mipyme": 0,
-     "afinidad": 71,
-     "porque": "Coincide con «software», «sistema de información», «sistemas»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11536424",
-     "nombre": "ADQUISICIÓN Y SUMINISTRO DE ELEMENTOS DE CAFETERÍA; ASEO; PAPELERÍA; ACCESORIOS; EQUIPOS TECNOLÓGICOS Y LICENCIAS DE SOFTWARE; DESTINADOS AL FORTALECIMIENTO Y ADECUADO FUNCIONAMIENTO ADMINISTRATIVO Y",
-     "entidad": "CONCEJO MUNICIPAL DE SOGAMOSO",
-     "departamento": "Boyacá",
-     "ciudad": "Sogamoso",
-     "modalidad": "Mínima cuantía",
-     "valor": 18182000.0,
-     "fecha_publicacion": "2026-12-18T20:00:25",
-     "fecha_cierre": "2026-12-23T09:05:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11388102",
-     "mipyme": 0,
-     "afinidad": 65,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11514849",
-     "nombre": "Contratar las suscripciones de software y plataformas colaborativas",
-     "entidad": "SECRETARÍA GENERAL DE LA ALCALDÍA MAYOR DE BOGOTÁ",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 63650640.0,
-     "fecha_publicacion": "2026-12-15T18:00:55",
-     "fecha_cierre": "2026-12-23T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11372332",
-     "mipyme": 0,
-     "afinidad": 63,
-     "porque": "Coincide con «software», «productos»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11533780",
      "nombre": "CONTRATAR EL SUMINISTRO DE CINCUENTA (50) LICENCIAS DE SOFTWARE ANTIVIRUS; CON VIGENCIA DE LICENCIAMIENTO DE UN (1) AÑO; PARA LA PROTECCIÓN DE LOS DATOS ALMACENADOS EN LOS EQUIPOS DE CÓMPUTO DEL INSTI",
      "entidad": "INSTITUTO DISTRITAL DE DEPORTE Y RECREACION DE CARTAGENA - IDER",
@@ -465,51 +420,6 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385877",
      "mipyme": 0,
      "afinidad": 60,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11512604",
-     "nombre": "Adquirir el licenciamiento de herramientas especializadas",
-     "entidad": "SECRETARÍA GENERAL DE LA ALCALDÍA MAYOR DE BOGOTÁ",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 76996572.0,
-     "fecha_publicacion": "2026-12-15T15:26:25",
-     "fecha_cierre": "2026-12-23T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11371540",
-     "mipyme": 0,
-     "afinidad": 58,
-     "porque": "Coincide con «licencias», «productos», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11530757",
-     "nombre": "MINIMA CUANTÍA LICENCIAS ADOBE",
-     "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 18668465.0,
-     "fecha_publicacion": "2026-12-17T23:07:45",
-     "fecha_cierre": "2026-12-23T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383933",
-     "mipyme": 0,
-     "afinidad": 54,
-     "porque": "Coincide con «licencias», «productos», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11495961",
-     "nombre": "Cotización equipos Session Border Controller SBC",
-     "entidad": "SUPERINTENDENCIA FINANCIERA DE COLOMBIA**",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Solicitud de información a los Proveedores",
-     "valor": 0.0,
-     "fecha_publicacion": "2026-12-09T20:54:45",
-     "fecha_cierre": "2026-12-22T23:59:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11348262",
-     "mipyme": 0,
-     "afinidad": 47,
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
@@ -555,36 +465,6 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387494",
      "mipyme": 0,
      "afinidad": 44,
-     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11535790",
-     "nombre": "Suscripción a una plataforma tecnológica de consulta y monitoreo en listas restrictivas; vinculantes; PEP y fuentes de información pública; para la debida diligencia de la Fiscalía General de la Nació",
-     "entidad": "FISCALÍA GENERAL DE LA NACIÓN NIVEL CENTRAL.",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Solicitud de información a los Proveedores",
-     "valor": 0.0,
-     "fecha_publicacion": "2026-12-18T18:11:38",
-     "fecha_cierre": "2026-12-23T12:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387385",
-     "mipyme": 0,
-     "afinidad": 43,
-     "porque": "Coincide con «plataforma tecnológica», «informacion»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11495087",
-     "nombre": "Estudio y Diseños Técnicos a nivel de detalle y licenciamiento y construcción de Salones Comunales y Áreas Deportivas; conforme los Proyectos determinados para Presupuestos Participativos del Municipi",
-     "entidad": "ALCALDIA MUNICIPAL DE CHIA",
-     "departamento": "Cundinamarca",
-     "ciudad": "Chía",
-     "modalidad": "Licitación pública Obra Publica",
-     "valor": 3855333098.0,
-     "fecha_publicacion": "2026-12-09T18:15:15",
-     "fecha_cierre": "2026-12-23T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11347734",
-     "mipyme": 0,
-     "afinidad": 40,
      "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
     }
    ]
@@ -654,21 +534,6 @@
      "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11528891",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; AMBIENTAL Y SOCIAL AL PROYECTO DE RESTAURACIÓN ECOLÓGICA PARTICIPATIVA EN ÁREAS ESTRATÉGICAS DEL MUNICIPIO DE AGUACHICA; DEPARTAMENTO DEL CESAR (Pres",
-     "entidad": "ALCALDIA DE AGUACHICA",
-     "departamento": "Cesar",
-     "ciudad": "Aguachica",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 125738720.0,
-     "fecha_publicacion": "2026-12-17T12:12:55",
-     "fecha_cierre": "2026-12-23T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11381446",
-     "mipyme": 0,
-     "afinidad": 54,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11513020",
      "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL; PARA EL PROYECTO: CONSTRUCCIÓN DEL SISTEMA DE ACUEDUCTO DEL CORREGIMIENTO DE CERRO GRANDE Y OPTIMIZACIÓN ENERGÉTICA DEL ACUEDUCTO DEL COR",
      "entidad": "MUNICIPIO DE PLATO",
@@ -682,21 +547,6 @@
      "mipyme": 0,
      "afinidad": 53,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11504898",
-     "nombre": "SUMINISTRO DE INSUMOS; MATERIALES Y HERRAMIENTAS PARA EL RELLENO SANITARIO EL OJITO",
-     "entidad": "ALCALDÍA DE POPAYÁN",
-     "departamento": "Cauca",
-     "ciudad": "Popayán",
-     "modalidad": "Mínima cuantía",
-     "valor": 33224900.0,
-     "fecha_publicacion": "2026-12-18T16:04:40",
-     "fecha_cierre": "2026-12-23T12:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387229",
-     "mipyme": 0,
-     "afinidad": 51,
-     "porque": "Coincide con «ambiental», «materiales»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11501164",
@@ -862,21 +712,6 @@
      "mipyme": 0,
      "afinidad": 42,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11529281",
-     "nombre": "INTERVENTORIA REFORZAMIENTO PLAZA TRINIDAD (Presentación de oferta)",
-     "entidad": "INSTITUTO PARA LA ECONOMIA SOCIAL- IPES",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 443222021.0,
-     "fecha_publicacion": "2026-12-17T20:54:52",
-     "fecha_cierre": "2026-12-23T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383692",
-     "mipyme": 0,
-     "afinidad": 41,
-     "porque": "Coincide con «ambiental», «economia»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11472679",
