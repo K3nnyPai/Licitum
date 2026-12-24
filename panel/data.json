@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-23T17:41:09",
+ "actualizado": "2026-12-24T17:30:26",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 85157,
-  "vigentes": 625,
-  "descargados_ultima": 46927,
+  "vigentes": 473,
+  "descargados_ultima": 43674,
   "nuevos_ultima": 0,
   "alertas_enviadas_total": 78,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-24T17:30:26",
+   "descargados": 43674,
+   "nuevos": 0,
+   "vigentes": 473,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 40.9
+  },
   {
    "fecha": "2026-12-23T17:41:09",
    "descargados": 46927,
@@ -302,16 +312,6 @@
    "alertas": 0,
    "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
    "segundos": 9.8
-  },
-  {
-   "fecha": "2026-12-08T00:09:19",
-   "descargados": 0,
-   "nuevos": 0,
-   "vigentes": 25143,
-   "coincidencias": 438,
-   "alertas": 0,
-   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
-   "segundos": 6.7
   }
  ],
  "perfiles": [
@@ -324,23 +324,7 @@
     "Bogotá",
     "Cundinamarca"
    ],
-   "oportunidades": [
-    {
-     "id": "CO1.REQ.11531956",
-     "nombre": "Adquisición de la dotación de vestido y calzado de labor para los servidores públicos de la Contraloría de Bogotá D.C.",
-     "entidad": "CONTRALORIA DE BOGOTA",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 77031831.0,
-     "fecha_publicacion": "2026-12-18T16:57:45",
-     "fecha_cierre": "2026-12-24T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387329",
-     "mipyme": 0,
-     "afinidad": 87,
-     "porque": "Coincide con «dotación», «calzado de labor»; está en tu zona y está en tu rango de valor."
-    }
-   ]
+   "oportunidades": []
   },
   {
    "id": "p2",
@@ -378,21 +362,6 @@
    ],
    "oportunidades": [
     {
-     "id": "CO1.REQ.11525980",
-     "nombre": "ADQUISICIÓN DE LICENCIAMIENTO DE SOFTWARE ESPECIALIZADO PARA DISEÑO ASISTIDO POR COMPUTADOR (CAD) Y MODELO BIM; INCLUYENDO SERVICIOS DE TRANSFERENCIA DE CONOCIMIENTO; PARA EL INSTITUTO NACIONAL DE MED",
-     "entidad": "INSTITUTO NACIONAL DE MEDICINA LEGAL Y CIENCIAS FORENSES",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Mínima cuantía",
-     "valor": 67050320.0,
-     "fecha_publicacion": "2026-12-18T17:55:17",
-     "fecha_cierre": "2026-12-24T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387376",
-     "mipyme": 0,
-     "afinidad": 77,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11520764",
      "nombre": "ADQUISICIÓN; INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE EQUIPOS DE CÓMPUTO; LICENCIAS DE SOFTWARE Y SOLUCIONES AUDIOVISUALES Y DE SONIDO PROFESIONAL; REQUERIDOS PARA EL FORTALECIMIENTO TECNOLÓGICO DE L",
      "entidad": "POLICIA METROPOLITANA DE VILLAVICENCIO",
@@ -405,21 +374,6 @@
      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
      "mipyme": 0,
      "afinidad": 76,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11533780",
-     "nombre": "CONTRATAR EL SUMINISTRO DE CINCUENTA (50) LICENCIAS DE SOFTWARE ANTIVIRUS; CON VIGENCIA DE LICENCIAMIENTO DE UN (1) AÑO; PARA LA PROTECCIÓN DE LOS DATOS ALMACENADOS EN LOS EQUIPOS DE CÓMPUTO DEL INSTI",
-     "entidad": "INSTITUTO DISTRITAL DE DEPORTE Y RECREACION DE CARTAGENA - IDER",
-     "departamento": "Bolívar",
-     "ciudad": "No Definido",
-     "modalidad": "Mínima cuantía",
-     "valor": 4200000.0,
-     "fecha_publicacion": "2026-12-18T13:33:27",
-     "fecha_cierre": "2026-12-24T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385877",
-     "mipyme": 0,
-     "afinidad": 60,
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
@@ -451,21 +405,6 @@
      "mipyme": 0,
      "afinidad": 47,
      "porque": "Coincide con «software», «soporte»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11531758",
-     "nombre": "SAF-118 Fortalecer las competencias del recurso humano a través de las actividades a ejecutar desde el Plan Institucional de Capacitación de la Unidad Administrativa Especial de Servicios Públicos - U",
-     "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 44000000.0,
-     "fecha_publicacion": "2026-12-18T17:45:07",
-     "fecha_cierre": "2026-12-24T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387494",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
     }
    ]
   },
@@ -502,21 +441,6 @@
      "mipyme": 0,
      "afinidad": 71,
      "porque": "Coincide con «residuos», «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11495272",
-     "nombre": "CONTRATAR LA INTERVENTORÍA INTEGRAL TÉCNICA; ADMINISTRATIVA; FINANCIERA; CONTABLE; JURÍDICA Y AMBIENTAL DE LOS CONTRATOS DE CONSULTORÍA QUE TENGAN POR OBJETO: I) LA ELABORACIÓN; REVISIÓN; AJUSTE Y COM",
-     "entidad": "GOBERNACIÓN DEL DEPARTAMENTO ARCHIPIELAGO DE SAN ANDRES PROVIDENCIA Y SANTA CATALINA",
-     "departamento": "San Andrés, Providencia y Santa Catalina",
-     "ciudad": "San Andrés",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 155282500.0,
-     "fecha_publicacion": "2026-12-09T18:43:20",
-     "fecha_cierre": "2026-12-24T09:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11347554",
-     "mipyme": 0,
-     "afinidad": 70,
-     "porque": "Coincide con «residuos», «ambiental», «consultoria»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11534175",
@@ -639,36 +563,6 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11496064",
-     "nombre": "INTERVENTORIA TECNICA; FINANCIERA; JURIDICA; ADMINISTRATIVA Y AMBIENTAL A LA CONSTRUCCION DE PAVIMENTO FLEXIBLE CIRCUITO TURISTICO DEL SUR; SECTOR BORDONES - LA LAGUNA; DEPARTAMENTO DEL HUILA",
-     "entidad": "GOBERNACION DEL HUILA*",
-     "departamento": "Huila",
-     "ciudad": "No Definido",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 268035098.0,
-     "fecha_publicacion": "2026-12-10T16:49:49",
-     "fecha_cierre": "2026-12-24T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11352833",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11505381",
-     "nombre": "FORTALECIMIENTO DE LA APICULTURA Y MELIPONICULTURA SOSTENIBLE EN EL MUNICIPIO DE SAN RAFAEL COMO ESTRATEGIA PARA LA CONSERVACIÓN DE LA BIODIVERSIDAD Y LOS SERVICIOS ECOSISTÉMICOS; EN EL MARCO DEL CONV",
-     "entidad": "MUNICIPIO SAN RAFAEL ANTIOQUIA",
-     "departamento": "Antioquia",
-     "ciudad": "San Rafael",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 118210504.0,
-     "fecha_publicacion": "2026-12-11T16:03:28",
-     "fecha_cierre": "2026-12-24T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11357982",
-     "mipyme": 0,
-     "afinidad": 43,
-     "porque": "Coincide con «sostenible»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11519525",
      "nombre": "INTERVENTORIA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL DEL CONTRATO DE ESTUDIOS; DISEÑOS Y CONSTRUCCIÓN DE LA FASE I DEL CENTRO VIDA PUBLICO DEL MUNICIPIO DE PITALITO",
      "entidad": "MUNICIPIO DE PITALITO",
@@ -681,21 +575,6 @@
      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
      "mipyme": 0,
      "afinidad": 43,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11505085",
-     "nombre": "CONCURSO DE MERITOS ABIERTO – INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, JURÍDICA, FINANCIERA Y AMBIENTAL DEL PROYECTO DE INVERSIÓN DENOMINADO: RECUPERACION DE COBERTURA VEGETAL EN AREAS DISTURBADAS EN EL RESGUARDO INDÍGENA EMBERA KATÍO DOCHAMA DEL MUNICIPIO DE SAN JOSÉ DE URÉ - CÓRDOBA",
-     "entidad": "RESGUARDO DOCHAMA",
-     "departamento": "Córdoba",
-     "ciudad": "San José de Uré",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 495268599.0,
-     "fecha_publicacion": "2026-12-11T15:49:57",
-     "fecha_cierre": "2026-12-24T16:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11358037",
-     "mipyme": 0,
-     "afinidad": 42,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
@@ -714,16 +593,16 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11472679",
+     "id": "CO1.REQ.11526545",
      "nombre": "INTERVENTORIA TÉCNICA; ADMINISTRATIVA; CONTABLE; LEGAL; AMBIENTAL Y FINANCIERA PARA EL MEJORAMIENTO Y/O MANTENIMIENTO Y/O ADECUACIÓN DE LA INFRAESTRUCTURA FÍSICA DE LAS PLACAS POLIDEPORTIVAS Y ESCENAR",
      "entidad": "INSTITUTO DE DEPORTES Y RECREACION DE MEDELLIN",
      "departamento": "Antioquia",
      "ciudad": "Medellín",
      "modalidad": "Concurso de méritos abierto",
      "valor": 495545776.0,
-     "fecha_publicacion": "2026-12-03T17:49:33",
-     "fecha_cierre": "2026-12-24T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11325637",
+     "fecha_publicacion": "2026-12-16T21:03:40",
+     "fecha_cierre": "2026-12-28T08:00:00",
+     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378775",
      "mipyme": 0,
      "afinidad": 41,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."

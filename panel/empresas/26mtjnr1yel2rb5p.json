@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T17:41:09",
+ "actualizado": "2026-12-24T17:30:26",
  "umbral_alerta": 60,
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
@@ -45,36 +45,6 @@
     "mipyme": 0,
     "afinidad": 51,
     "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11523408",
-    "nombre": "PROPUESTA JUAN DIEGO BENAVIDES PIRAQUIVE",
-    "entidad": "DILOF",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Solicitud de información a los Proveedores",
-    "valor": 0.0,
-    "fecha_publicacion": "2026-12-16T11:34:05",
-    "fecha_cierre": "2026-12-24T12:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11375646",
-    "mipyme": 0,
-    "afinidad": 49,
-    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
-   {
-    "id": "CO1.REQ.11533193",
-    "nombre": "PRESTACIÓN DE SERVICIOS PROFESIONALES DE CAPACITACIÓN PARA EL DESARROLLO DE EVENTOS ACADÉMICOS; ENFOCADOS AL FORTALECIMIENTO DEL PERSONAL QUE INTEGRA LA ESCUELA DE CADETES DE POLICÍA",
-    "entidad": "ESCUELA DE CADETES DE POLICIA GENERAL FRANCISCO DE PAULA SANTANDER",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Solicitud de información a los Proveedores",
-    "valor": 0.0,
-    "fecha_publicacion": "2026-12-18T15:04:00",
-    "fecha_cierre": "2026-12-23T19:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11386274",
-    "mipyme": 0,
-    "afinidad": 41,
-    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
    }
   ]
  }
