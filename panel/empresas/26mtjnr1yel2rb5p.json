@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:30:26",
+ "actualizado": "2026-12-25T17:28:13",
  "umbral_alerta": 60,
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
@@ -16,6 +16,51 @@
    "servicios generales"
   ],
   "oportunidades": [
+   {
+    "id": "CO1.REQ.11517004",
+    "nombre": "SOLICITUD DE COTIZACION DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO CON SUMINISTRO DE REPUESTOS; INSUMOS Y MANO DE OBRA PARA LAS MOTOCICLETAS DE LA PROCURADURÍA GENERAL DE LA NACIÓN",
+    "entidad": "PROCURADURIA GENERAL DE LA NACION",
+    "departamento": "Distrito Capital de Bogotá",
+    "ciudad": "Bogotá",
+    "modalidad": "Solicitud de información a los Proveedores",
+    "valor": 0.0,
+    "fecha_publicacion": "2026-12-15T14:42:45",
+    "fecha_cierre": "2026-12-30T18:00:00",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11371161",
+    "mipyme": 0,
+    "afinidad": 58,
+    "porque": "Coincide con «mantenimiento», «servicios generales»; está en tu zona y está en tu rango de valor."
+   },
+   {
+    "id": "CO1.REQ.11543895",
+    "nombre": "PROCESO MÍNIMA CUANTÍA - mantenimiento preventivo y correctivo incluido el suministro de autopartes",
+    "entidad": "MINISTERIO DEL INTERIOR",
+    "departamento": "Distrito Capital de Bogotá",
+    "ciudad": "Bogotá",
+    "modalidad": "Mínima cuantía",
+    "valor": 111823796.0,
+    "fecha_publicacion": "2026-12-22T11:21:24",
+    "fecha_cierre": "2026-12-28T09:00:00",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11395994",
+    "mipyme": 0,
+    "afinidad": 55,
+    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
+   },
+   {
+    "id": "CO1.REQ.11534342",
+    "nombre": "MANTENIMIENTO CORRECTIVO FUSILES FAMAGE",
+    "entidad": "ESCUELA DE CADETES DE POLICIA GENERAL FRANCISCO DE PAULA SANTANDER",
+    "departamento": "Distrito Capital de Bogotá",
+    "ciudad": "Bogotá",
+    "modalidad": "Solicitud de información a los Proveedores",
+    "valor": 0.0,
+    "fecha_publicacion": "2026-12-21T11:15:52",
+    "fecha_cierre": "2026-12-28T08:00:00",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11391791",
+    "mipyme": 0,
+    "afinidad": 54,
+    "porque": "Coincide con «mantenimiento», «servicios generales»; está en tu zona y está en tu rango de valor."
+   },
    {
     "id": "CO1.REQ.11531644",
     "nombre": "Cotización interventoría para el mantenimiento instlaciones físicas",
@@ -45,6 +90,51 @@
     "mipyme": 0,
     "afinidad": 51,
     "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
+   },
+   {
+    "id": "CO1.REQ.11545776",
+    "nombre": "MANTENIMIENTO DE MODULOS – BS 71 CONTRATAR EL SERVICIO DE MANTENIMIENTO DE LOS MÓDULOS DE LA ALTERNATIVA DE EMPRENDIMIENTO SOCIAL DEL IPES, CON EL FIN DE GARANTIZAR SU ADECUADO ESTADO FÍSICO Y FUNCIONAL PARA EL DESARROLLO DE LAS ACTIVIDADES PRODUCTIVAS DE SUS BENEFICIARIOS.",
+    "entidad": "INSTITUTO PARA LA ECONOMIA SOCIAL- IPES",
+    "departamento": "Distrito Capital de Bogotá",
+    "ciudad": "Bogotá",
+    "modalidad": "Mínima cuantía",
+    "valor": 49025340.0,
+    "fecha_publicacion": "2026-12-22T20:34:54",
+    "fecha_cierre": "2026-12-28T17:00:00",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398759",
+    "mipyme": 0,
+    "afinidad": 50,
+    "porque": "Coincide con «mantenimiento»; está en tu zona y está en tu rango de valor."
+   },
+   {
+    "id": "CO1.REQ.11542569",
+    "nombre": "DESARROLLO DEL CURSO ESTRATÉGICO EN SEGURIDAD PÚBLICA (CESEP 2027) DIRIGIDO A UN GRUPO DE SEÑORES CORONELES LLAMADOS ADELANTAR CURSO DE ASCENSO PARA EL GRADO DE BRIGADIER GENERAL.",
+    "entidad": "Escuela de Postgrados de Policía",
+    "departamento": "Distrito Capital de Bogotá",
+    "ciudad": "Bogotá",
+    "modalidad": "Solicitud de información a los Proveedores",
+    "valor": 0.0,
+    "fecha_publicacion": "2026-12-21T18:04:47",
+    "fecha_cierre": "2026-12-28T17:00:00",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11394425",
+    "mipyme": 0,
+    "afinidad": 43,
+    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
+   },
+   {
+    "id": "CO1.REQ.11546103",
+    "nombre": "RESIDUOS PELIGROSOS – BS 6 PRESTACIÓN DEL SERVICIO DE GESTIÓN INTEGRAL DE RESIDUOS PELIGROSOS Y ESPECIALES GENERADOS EN PLAZAS DE MERCADO DISTRITALES Y PUNTOS COMERCIALES ADMINISTRADOS POR EL IPES.",
+    "entidad": "INSTITUTO PARA LA ECONOMIA SOCIAL- IPES",
+    "departamento": "Distrito Capital de Bogotá",
+    "ciudad": "Bogotá",
+    "modalidad": "Mínima cuantía",
+    "valor": 39000000.0,
+    "fecha_publicacion": "2026-12-22T20:35:07",
+    "fecha_cierre": "2026-12-28T17:00:00",
+    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398760",
+    "mipyme": 0,
+    "afinidad": 40,
+    "porque": "Coincide con «servicios generales»; está en tu zona y está en tu rango de valor."
    }
   ]
  }
