@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-27T17:12:25",
+ "actualizado": "2026-12-28T21:16:32",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 92506,
-  "vigentes": 792,
-  "descargados_ultima": 40783,
+  "vigentes": 645,
+  "descargados_ultima": 40095,
   "nuevos_ultima": 0,
   "alertas_enviadas_total": 81,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-28T21:16:32",
+   "descargados": 40095,
+   "nuevos": 0,
+   "vigentes": 645,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 39.5
+  },
   {
    "fecha": "2026-12-27T17:12:25",
    "descargados": 40783,
@@ -302,16 +312,6 @@
    "alertas": 22,
    "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
    "segundos": 61.9
-  },
-  {
-   "fecha": "2026-12-10T03:10:09",
-   "descargados": 48615,
-   "nuevos": 18397,
-   "vigentes": 1786,
-   "coincidencias": 32,
-   "alertas": 0,
-   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
-   "segundos": 77.9
   }
  ],
  "perfiles": [
@@ -377,21 +377,6 @@
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11539973",
-     "nombre": "Contratar una suscripción a una aplicación Web con contenido normativo; legislativo y jurisprudencial para dar soporte en el desarrollo de actividades del IDU.",
-     "entidad": "INSTITUTO DE DESARROLLO URBANO",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Solicitud de información a los Proveedores",
-     "valor": 0.0,
-     "fecha_publicacion": "2026-12-21T10:15:39",
-     "fecha_cierre": "2026-12-28T17:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11391668",
-     "mipyme": 0,
-     "afinidad": 48,
-     "porque": "Coincide con «aplicación», «web», «soporte»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11495961",
      "nombre": "Cotización equipos Session Border Controller SBC",
      "entidad": "SUPERINTENDENCIA FINANCIERA DE COLOMBIA**",
@@ -420,21 +405,6 @@
      "mipyme": 0,
      "afinidad": 47,
      "porque": "Coincide con «software», «soporte»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11531758",
-     "nombre": "SAF-118 Fortalecer las competencias del recurso humano a través de las actividades a ejecutar desde el Plan Institucional de Capacitación de la Unidad Administrativa Especial de Servicios Públicos - U",
-     "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Mínima cuantía",
-     "valor": 44000000.0,
-     "fecha_publicacion": "2026-12-18T17:45:07",
-     "fecha_cierre": "2026-12-28T10:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387494",
-     "mipyme": 0,
-     "afinidad": 44,
-     "porque": "Coincide con «licencias», «licenciamiento»; está en tu rango de valor."
     }
    ]
   },
@@ -503,21 +473,6 @@
      "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11534175",
-     "nombre": "IMPLEMENTAR ACCIONES DE ADAPTACIÓN A LA VARIABILIDAD CLIMÁTICA; EN PEQUEÑOS PRODUCTORES DE HORTENSIA DEL MUNICIPIO DE LA CEJA; A TRAVÉS DE LA ADOPCIÓN DE PRÁCTICAS AGRARIAS SOSTENIBLES; COMO ESTRATEGI",
-     "entidad": "MUNICIPIO DE LA CEJA",
-     "departamento": "Antioquia",
-     "ciudad": "La Ceja",
-     "modalidad": "Selección abreviada subasta inversa",
-     "valor": 119999000.0,
-     "fecha_publicacion": "2026-12-18T14:22:54",
-     "fecha_cierre": "2026-12-28T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11386073",
-     "mipyme": 0,
-     "afinidad": 66,
-     "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11513020",
      "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL; PARA EL PROYECTO: CONSTRUCCIÓN DEL SISTEMA DE ACUEDUCTO DEL CORREGIMIENTO DE CERRO GRANDE Y OPTIMIZACIÓN ENERGÉTICA DEL ACUEDUCTO DEL COR",
      "entidad": "MUNICIPIO DE PLATO",
@@ -546,21 +501,6 @@
      "mipyme": 0,
      "afinidad": 53,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11542444",
-     "nombre": "PRESTACIÓN DE SERVICIOS PARA LA IMPLEMENTACIÓN DEL PROGRAMA ESCUELAS SOSTENIBLES; ARTICULADO A LOS PROYECTOS AMBIENTALES ESCOLARES (PRAE); INCLUYENDO JORNADAS DE EDUCACIÓN AMBIENTAL; ELABORACIÓN DE MU",
-     "entidad": "MUNICIPIO DE LA CEJA",
-     "departamento": "Antioquia",
-     "ciudad": "La Ceja",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 83205795.0,
-     "fecha_publicacion": "2026-12-21T17:13:21",
-     "fecha_cierre": "2026-12-28T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11394019",
-     "mipyme": 0,
-     "afinidad": 48,
-     "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11524502",
@@ -623,51 +563,6 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11545650",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA; AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO (SST) PARA EL CONTROL; SEGUIMIENTO Y VIGILANCIA DE LA EJECUCIÓN DEL CONTRATO DE OBRA PÚBLICA",
-     "entidad": "ALCALDIA MUNICIPIO DE CAJICA",
-     "departamento": "Cundinamarca",
-     "ciudad": "Cajicá",
-     "modalidad": "Mínima cuantía",
-     "valor": 67201618.0,
-     "fecha_publicacion": "2026-12-22T19:22:23",
-     "fecha_cierre": "2026-12-28T07:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398817",
-     "mipyme": 0,
-     "afinidad": 43,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11545220",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA; AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO (SST) PARA EL CONTROL; SEGUIMIENTO Y VIGILANCIA DE LA EJECUCIÓN DEL CONTRATO DE OBRA PÚBLICA",
-     "entidad": "ALCALDIA MUNICIPIO DE CAJICA",
-     "departamento": "Cundinamarca",
-     "ciudad": "Cajicá",
-     "modalidad": "Mínima cuantía",
-     "valor": 77733163.0,
-     "fecha_publicacion": "2026-12-22T19:22:00",
-     "fecha_cierre": "2026-12-28T07:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398911",
-     "mipyme": 0,
-     "afinidad": 43,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11544568",
-     "nombre": "CONTRATO DE CONSULTORÍA (Presentación de oferta)",
-     "entidad": "CORPORACION AUTONOMA REGIONAL DE LA GUAJIRA",
-     "departamento": "La Guajira",
-     "ciudad": "Riohacha",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 120000000.0,
-     "fecha_publicacion": "2026-12-22T12:48:34",
-     "fecha_cierre": "2026-12-28T16:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11396616",
-     "mipyme": 0,
-     "afinidad": 43,
-     "porque": "Coincide con «ambiental», «consultoria»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11519525",
      "nombre": "INTERVENTORIA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL DEL CONTRATO DE ESTUDIOS; DISEÑOS Y CONSTRUCCIÓN DE LA FASE I DEL CENTRO VIDA PUBLICO DEL MUNICIPIO DE PITALITO",
      "entidad": "MUNICIPIO DE PITALITO",
@@ -683,21 +578,6 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11520160",
-     "nombre": "CONTRATO DE CONSULTORÍA – IMPLEMENTAR ACCIONES DE EDUCACIÓN AMBIENTAL Y LA PARTICIPACIÓN COMUNITARIA EN LA COMUNA 4 DEL DISTRITO DE RIOHACHA MEDIANTE ACCIONES PEDAGÓGICAS, PARTICIPATIVAS Y DEMOSTRATIVAS ORIENTADAS A LA CONSERVACIÓN DE LOS RECURSOS NATURALES, EL RECONOCIMIENTO DE LOS SERVICIOS ECOSIS",
-     "entidad": "CORPORACION AUTONOMA REGIONAL DE LA GUAJIRA",
-     "departamento": "La Guajira",
-     "ciudad": "Riohacha",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 120000000.0,
-     "fecha_publicacion": "2026-12-16T10:58:29",
-     "fecha_cierre": "2026-12-28T16:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11375450",
-     "mipyme": 0,
-     "afinidad": 42,
-     "porque": "Coincide con «ambiental», «consultoria»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11534924",
      "nombre": "CONCURSO DE MERITOS ABIERTO – CONTRATAR LA INTERVENTORÍA TÉCNICA, AMBIENTAL, ADMINISTRATIVA, FINANCIERA, CONTABLE Y JURIDICA PARA EJECUTAR A PRECIOS UNITARIOS LAS OBRAS DE CONSTRUCCIÓN Y/O ADECUACIÓN Y/O MANTENIMIENTO Y/O MEJORAMIENTO DE EQUIPAMIENTOS COMUNALES EN EL MUNICIPIO DE IBAGUÉ DEPARTAMENTO",
      "entidad": "ALCALDIA  MUNICIPIO DE IBAGUE*",
@@ -710,21 +590,6 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387686",
      "mipyme": 0,
      "afinidad": 42,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11526545",
-     "nombre": "INTERVENTORIA TÉCNICA; ADMINISTRATIVA; CONTABLE; LEGAL; AMBIENTAL Y FINANCIERA PARA EL MEJORAMIENTO Y/O MANTENIMIENTO Y/O ADECUACIÓN DE LA INFRAESTRUCTURA FÍSICA DE LAS PLACAS POLIDEPORTIVAS Y ESCENAR",
-     "entidad": "INSTITUTO DE DEPORTES Y RECREACION DE MEDELLIN",
-     "departamento": "Antioquia",
-     "ciudad": "Medellín",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 495545776.0,
-     "fecha_publicacion": "2026-12-16T21:03:40",
-     "fecha_cierre": "2026-12-28T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378775",
-     "mipyme": 0,
-     "afinidad": 41,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
