@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-28T21:16:32",
+ "actualizado": "2026-12-29T18:26:09",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 92506,
-  "vigentes": 645,
-  "descargados_ultima": 40095,
+  "vigentes": 562,
+  "descargados_ultima": 37175,
   "nuevos_ultima": 0,
   "alertas_enviadas_total": 81,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-29T18:26:09",
+   "descargados": 37175,
+   "nuevos": 0,
+   "vigentes": 562,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 54.0
+  },
   {
    "fecha": "2026-12-28T21:16:32",
    "descargados": 40095,
@@ -302,16 +312,6 @@
    "alertas": 10,
    "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
    "segundos": 99.3
-  },
-  {
-   "fecha": "2026-12-10T03:34:35",
-   "descargados": 48615,
-   "nuevos": 0,
-   "vigentes": 1786,
-   "coincidencias": 32,
-   "alertas": 22,
-   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
-   "segundos": 61.9
   }
  ],
  "perfiles": [
@@ -374,21 +374,6 @@
      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
      "mipyme": 0,
      "afinidad": 76,
-     "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11495961",
-     "nombre": "Cotización equipos Session Border Controller SBC",
-     "entidad": "SUPERINTENDENCIA FINANCIERA DE COLOMBIA**",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "Bogotá",
-     "modalidad": "Solicitud de información a los Proveedores",
-     "valor": 0.0,
-     "fecha_publicacion": "2026-12-09T20:54:45",
-     "fecha_cierre": "2026-12-28T23:59:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11348262",
-     "mipyme": 0,
-     "afinidad": 47,
      "porque": "Coincide con «software», «licencias», «licenciamiento»; está en tu rango de valor."
     },
     {
@@ -456,21 +441,6 @@
      "mipyme": 0,
      "afinidad": 71,
      "porque": "Coincide con «residuos», «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11534157",
-     "nombre": "PROCEDA – Implementar un proceso comunitario de educación ambiental orientado al fortalecimiento de prácticas sostenibles en establecimientos comerciales y ciudadanía de la localidad de Puente Aranda, mediante acciones de sensibilización, asistencia técnica, comunicación ambiental, producción audiov",
-     "entidad": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
-     "departamento": "Distrito Capital de Bogotá",
-     "ciudad": "No Definido",
-     "modalidad": "Mínima cuantía",
-     "valor": 49000000.0,
-     "fecha_publicacion": "2026-12-21T14:58:30",
-     "fecha_cierre": "2026-12-29T07:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11392876",
-     "mipyme": 0,
-     "afinidad": 70,
-     "porque": "Coincide con «sostenible», «ambiental»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11513020",
