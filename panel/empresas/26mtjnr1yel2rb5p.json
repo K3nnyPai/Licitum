@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T18:26:09",
+ "actualizado": "2026-12-30T21:45:36",
  "umbral_alerta": 60,
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
@@ -16,21 +16,6 @@
    "servicios generales"
   ],
   "oportunidades": [
-   {
-    "id": "CO1.REQ.11517004",
-    "nombre": "SOLICITUD DE COTIZACION DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO CON SUMINISTRO DE REPUESTOS; INSUMOS Y MANO DE OBRA PARA LAS MOTOCICLETAS DE LA PROCURADURÍA GENERAL DE LA NACIÓN",
-    "entidad": "PROCURADURIA GENERAL DE LA NACION",
-    "departamento": "Distrito Capital de Bogotá",
-    "ciudad": "Bogotá",
-    "modalidad": "Solicitud de información a los Proveedores",
-    "valor": 0.0,
-    "fecha_publicacion": "2026-12-15T14:42:45",
-    "fecha_cierre": "2026-12-30T18:00:00",
-    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11371161",
-    "mipyme": 0,
-    "afinidad": 58,
-    "porque": "Coincide con «mantenimiento», «servicios generales»; está en tu zona y está en tu rango de valor."
-   },
    {
     "id": "CO1.REQ.11545140",
     "nombre": "Cotización Mantenimiento Instalaciones Físicas",

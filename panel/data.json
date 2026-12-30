@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-29T18:26:09",
+ "actualizado": "2026-12-30T21:45:36",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 92506,
-  "vigentes": 562,
-  "descargados_ultima": 37175,
+  "vigentes": 490,
+  "descargados_ultima": 36519,
   "nuevos_ultima": 0,
   "alertas_enviadas_total": 81,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-30T21:45:36",
+   "descargados": 36519,
+   "nuevos": 0,
+   "vigentes": 490,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 37.0
+  },
   {
    "fecha": "2026-12-29T18:26:09",
    "descargados": 37175,
@@ -302,16 +312,6 @@
    "alertas": 0,
    "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
    "segundos": 39.7
-  },
-  {
-   "fecha": "2026-12-10T03:48:44",
-   "descargados": 48615,
-   "nuevos": 0,
-   "vigentes": 1786,
-   "coincidencias": 10,
-   "alertas": 10,
-   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
-   "segundos": 99.3
   }
  ],
  "perfiles": [
@@ -443,21 +443,6 @@
      "porque": "Coincide con «residuos», «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11513020",
-     "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL; PARA EL PROYECTO: CONSTRUCCIÓN DEL SISTEMA DE ACUEDUCTO DEL CORREGIMIENTO DE CERRO GRANDE Y OPTIMIZACIÓN ENERGÉTICA DEL ACUEDUCTO DEL COR",
-     "entidad": "MUNICIPIO DE PLATO",
-     "departamento": "Magdalena",
-     "ciudad": "Plato",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 72800000.0,
-     "fecha_publicacion": "2026-12-14T15:20:12",
-     "fecha_cierre": "2026-12-30T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11366003",
-     "mipyme": 0,
-     "afinidad": 53,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11542675",
      "nombre": "REALIZAR INTERVENTORIA TECNICA; ADMINSITRATIVA; FINANCIERA Y AMBIENTAL AL PROYECTO CUYO OBJETO ES:  IMPLEMENTACIÓN DE ESTUFAS ECOEFICIENTES Y BANCOS DENDROENERGÉTICOS PARA LA CONSERVACIÓN AMBIENTAL Y",
      "entidad": "MUNICIPIO DE TAME",
@@ -488,21 +473,6 @@
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
-     "id": "CO1.REQ.11518138",
-     "nombre": "INTRVENTORIA – CONTRATAR LA INTERVENTORÍA INTEGRAL TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, JURÍDICA Y AMBIENTAL A LOS CONTRATOS DE INTERVENTORÍA DERIVADOS DE LOS CONCURSOS DE MÉRITOS ABIERTOS No. 2000.46.03.003-2026 Y No. 2000.46.03.005-2026, CUYO ALCANCE COMPRENDE LA FORMULACIÓN, ESTRUCTURAC",
-     "entidad": "VALLECAUCANA DE AGUAS S.A. E.S.P",
-     "departamento": "Valle del Cauca",
-     "ciudad": "Cali",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 255842736.0,
-     "fecha_publicacion": "2026-12-15T19:35:52",
-     "fecha_cierre": "2026-12-30T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11373023",
-     "mipyme": 0,
-     "afinidad": 46,
-     "porque": "Coincide con «residuos», «ambiental»; está en tu rango de valor."
-    },
-    {
      "id": "CO1.REQ.11533366",
      "nombre": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; AMBIENTAL; JURÍDICA Y CONTABLE PARA LA AMPLIACIÓN DE LA RED DE DISTRIBUCIÓN DEL SISTEMA DE ACUEDUCTO URBANO Y DE LA RED DE RECOLECCIÓN DEL SISTEMA DE",
      "entidad": "PAZ DE ARIPORO S.A. E.S.P.",
@@ -530,21 +500,6 @@
      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378671",
      "mipyme": 0,
      "afinidad": 46,
-     "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11519525",
-     "nombre": "INTERVENTORIA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL DEL CONTRATO DE ESTUDIOS; DISEÑOS Y CONSTRUCCIÓN DE LA FASE I DEL CENTRO VIDA PUBLICO DEL MUNICIPIO DE PITALITO",
-     "entidad": "MUNICIPIO DE PITALITO",
-     "departamento": "Huila",
-     "ciudad": "Pitalito",
-     "modalidad": "Concurso de méritos abierto",
-     "valor": 267772649.0,
-     "fecha_publicacion": "2026-12-15T18:16:43",
-     "fecha_cierre": "2026-12-30T08:00:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11372339",
-     "mipyme": 0,
-     "afinidad": 43,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
     },
     {
