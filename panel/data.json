@@ -1,18 +1,28 @@
 {
- "actualizado": "2026-12-30T21:45:36",
+ "actualizado": "2026-12-31T18:20:35",
  "fuente": "SECOP II – datos.gov.co (Colombia Compra Eficiente)",
  "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
  "umbral_alerta": 60,
  "resumen": {
   "procesos_en_base": 92506,
-  "vigentes": 490,
-  "descargados_ultima": 36519,
+  "vigentes": 455,
+  "descargados_ultima": 33205,
   "nuevos_ultima": 0,
   "alertas_enviadas_total": 81,
   "modo_prueba_correo": false,
   "empresas_registradas": 5
  },
  "corridas": [
+  {
+   "fecha": "2026-12-31T18:20:35",
+   "descargados": 33205,
+   "nuevos": 0,
+   "vigentes": 455,
+   "coincidencias": 0,
+   "alertas": 0,
+   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
+   "segundos": 39.1
+  },
   {
    "fecha": "2026-12-30T21:45:36",
    "descargados": 36519,
@@ -302,16 +312,6 @@
    "alertas": 2,
    "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
    "segundos": 70.5
-  },
-  {
-   "fecha": "2026-12-10T04:23:32",
-   "descargados": 48615,
-   "nuevos": 0,
-   "vigentes": 1786,
-   "coincidencias": 0,
-   "alertas": 0,
-   "metodo": "embeddings:paraphrase-multilingual-MiniLM-L12-v2",
-   "segundos": 39.7
   }
  ],
  "perfiles": [
@@ -531,21 +531,6 @@
      "mipyme": 0,
      "afinidad": 41,
      "porque": "Coincide con «ambiental»; está en tu rango de valor."
-    },
-    {
-     "id": "CO1.REQ.11526798",
-     "nombre": "CANCHA MULTIFUNCIONAL Y SUS ÁREAS RECREATIVAS",
-     "entidad": "INSTITUTO DE LA JUVENTUD, EL DEPORTE, LA RECREACION, EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION EXTRAESCOLAR DEL MUNICIPIO DE TUNJA",
-     "departamento": "Boyacá",
-     "ciudad": "Tunja",
-     "modalidad": "Selección Abreviada de Menor Cuantía",
-     "valor": 490251649.0,
-     "fecha_publicacion": "2026-12-17T06:30:21",
-     "fecha_cierre": "2026-12-31T08:30:00",
-     "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11379803",
-     "mipyme": 0,
-     "afinidad": 40,
-     "porque": "Coincide con «aprovechamiento»; está en tu rango de valor."
     },
     {
      "id": "CO1.REQ.11521659",
